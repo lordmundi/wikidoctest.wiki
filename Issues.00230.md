@@ -1,0 +1,1 @@
+# 00230: EDGE manager setup

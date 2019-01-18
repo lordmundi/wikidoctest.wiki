@@ -1,0 +1,3 @@
+CUBE qbert.newbiecube.pyr[0]   pitch  d  write  1.0
+CUBE qbert.newbiecube.pyr[1]   yaw    d  write  1.0
+CUBE qbert.newbiecube.pyr[2]   roll   d  write  1.0

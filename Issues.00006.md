@@ -1,0 +1,1 @@
+# 00006: DOUG error looking for plugin even though it is found

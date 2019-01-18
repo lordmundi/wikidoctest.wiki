@@ -1,0 +1,97 @@
+#version 120
+#extension GL_EXT_gpu_shader4 : require
+
+
+/* STAR ATTRIBUTES */
+attribute vec3 Position;
+attribute float rel_brightness;
+attribute float img_brightness;
+attribute float img_scale;
+attribute float tex_unit;
+
+/* VARIABLES USED ACROSS ALL STARS */
+uniform float view_illum;     // illumination from speedtest shared viewdata
+uniform float view_exp;       // stars config viewdata_exp
+uniform float pmin;           // stars config based off min brightness and size
+uniform float pmax;           // stars config based off max brightness and size
+uniform vec3 velocity;        // velocity of vehicle Andrew Rhodes 
+
+/* VARIABLES PASSED TO FRAGMENT SHADER */
+flat varying int tex;
+
+// FG ++
+// My map:
+//
+// img_scale = images[k]->ppic->width) * images[k]->scale
+// img_brightness = images[k]->brightness
+// view_illum = pviewdata->illum  (if !pviewdata, then illum = 0 and viewdata_exp = 1)
+// view_exp = viewdata_exp
+// rel_brightness = (pstar->brightness - bmin) / (bmax - bmin);
+// pmin = min_brightness * (3.1415926 * (min_size / 2.0) * (min_size / 2.0)) / 2.0;
+// pmax = max_brightness * (3.1415926 * (max_size / 2.0) * (max_size / 2.0)) / 2.0;
+//
+
+/* Global Constant */
+float c = 299792.458; // kilometer per second 
+
+
+void main()
+{
+    float mag_size;
+    float mult_val;
+    float pval;
+    float fval;
+
+    float temp;
+
+
+	vec3 star_pos_aber;
+	vec3 dtheta;
+	vec3 beta;
+ 	vec3 PositionUnit = Position / 1000.0;
+
+	beta[0] = velocity[0] / c;
+	beta[1] = velocity[1] / c;
+	beta[2] = velocity[2] / c;
+
+	dtheta[0] = beta[1] * PositionUnit[2] - beta[2] * PositionUnit[1];
+	dtheta[1] = - beta[0] * PositionUnit[2] + beta[2] * PositionUnit[0];
+	dtheta[2] = beta[0] * PositionUnit[1] - beta[1] * PositionUnit[0];
+
+	star_pos_aber[0] = PositionUnit[0] - PositionUnit[1] * dtheta[2] + PositionUnit[2] * dtheta[1];
+	star_pos_aber[1] = PositionUnit[0] * dtheta[2] + PositionUnit[1] - PositionUnit[2] * dtheta[0];
+	star_pos_aber[2] = - PositionUnit[0] * dtheta[1] + PositionUnit[1] * dtheta[0] + PositionUnit[2];
+
+	float scale = sqrt( star_pos_aber[0]*star_pos_aber[0] + star_pos_aber[1]*star_pos_aber[1] + star_pos_aber[2]*star_pos_aber[2] );
+
+	star_pos_aber[0] = 1000.0 * (star_pos_aber[0] / scale);
+	star_pos_aber[1] = 1000.0 * (star_pos_aber[1] / scale);
+	star_pos_aber[2] = 1000.0 * (star_pos_aber[2] / scale);
+
+	gl_Position = gl_ModelViewProjectionMatrix * vec4(star_pos_aber, 1.0);
+
+ 
+    gl_Position.x += (0.00001 * tex_unit);
+
+    /* CALCULATE POINT SIZE TO SIMULATE BRIGHTNESS OF STAR IN VIEW */
+    pval = rel_brightness * (pmax - pmin) + pmin;
+    temp = 0.0 + (0.00001 * view_illum);
+
+    /* ADJUST STAR BRIGHTNESS BASED ON WHAT IS IN VIEW */
+    mult_val = pow( 1.0 - view_illum, view_exp );
+    pval *= mult_val;
+
+    /* SCALE IMAGE TO ADJUST FOR DIFFERENCE IN IMAGE MAGNITUDE AND STAR */
+    fval = sqrt( pval / img_brightness );
+    gl_PointSize = img_scale * fval;
+
+    ///* SELECT THE TEXTURE TO USE */
+    //if (tex_unit > 1.9) {
+    //    gl_PointSize = 25.0 + (0.0001*img_scale * fval);
+    //} else {
+    //    gl_PointSize = 1.0 + (0.0001*img_scale * fval);
+    //}
+    tex = int(tex_unit);
+
+};
+

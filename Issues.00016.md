@@ -1,0 +1,1 @@
+# 00016: JimboCamRms doesn't move

@@ -1,0 +1,1 @@
+# 00002: bug in simdata plugin for single array elements

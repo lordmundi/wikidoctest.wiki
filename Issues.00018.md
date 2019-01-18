@@ -1,0 +1,1 @@
+# 00018: need to be able to append to LD\_LIBRARY\_PATH using userdata mechanism

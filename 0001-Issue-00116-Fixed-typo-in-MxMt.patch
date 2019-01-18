@@ -1,0 +1,37 @@
+From 78f9edf239b384dedd03d5ee23fa3b888c9089f8 Mon Sep 17 00:00:00 2001
+From: Frank Graffagnino <frankg@metecs.com>
+Date: Thu, 23 Oct 2008 14:50:45 -0500
+Subject: [PATCH] Issue 00116: Fixed typo in MxMt
+
+---
+ gui/interface_libraries/math_utils_library.tcl |   12 ++++++------
+ 1 files changed, 6 insertions(+), 6 deletions(-)
+
+diff --git a/gui/interface_libraries/math_utils_library.tcl b/gui/interface_libraries/math_utils_library.tcl
+index c24a36f..6fef7e0 100644
+--- a/gui/interface_libraries/math_utils_library.tcl
++++ b/gui/interface_libraries/math_utils_library.tcl
+@@ -270,14 +270,14 @@ proc MxMt { matrix1 matrix2 } {
+    set mat2(2,0) [lindex ${matrix2} 6] ; set mat2(2,1) [lindex ${matrix2} 7] ; set mat2(2,2) [lindex ${matrix2} 8]
+ 
+    lappend prod [expr $mat1(0,0) * $mat2(0,0) + $mat1(0,1) * $mat2(0,1) + $mat1(0,2) * $mat2(0,2)] \
+-                [expr $mat1(0,0) * $mat2(0,1) + $mat1(0,1) * $mat2(1,1) + $mat1(0,2) * $mat2(1,2)] \
+-                [expr $mat1(0,0) * $mat2(0,2) + $mat1(0,1) * $mat2(2,1) + $mat1(0,2) * $mat2(2,2)] \
++                [expr $mat1(0,0) * $mat2(1,0) + $mat1(0,1) * $mat2(1,1) + $mat1(0,2) * $mat2(1,2)] \
++                [expr $mat1(0,0) * $mat2(2,0) + $mat1(0,1) * $mat2(2,1) + $mat1(0,2) * $mat2(2,2)] \
+                 [expr $mat1(1,0) * $mat2(0,0) + $mat1(1,1) * $mat2(0,1) + $mat1(1,2) * $mat2(0,2)] \
+-                [expr $mat1(1,0) * $mat2(0,1) + $mat1(1,1) * $mat2(1,1) + $mat1(1,2) * $mat2(1,2)] \
+-                [expr $mat1(1,0) * $mat2(0,2) + $mat1(1,1) * $mat2(2,1) + $mat1(1,2) * $mat2(2,2)] \
++                [expr $mat1(1,0) * $mat2(1,0) + $mat1(1,1) * $mat2(1,1) + $mat1(1,2) * $mat2(1,2)] \
++                [expr $mat1(1,0) * $mat2(2,0) + $mat1(1,1) * $mat2(2,1) + $mat1(1,2) * $mat2(2,2)] \
+                 [expr $mat1(2,0) * $mat2(0,0) + $mat1(2,1) * $mat2(0,1) + $mat1(2,2) * $mat2(0,2)] \
+-                [expr $mat1(2,0) * $mat2(0,1) + $mat1(2,1) * $mat2(1,1) + $mat1(2,2) * $mat2(1,2)] \
+-                [expr $mat1(2,0) * $mat2(0,2) + $mat1(2,1) * $mat2(2,1) + $mat1(2,2) * $mat2(2,2)]
++                [expr $mat1(2,0) * $mat2(1,0) + $mat1(2,1) * $mat2(1,1) + $mat1(2,2) * $mat2(1,2)] \
++                [expr $mat1(2,0) * $mat2(2,0) + $mat1(2,1) * $mat2(2,1) + $mat1(2,2) * $mat2(2,2)]
+ 
+    return ${prod}
+ }
+-- 
+1.5.3.8
+

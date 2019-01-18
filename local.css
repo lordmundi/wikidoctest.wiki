@@ -1,0 +1,55 @@
+div.faqtoc 
+{ 
+	border: 1px rgb(140, 172, 187) solid; 
+	padding:0px;
+	background: rgb(249, 251, 255);
+	width: 100%;
+	visibility: visible;
+}
+
+.todoform {
+        color: #999;
+        font-size: 80%;
+        margin: 1em;
+        padding: 0;
+}
+
+.todoform input {
+        font-weight: normal;
+        border: 1px solid #eee;
+        width: 400px;
+}
+a.todoclean {
+        color: #999 !important;
+        font-size: 80%;
+        text-decoration: none !important;
+}
+
+a.tododelete {
+        color: #999 !important;
+        text-transform: lowercase;
+        font-size: 70%;
+        text-decoration: none !important;
+}
+
+a.tododone {
+        color: #999 !important;
+        text-transform: lowercase;
+        font-size: 70%;
+        text-decoration: none !important;
+}
+
+a.todoundo {
+        color: #999 !important;
+        text-transform: lowercase;
+        font-size: 70%;
+        text-decoration: none !important;
+}
+
+a:hover.tododelete {
+        color: #999 !important;
+        text-transform: lowercase;
+        font-size: 70%;
+        text-decoration: underline !important;
+}
+

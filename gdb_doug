@@ -1,0 +1,4 @@
+#!/bin/csh -f
+set DOUG_HOME = ${HOME}/doug
+source ${HOME}/bin/gdb_env
+gdb ${DOUG_HOME}/bin_${VR_HOST_CPU}/doug -x ${HOME}/bin/gdb_doug_run

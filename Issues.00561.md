@@ -1,0 +1,1 @@
+# 00561: fix compiler warnings about deprecated conversions of string constants

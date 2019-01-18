@@ -1,0 +1,70 @@
+From 75af16db0b39bba50ca79500fb52cf0ddd6c8b06 Mon Sep 17 00:00:00 2001
+From: Frank Graffagnino <frankie@asus-laptop.(none)>
+Date: Wed, 10 Jun 2009 16:18:58 -0500
+Subject: [PATCH] Issue 00159: Fixed "." bug and added warnings
+
+The strchr function was converted to a strrchr to fix
+the issue with .'s in the pathname.
+
+Also, when the plugin exits due to not being able to
+open the file, or incorrect version, etc., it now calls
+LogWarning to report it to the user.
+---
+ src.dist/plugins/dsp_fltloader.c |   26 +++++++++++++++++++++-----
+ 1 files changed, 21 insertions(+), 5 deletions(-)
+
+diff --git a/src.dist/plugins/dsp_fltloader.c b/src.dist/plugins/dsp_fltloader.c
+index 2a398f5..6a05008 100755
+--- a/src.dist/plugins/dsp_fltloader.c
++++ b/src.dist/plugins/dsp_fltloader.c
+@@ -1057,7 +1057,7 @@ FltFileFinder( char *fname, char *path )
+ 	char 		*pc;
+ 	DSS_FILE	*fp;
+ 
+-	if( (pc = strchr( fname, '.' )) )
++	if( (pc = strrchr( fname, '.' )) )
+ 	{
+ 		if( !DSF_strcmpi( pc, ".flt" ) )
+ 		{
+@@ -2592,10 +2592,22 @@ packed_col = 0xffffffff;
+ 					}
+ 				}
+ 				CloseGeomBuilders();
+-			}
+-		}
++			} else {
++		        char msg[300];
++		        sprintf( msg, "dsp_fltloader: Openflight file has version %d which is not supported", ver );
++		        DSF_LogWarning(  msg );
++            }
++		} else {
++		    char msg[300];
++		    sprintf( msg, "dsp_fltloader: Magic byte was expected to be 1, but got %d", head[0] );
++		    DSF_LogWarning(  msg );
++        }
+ 		DSF_fclose( fp );
+-	}
++	} else {
++		char msg[300];
++		sprintf( msg, "dsp_fltloader: Cannot open file for reading '%s'", path );
++		DSF_LogWarning(  msg );
++    }
+ 
+ 	return pdata;
+ }
+@@ -2682,7 +2694,11 @@ LoadFltModel()
+ 			strcpy( DSV_loaded_file, path );
+ 			FreeFileData( pdata );
+ 		}
+-	}
++	} else {
++		char msg[300];
++		sprintf( msg, "dsp_fltloader: Cannot open file for reading '%s'", path );
++		DSF_LogWarning(  msg );
++    }
+ }
+ 
+ static void
+-- 
+1.6.0.4
+

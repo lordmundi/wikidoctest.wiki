@@ -1,0 +1,21 @@
+MOON  moon_pos_x  x      in   write  1.0
+MOON  moon_pos_y  y      in   write  1.0
+MOON  moon_pos_z  z      in   write  1.0
+MOON  moon_att_p  pitch  d    write  1.0
+MOON  moon_att_y  yaw    d    write  1.0
+MOON  moon_att_r  roll   d    write  1.0
+
+PLANET2_SUN  sun_pos_x  x      in   write  1.0
+PLANET2_SUN  sun_pos_y  y      in   write  1.0
+PLANET2_SUN  sun_pos_z  z      in   write  1.0
+PLANET2_SUN  sun_att_p  pitch  d    write  1.0
+PLANET2_SUN  sun_att_y  yaw    d    write  1.0
+PLANET2_SUN  sun_att_r  roll   d    write  1.0
+
+EARTH_BODY_REF  earth_pos_x  x      in   write  1.0
+EARTH_BODY_REF  earth_pos_y  y      in   write  1.0
+EARTH_BODY_REF  earth_pos_z  z      in   write  1.0
+EARTH_BODY_REF  earth_att_p  pitch  d    write  1.0
+EARTH_BODY_REF  earth_att_y  yaw    d    write  1.0
+EARTH_BODY_REF  earth_att_r  roll   d    write  1.0
+

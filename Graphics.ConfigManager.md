@@ -1,0 +1,3 @@
+# Config Manager
+
+The dsp\_manager process is responsible for maintaining the scene-graph transformations and is often given a plugin to manage communication with other applications (sims etc.). If the dsp\_cache program is not running, the dsp\_manager takes responsibility for the model database cache. If the dsp\_manager is not running when and if the dsp\_viewer or DOUG is executed then its responsibilities fall onto the dsp\_viewer/DOUG process.

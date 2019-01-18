@@ -1,0 +1,4 @@
+setenv DOUG_HOME  `pwd`
+source .doug_cshrc
+setenv LD_LIBRARY_PATH 	${DOUG_USER_LIB_DIR}:${DSP_HOME}/lib_${VR_HOST_CPU}
+setenv LD_LIBRARYN32_PATH 	${DOUG_USER_LIB_DIR}:${DSP_HOME}/lib_${VR_HOST_CPU}

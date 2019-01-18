@@ -1,0 +1,6 @@
+shell setenv DOUG_HOME  `pwd`
+shell source .doug_cshrc
+shell setenv LD_LIBRARY_PATH     ${DOUG_USER_LIB_DIR}:${DSP_HOME}/lib_${VR_HOST_CPU}
+shell setenv LD_LIBRARYN32_PATH  ${DOUG_USER_LIB_DIR}:${DSP_HOME}/lib_${VR_HOST_CPU}
+
+run -tmesh_tries 2 -tmesh_size 4 -double -mode server

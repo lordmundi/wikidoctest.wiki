@@ -1,0 +1,30 @@
+From 6c1a136e4669f329de51ec0f20939289d39d386a Mon Sep 17 00:00:00 2001
+From: Frank Graffagnino <frankie@asus-laptop.(none)>
+Date: Wed, 10 Jun 2009 14:41:45 -0500
+Subject: [PATCH] Issue 00158: Added __LINUX__ define to common.mk
+
+This symbol needs to be defined if we are compiling on
+Linux since some of the DOUG headers use this to turn on
+or off byte swapping.  I think we also need a similar check
+and define for __WIN32__ but I didn't add it here yet.
+---
+ src.dist/common.mk |    3 +++
+ 1 files changed, 3 insertions(+), 0 deletions(-)
+
+diff --git a/src.dist/common.mk b/src.dist/common.mk
+index 7ecd9c8..16655df 100644
+--- a/src.dist/common.mk
++++ b/src.dist/common.mk
+@@ -39,6 +39,9 @@ ifeq ($(FORCE_32BIT), 1)
+        CFLAGS += -m32
+        LDFLAGS += -melf_i386 -L/usr/lib
+ endif
++ifeq ($(HOST_TYPE),Linux)
++       CFLAGS += -D__LINUX__
++endif
+ CFLAGS += $(INCLUDES) $(VR_CFLAGS)
+ 
+ # Set Loader command for creating a shared *.so
+-- 
+1.6.0.4
+
