@@ -66,9 +66,9 @@ Affected Files:
     src/plugins/dsp_jpeggrab.c | 13 +++++&plusmn;------
      1 file changed, 6 insertions(+), 7 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00616
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00618
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00616
+ [2]: Issues.Issues
+ [3]: Issues.00618
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=5f57b99f3e54a95bf841f0a5f55856eaaf983e12
  [6]: /gitweb/?p=edge;a=commit;h=bffea69a4a218a762690458f54f521485f4fb460

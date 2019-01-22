@@ -183,4 +183,4 @@ If for some reason this is not a possibility (no root access to edit the file, f
  [13]: #toc12
  [14]: #toc13
  [15]: #toc14
- [16]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConnectingClientsToManagerWithoutMulticast
+ [16]: Graphics.ConnectingClientsToManagerWithoutMulticast

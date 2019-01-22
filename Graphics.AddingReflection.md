@@ -124,9 +124,9 @@ The model itself must be capable of reflection. ac3d does not support reflection
 
 « [Adding a camera with a fixed field of view][1] | [EDGE User’s Guide][2] | [Configure Stars][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CameraWithFixedFieldOfView
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConfigureStars
+ [1]: Graphics.CameraWithFixedFieldOfView
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ConfigureStars
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/mars-mirror.png ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MakingAModelReflectTheEnvironment
+ [5]: Graphics.MakingAModelReflectTheEnvironment
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/datareflection.tgz

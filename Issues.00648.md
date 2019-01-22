@@ -72,7 +72,7 @@ Aspect ratio is quite wrong. Changing the lens name to not start with a number (
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00647
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00649
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00647
+ [2]: Issues.Issues
+ [3]: Issues.00649
+ [4]: Profiles.Dbankie

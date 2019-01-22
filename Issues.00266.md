@@ -41,7 +41,7 @@ When rendering flares for local lights they appear to not be properly occluded.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00265
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00267
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00265
+ [2]: Issues.Issues
+ [3]: Issues.00267
+ [4]: Profiles.Brad

@@ -90,9 +90,9 @@ Affected Files:
      src/dcomm/src/dcomm_utils.c  | 9 +++++++&plusmn;
      2 files changed, 9 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00572
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00574
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00572
+ [2]: Issues.Issues
+ [3]: Issues.00574
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=27a5b1db8b45bbb8e62c1718d10475cda142bd93
  [6]: /gitweb/?p=edge;a=commit;h=b1d467e1dbf8bb517ceca42a6225532805784315

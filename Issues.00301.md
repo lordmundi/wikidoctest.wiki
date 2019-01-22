@@ -53,8 +53,8 @@ Affected Files:
     gde | 15 +++++++++++++++
      1 file changed, 15 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00300
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00302
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00300
+ [2]: Issues.Issues
+ [3]: Issues.00302
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=27e8b30fe75012eb2b7914a0cf0550f61b05e68a

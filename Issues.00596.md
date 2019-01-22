@@ -78,9 +78,9 @@ Affected Files:
      src.dist/transforms/makefile                       | 17 ++++&plusmn;---
      13 files changed, 101 insertions(+), 85 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00595
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00597
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00595
+ [2]: Issues.Issues
+ [3]: Issues.00597
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=d12b72730c8f9769a17386492a9048e4a5110086
  [6]: /gitweb/?p=edge;a=commit;h=b508e8d34400e3264ee638c581475a9c689c570f

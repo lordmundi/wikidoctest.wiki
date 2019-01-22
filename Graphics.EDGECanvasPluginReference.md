@@ -82,6 +82,6 @@ Since we don't have any formal documentation for the canvas plugin, here are som
 
 « [Adding a simple 3D overlay][1] | [EDGE User’s Guide][2] | [EDGE Info Plugin Reference][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGESimple3dOverlay
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEInfoPluginReference
+ [1]: Graphics.EDGESimple3dOverlay
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.EDGEInfoPluginReference

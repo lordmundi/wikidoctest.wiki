@@ -34,7 +34,7 @@
 
 As a summary of the above, just untar the package where you want to install EDGE, then make sure the gisdata link points to the extracted EDGE\_data\_pack contents.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIntroduction
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieHelloWorld
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Graphics.NewbieIntroduction
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieHelloWorld
+ [4]: Profiles.Frankie "Contact Info"

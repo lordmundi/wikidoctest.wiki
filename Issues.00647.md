@@ -55,7 +55,7 @@ The same happens with ./run\_blank\_graphics. Meaning, the nodes that are normal
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00646
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00648
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00646
+ [2]: Issues.Issues
+ [3]: Issues.00648
+ [4]: Profiles.Frankie "Contact Info"

@@ -16,6 +16,6 @@ You just went through three methods for connecting Trick and Doug, which could b
   
 « [Drive Cube Using Trick-Doug Var Server Interface][1] | [NewbieIndex][2] | [Extending Doug With Tcl Commands][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTrickToDougVarServerInterface
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeExtendingDougWithTcl
+ [1]: Graphics.NewbieCubeTrickToDougVarServerInterface
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeExtendingDougWithTcl

@@ -53,8 +53,8 @@ Evelyn commented: For future problems encountering model building here are some 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00054
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00056
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Vetter
+ [1]: Issues.00054
+ [2]: Issues.Issues
+ [3]: Issues.00056
+ [4]: Profiles.Vetter
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/backplate.ac

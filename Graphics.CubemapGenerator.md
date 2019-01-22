@@ -61,6 +61,6 @@ If you want to stitch the images together similar to the example image above, yo
 
 Contact [Frank Graffagnino][1] if any updates are made or if you have requested changes.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Profiles.Frankie "Contact Info"
  [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cubemap_example_small.jpg ""
  [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cubemap_generator.tcl

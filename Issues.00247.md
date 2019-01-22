@@ -70,7 +70,7 @@ that would let users just edit names at the top of the file. The downside is tha
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00246
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00248
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00246
+ [2]: Issues.Issues
+ [3]: Issues.00248
+ [4]: Profiles.Frankie "Contact Info"

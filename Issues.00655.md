@@ -49,7 +49,7 @@ which assumes that LD\_LIBRARY\_PATH is a single path.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00654
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00656
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00654
+ [2]: Issues.Issues
+ [3]: Issues.00656
+ [4]: Profiles.Dbankie

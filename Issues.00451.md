@@ -58,8 +58,8 @@ Affected Files:
      gui/html/templates/mobile.tmpl |  29 ++++++++&plusmn;-------------------
      2 files changed, 9 insertions(+), 20 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00450
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00452
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00450
+ [2]: Issues.Issues
+ [3]: Issues.00452
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=bd0eb8e059e970ede65f367250600877c45565e1

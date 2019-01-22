@@ -45,8 +45,8 @@ The dcomm library is compiled using C linkage conventions. The d_comm.h header d
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00225
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00227
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jeff
+ [1]: Issues.00225
+ [2]: Issues.Issues
+ [3]: Issues.00227
+ [4]: Profiles.Mark
+ [5]: Profiles.Jeff

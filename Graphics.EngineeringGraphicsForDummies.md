@@ -156,9 +156,9 @@ EDGE (v2.2 and above) runs under Microsoft Windows (XP, 7), Darwin OS X 10.6, an
 
 « [Running the benchmarks][1] | [EDGE User’s Guide][2] | [Flying the Camera][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningTheBenchmarks
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.HowToFlyAround
+ [1]: Graphics.RunningTheBenchmarks
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.HowToFlyAround
  [4]: javascript:toggle('tocid');
  [5]: #toc1
  [6]: #toc2

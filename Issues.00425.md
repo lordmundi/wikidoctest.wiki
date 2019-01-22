@@ -52,9 +52,9 @@ trying to use the keyboard navigation keys (Alt-R for reconfigs for example) giv
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00424
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00426
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00435
+ [1]: Issues.00424
+ [2]: Issues.Issues
+ [3]: Issues.00426
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
+ [6]: Issues.00435

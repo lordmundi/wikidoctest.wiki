@@ -422,9 +422,9 @@ Here is a listing of some of the important files and what they do as a quick ref
 
 Feel free to ask for help if you are building mapplugins! We'd be glad to help if we can. See the [Support][25] page.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UnderstandingPackageFiles
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingIDFHandcontrollerCamera
+ [1]: Graphics.UnderstandingPackageFiles
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingIDFHandcontrollerCamera
  [4]: javascript:toggle('tocid');
  [5]: #toc1
  [6]: #toc2
@@ -444,6 +444,6 @@ Feel free to ask for help if you are building mapplugins! We'd be glad to help i
  [20]: #toc16
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/moon_shading_comparison.jpg
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_lunar_global_comparison_large.jpg
- [23]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00101
- [24]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Zuqunli
- [25]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Support
+ [23]: Issues.00101
+ [24]: Profiles.Zuqunli
+ [25]: Graphics.Support

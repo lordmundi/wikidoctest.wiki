@@ -102,5 +102,5 @@ My notes on using it on a Centos 5 machine:
     i also tried an alternative codec that seems to work in windows:
     glc-play doug-5393-0.glc -o - -y 1 | mencoder -demuxer y4m - -nosound -ovc lavc -lavcopts vcodec=msmpeg4v2:vbitrate=1800 -of avi -o kedalion_abort_pa1_msmpeg4.avi
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataRecord
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.VideoConversion "Intro"
+ [1]: Graphics.DspSimdataRecord
+ [2]: Graphics.VideoConversion "Intro"

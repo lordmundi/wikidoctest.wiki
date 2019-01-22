@@ -41,7 +41,7 @@ a request for the ability to do depth-of-field in camera views.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00140
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00142
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00140
+ [2]: Issues.Issues
+ [3]: Issues.00142
+ [4]: Profiles.Frankie "Contact Info"

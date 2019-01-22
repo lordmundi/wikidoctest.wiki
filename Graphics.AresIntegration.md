@@ -102,4 +102,4 @@ NOTE: If you want to run with comm to DOUG so that graphics run realtime with th
 
 « | [EDGE User’s Guide][1] | »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
+ [1]: Graphics.CEVUserGuide10

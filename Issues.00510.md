@@ -68,9 +68,9 @@ Affected Files:
     src/plugins/dsp_record.cpp | 2 &plusmn;
      1 file changed, 1 insertion(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00509
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00511
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00509
+ [2]: Issues.Issues
+ [3]: Issues.00511
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=9a2381806afe8dbbad81f89976f01d892d413e7c
  [6]: /gitweb/?p=edge;a=commit;h=0ff30a3923d7c246ba56e2b639a304abb556c574

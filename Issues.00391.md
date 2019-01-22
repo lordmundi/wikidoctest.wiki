@@ -57,9 +57,9 @@ Affected Files:
      bin_Win32/tclsh.exe | Bin 0 -> 473683 bytes
      3 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00390
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00392
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00390
+ [2]: Issues.Issues
+ [3]: Issues.00392
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=f70bfc4e94eafe89b39eea2f5cf27714adb42516

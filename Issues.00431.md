@@ -93,10 +93,10 @@ Affected Files:
      gui/cev_overlay_menu.tcl    |   2 &plusmn;
      4 files changed, 180 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00430
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00432
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00430
+ [2]: Issues.Issues
+ [3]: Issues.00432
+ [4]: Profiles.Frankie "Contact Info"
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/camera_data_overlay.jpg
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/camera_data_overlay.jpg
  [7]: /gitweb/?p=edge;a=commit;h=d2ccc645aacedd21988779795fc7d63317f0a949

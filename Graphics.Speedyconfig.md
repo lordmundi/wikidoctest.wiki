@@ -11,5 +11,5 @@ This sends the "-nooglsl" and "-noenv" options to the speedtest plugin. The "noo
 
 **[frankie][1] April 23, 2008, at 02:55 PM:** After version 1.2, the arguments to the speedtest plugin will be configurable in the userdata via an environment variable. [This issue][2] tracks the feature.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00080
+ [1]: Profiles.Frankie "Contact Info"
+ [2]: Issues.00080

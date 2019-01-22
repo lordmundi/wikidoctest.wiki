@@ -57,8 +57,8 @@ which would let us define "bob\_params", "mary\_params", "joe_params", and then 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00297
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00299
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00292
+ [1]: Issues.00297
+ [2]: Issues.Issues
+ [3]: Issues.00299
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00292

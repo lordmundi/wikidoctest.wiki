@@ -25,8 +25,8 @@ Two methods, both of which get more messy if you want to use an aspect ratio oth
 
 « [Limit Parameters Of A Node][1] | [EDGE User’s Guide][2] | [Adding Reflection][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LimitParametersOfANode
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingReflection
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.FOVConversion
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ShowActualFOV
+ [1]: Graphics.LimitParametersOfANode
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.AddingReflection
+ [4]: Graphics.FOVConversion
+ [5]: Graphics.ShowActualFOV

@@ -41,7 +41,7 @@ This a is a request for some sort of script that can be run to provide a indicat
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00150
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00152
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00150
+ [2]: Issues.Issues
+ [3]: Issues.00152
+ [4]: Profiles.Frankie "Contact Info"

@@ -72,9 +72,9 @@ Affected Files:
      gui/images/globe.xbm | 686 +++++++++++++++++++++++++++++++++++++++++++++++++++
      3 files changed, 691 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00423
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00425
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00423
+ [2]: Issues.Issues
+ [3]: Issues.00425
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=1e903e7d7a5fabc09cacbe52b53282864d095e07
  [6]: /gitweb/?p=edge;a=commit;h=6804b66645ee381e167199eef9f93de36562b10a

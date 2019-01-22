@@ -41,7 +41,7 @@ When rendering with -lensflare enabled in dsp_speedtest3 the flare for spot ligh
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00264
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00266
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00264
+ [2]: Issues.Issues
+ [3]: Issues.00266
+ [4]: Profiles.Brad

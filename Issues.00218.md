@@ -72,7 +72,7 @@ When moving around nodes that have linkages, it would be nice if there was a cap
 | Author:  | `Frankie Graffagnino`                                                                                                                                      |
 | Date:    | `Thu Dec 17 16:00:45 2009 -0600`                                                                                                                           |
 | Message: | [@Issue 00218: Added in dsp_platform plugin binary 
-Usage example is on the issue page: <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00218> @] |
+Usage example is on the issue page: <Issues.00218> @] |
 
 Affected Files: 
 
@@ -92,9 +92,9 @@ Affected Files:
     src.dist/plugins/dsp_platform.c | 291 ++++++++++++++++++++++++++++++++++++++++
      1 file changed, 291 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00217
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00219
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00217
+ [2]: Issues.Issues
+ [3]: Issues.00219
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=a41bb9088a306efd95444986c8a014762f25122d
  [6]: /gitweb/?p=edge;a=commit;h=0543e6e77ee6bc00251a02cb22ced4697117972d

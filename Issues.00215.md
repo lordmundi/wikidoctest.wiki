@@ -51,8 +51,8 @@ also, being able to to lock that node into the center of the view using a hotkey
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00214
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00216
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Trackcam
+ [1]: Issues.00214
+ [2]: Issues.Issues
+ [3]: Issues.00216
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.Trackcam

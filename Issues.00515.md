@@ -58,8 +58,8 @@ Affected Files:
      shaders/earth_cloud_bmp.fs | 9 +++++++&plusmn;
      2 files changed, 16 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00514
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00516
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00514
+ [2]: Issues.Issues
+ [3]: Issues.00516
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=6fca1c870293b65a0f0551ef81b39760f98e3c3c

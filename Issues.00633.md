@@ -47,8 +47,8 @@ We thought we had this fixed in 00608, but apparently not. When trying to view t
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00632
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00634
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00632
+ [2]: Issues.Issues
+ [3]: Issues.00634
+ [4]: Profiles.Frankie "Contact Info"
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/doug_exe_mjpeg_patch_170718.tgz

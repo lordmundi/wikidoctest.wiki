@@ -49,8 +49,8 @@ When I made it 3×2 it started working.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00059
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00061
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Vetter
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00059
+ [2]: Issues.Issues
+ [3]: Issues.00061
+ [4]: Profiles.Vetter
+ [5]: Profiles.Frankie "Contact Info"

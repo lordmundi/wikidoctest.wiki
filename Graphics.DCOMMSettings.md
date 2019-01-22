@@ -40,8 +40,8 @@ But in the end, know that the data sent on multicast is just a very small announ
 
 « [Connecting Clients To Manager Without Multicast][1] | [EDGE User’s Guide][2] | [A Simple DCOMM Light Client][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConnectingClientsToManagerWithoutMulticast
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ASimpleDCOMMLightClient
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ManagerSetup
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMNotes
+ [1]: Graphics.ConnectingClientsToManagerWithoutMulticast
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ASimpleDCOMMLightClient
+ [4]: Graphics.ManagerSetup
+ [5]: Graphics.DCOMMNotes

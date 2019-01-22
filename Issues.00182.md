@@ -70,8 +70,8 @@ Affected Files:
      reconfigs/reconfig_PLANET2_MOON  |  29 ++++++
      14 files changed, 438 insertions(+), 202 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00181
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00183
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00181
+ [2]: Issues.Issues
+ [3]: Issues.00183
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=3b9a2c9896a51cc9d607c7a9ff3b3853f090a75b

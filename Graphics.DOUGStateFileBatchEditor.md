@@ -17,5 +17,5 @@ OK, I added in this capability. By default, the script does not update timestamp
 
 [state\_file\_edit.pl][2] (11/04/06)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Profiles.Frankie "Contact Info"
  [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/state_file_edit.pl

@@ -41,6 +41,6 @@ I've had two occasions on different Linux machines where I've had to remove the 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00659
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00659
+ [2]: Issues.Issues
+ [3]: Profiles.Dbankie

@@ -81,9 +81,9 @@ Examples:
 
 « [EDGE Coneatron Plugin Reference][1] | [EDGE User’s Guide][2] | [Adding overlays (more advanced)][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEConeatronPluginReference
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DougGuiOverlays
+ [1]: Graphics.EDGEConeatronPluginReference
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DougGuiOverlays
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/trailatron.jpg ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00441
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Issues.00441

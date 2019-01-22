@@ -41,7 +41,7 @@ Add the ability for EDGE to read in the model\_16.base and model\_16.update from
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00395
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00397
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Pfrenaud
+ [1]: Issues.00395
+ [2]: Issues.Issues
+ [3]: Issues.00397
+ [4]: Profiles.Pfrenaud

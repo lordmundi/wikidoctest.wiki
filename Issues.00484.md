@@ -56,8 +56,8 @@ Affected Files:
      gui/interface_libraries/enigma_interface_library.tcl | 13 ++++++&plusmn;-----
      2 files changed, 13 insertions(+), 11 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00483
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00485
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00483
+ [2]: Issues.Issues
+ [3]: Issues.00485
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=969a02ba70bd6790237980718094b4d7b66ce2ad

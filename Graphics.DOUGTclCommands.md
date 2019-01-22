@@ -15,13 +15,13 @@ EDGE has many built in tcl commands. Tcl scripts can expose more commands, as ca
 *   [Using the Misc Tcl Commands][9] 
 *   [EDGE Canvas Plugin Reference][10]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougNodeTclCommand
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCallbackCommand
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCameraTclCommand
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougPluginCommand
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougDisplayCommand
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougSceneCommand
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougViewCommand
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougDynamicPluginLoadingCommands
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCmdTclCommand
- [10]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGECanvasPluginReference
+ [1]: Graphics.UsingTheDougNodeTclCommand
+ [2]: Graphics.UsingTheDougCallbackCommand
+ [3]: Graphics.UsingTheDougCameraTclCommand
+ [4]: Graphics.UsingTheDougPluginCommand
+ [5]: Graphics.UsingTheDougDisplayCommand
+ [6]: Graphics.UsingTheDougSceneCommand
+ [7]: Graphics.UsingTheDougViewCommand
+ [8]: Graphics.UsingTheDougDynamicPluginLoadingCommands
+ [9]: Graphics.UsingTheDougCmdTclCommand
+ [10]: Graphics.EDGECanvasPluginReference

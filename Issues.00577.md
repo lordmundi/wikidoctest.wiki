@@ -57,8 +57,8 @@ Affected Files:
     gui/simdatadlg.tcl | 10 ++++++++&plusmn;
      1 file changed, 9 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00576
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00578
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00576
+ [2]: Issues.Issues
+ [3]: Issues.00578
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=d14176a8dca1811545b854b052fae1404fee7459

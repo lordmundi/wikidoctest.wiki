@@ -95,9 +95,9 @@ Affected Files:
     src/dcomm/src/d_comm.c | 27 ++++++++++++++++++++&plusmn;-----
      1 file changed, 21 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00526
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00528
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00526
+ [2]: Issues.Issues
+ [3]: Issues.00528
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=6ca82f2e3d117413e8c3e3bc916c4988a31e7226
  [6]: /gitweb/?p=edge;a=commit;h=64c9a3e127564a5f7d289b61e923ed9d1de4f776

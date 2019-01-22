@@ -268,10 +268,10 @@ The cube should spin.
   
 « [Drive Cube With Live Sim Data][1] | [NewbieIndex][2] | [Looking Back On The Doug-Trick Interface][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDriveWithLiveSimData
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTrickDougInterfacePostView
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSimPlayback
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Djordan
+ [1]: Graphics.NewbieCubeDriveWithLiveSimData
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeTrickDougInterfacePostView
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.NewbieCubeSimPlayback
+ [6]: Profiles.Djordan
  [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/spincube_varserver.tcl

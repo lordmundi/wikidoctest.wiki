@@ -72,10 +72,10 @@ The following links provide additional information about variable settings and m
 
 [Lowering CPU Usage][7]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEConfigurationUtility
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Speedyconfig
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PiecesOfModelsFlickeringWhenFarAway
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00088
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEPerformanceCaseStudyOnNVIDIA8600MGT#toc22 "toc22"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImprovingFramerates
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LoweringCPUUsage
+ [1]: Graphics.EDGEConfigurationUtility
+ [2]: Graphics.Speedyconfig
+ [3]: Graphics.PiecesOfModelsFlickeringWhenFarAway
+ [4]: Issues.00088
+ [5]: Graphics.EDGEPerformanceCaseStudyOnNVIDIA8600MGT#toc22 "toc22"
+ [6]: Graphics.ImprovingFramerates
+ [7]: Graphics.LoweringCPUUsage

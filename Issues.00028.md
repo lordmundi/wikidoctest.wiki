@@ -56,8 +56,8 @@ Affected Files:
      cev.cfg     | 1 -
      2 files changed, 3 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00027
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00029
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00027
+ [2]: Issues.Issues
+ [3]: Issues.00029
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=a14100f0547c8575946cd2feda0ecf48a8d91c88

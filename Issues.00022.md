@@ -45,7 +45,7 @@ We may not implement this as we anticipate a move to variable server based sim-t
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00021
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00023
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00021
+ [2]: Issues.Issues
+ [3]: Issues.00023
+ [4]: Profiles.Frankie "Contact Info"

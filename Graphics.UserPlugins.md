@@ -26,16 +26,16 @@ Add your plugin pages here. Please document your plugins!
 *   [Andrew Rhodes][12] 
     *   [Draw stars with stellar aberration][13] - Modifications to apply stellar aberration to star fields
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Tesmith
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspKeplerAndDspAstropix
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LsamPlume
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LunarDust
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LsamGear?action=edit "Create page"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LsamGear?action=edit
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspIvloader
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Theino
- [10]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspRat
- [11]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.SimulinkToEDGELibrary
- [12]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Aprhodes
- [13]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspDrawstar
+ [1]: Profiles.Tesmith
+ [2]: Graphics.DspKeplerAndDspAstropix
+ [3]: Graphics.LsamPlume
+ [4]: Graphics.LunarDust
+ [5]: Graphics.LsamGear?action=edit "Create page"
+ [6]: Graphics.LsamGear?action=edit
+ [7]: Profiles.Smermel
+ [8]: Graphics.DspIvloader
+ [9]: Profiles.Theino
+ [10]: Graphics.DspRat
+ [11]: Graphics.SimulinkToEDGELibrary
+ [12]: Profiles.Aprhodes
+ [13]: Graphics.DspDrawstar

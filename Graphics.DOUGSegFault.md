@@ -69,4 +69,4 @@ But the worse part is if they are all writing to it. If you are seg-faulting on 
 
 Try running edge with the "-verbose" switch. Often times this will print out with a finer level of granularity allowing you to see exactly what step is causing the seg fault.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00205
+ [1]: Issues.00205

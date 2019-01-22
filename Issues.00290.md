@@ -278,11 +278,11 @@ Affected Files:
      src.dist/plugins/dsp_dnssd/dsp_dnssd.cpp |  34 ++++++++++++++++++++&plusmn;---------
      2 files changed, 23 insertions(+), 11 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00289
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00291
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingDNSServiceDiscovery
+ [1]: Issues.00289
+ [2]: Issues.Issues
+ [3]: Issues.00291
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.UsingDNSServiceDiscovery
  [6]: /gitweb/?p=edge;a=commit;h=24394818814a60105795402094006f3b95ae54bc
  [7]: /gitweb/?p=edge;a=commit;h=d02dfa9727a76445e96981cf51e5005b48bdf15f
  [8]: /gitweb/?p=edge;a=commit;h=3eaf963ad96ed7d4afb44d6fe3b425855c3edb60

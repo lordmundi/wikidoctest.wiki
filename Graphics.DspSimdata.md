@@ -46,9 +46,9 @@ There is an environment variable called "SIM\_DATA\_DIR" that is used to provide
 
 « | [EDGE User’s Guide][1] | »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataNew
+ [1]: Graphics.CEVUserGuide10
+ [2]: Graphics.DspSimdataNew
  [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_sim_data.jpg ""
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata_fileselectbutton.png ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReference
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00028
+ [5]: Graphics.ApiFileReference
+ [6]: Issues.00028

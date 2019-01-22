@@ -53,8 +53,8 @@ Affected Files:
     src.dist/plugins/playback/libapi/transforms/makefile | 16 ++++++++++++++&plusmn;
      1 file changed, 15 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00531
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00533
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00531
+ [2]: Issues.Issues
+ [3]: Issues.00533
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=2574fc6092c537317ce0495d4632be1f2dee647e

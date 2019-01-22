@@ -64,9 +64,9 @@ Affected Files:
     plugin_Linux_FC3/dsp_drawcanvas.so | Bin 84431 -> 89329 bytes
      1 file changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00074
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00076
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00074
+ [2]: Issues.Issues
+ [3]: Issues.00076
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=a6f1d9902fab00a8f6e320d868b94f68c9597b03
  [6]: /gitweb/?p=edge;a=commit;h=98fa65830aedbb7ff7ebb94f35ee63e6f3590ac6

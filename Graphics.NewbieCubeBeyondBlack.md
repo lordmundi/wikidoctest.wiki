@@ -51,9 +51,9 @@ You should see the following:
 
 « [Hello Cube][1] | [NewbieIndex][2] | [Saving The State][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCube
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSaveState
+ [1]: Graphics.NewbieCube
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeSaveState
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug-cube-black-screen.png ""
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug-cube-black-screen-tree-select.png ""
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-pruned-tree.jpg ""

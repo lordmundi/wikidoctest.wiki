@@ -83,10 +83,10 @@ Affected Files:
     src/plugins/dsp_speedtest3.c | 2 &plusmn;
      1 file changed, 1 insertion(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00452
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00454
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00452
+ [2]: Issues.Issues
+ [3]: Issues.00454
+ [4]: Profiles.Brad
  [5]: /gitweb/?p=edge;a=commit;h=c9f8a05e41d8f89bc9d073208b26c8c2e321ca10
  [6]: /gitweb/?p=edge;a=commit;h=d07e57201e527cf770e47ebec9e899788462b048
  [7]: /gitweb/?p=edge;a=commit;h=dc8e200ea46dfdda9053d4a06c45c505e0924e98

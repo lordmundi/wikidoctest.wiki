@@ -19,7 +19,7 @@ Feel free to make customizations and additions and then share it here.
 
 [Attach:fullscreen_helper.tcl][4] — (May 25, 2007)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00502
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.FullscreenHelper2
+ [1]: Profiles.Frankie "Contact Info"
+ [2]: Issues.00502
+ [3]: Graphics.FullscreenHelper2
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/fullscreen_helper.tcl

@@ -45,7 +45,7 @@ The question becomes what happens when the size of the bounding sphere is smalle
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00551
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00553
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00551
+ [2]: Issues.Issues
+ [3]: Issues.00553
+ [4]: Profiles.Frankie "Contact Info"

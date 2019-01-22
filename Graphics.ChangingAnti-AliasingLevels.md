@@ -43,6 +43,6 @@ To try different anti-aliasing modes with the NVIDIA driver, edit your $USERDATA
 
 Obviously, this article only applies to those running NVIDIA drivers. Some of these settings can be overridden through NVIDIA's control panel GUI also.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DetectingWhenAnEDGEInstanceIsFinishedLoading
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MJPEGVideoStreaming
+ [1]: Graphics.DetectingWhenAnEDGEInstanceIsFinishedLoading
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.MJPEGVideoStreaming

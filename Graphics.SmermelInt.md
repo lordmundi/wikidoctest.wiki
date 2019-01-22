@@ -188,9 +188,9 @@ I've put it through some ringers. I still get it to core dump when I run the sim
 
 **[frankie][1] August 17, 2007, at 02:11 PM**: Friggin' IE!! anyways, I think I fixed the IE problem. Also, putting three tildes like (~~~) will convert to a signature like this: [frankie][1] and putting four tildes like (~~~~) will convert to a signature like this: [frankie][1] August 17, 2007, at 02:11 PM
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Profiles.Frankie "Contact Info"
  [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/killgraphics
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserScripts
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00051
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00052
+ [3]: Graphics.UserScripts
+ [4]: Issues.00051
+ [5]: Profiles.Smermel
+ [6]: Issues.00052

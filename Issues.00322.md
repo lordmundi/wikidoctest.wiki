@@ -97,10 +97,10 @@ Affected Files:
      bin_Win32/doug.exe | Bin 1808815 -> 1811393 bytes
      2 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00321
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00323
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00321
+ [2]: Issues.Issues
+ [3]: Issues.00323
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=16e9a082470e3c90a39a3373ae0ecad65a00f5e9
  [7]: /gitweb/?p=edge;a=commit;h=53d0a54609e26349ba5a294ec972ab4cfd1677f0

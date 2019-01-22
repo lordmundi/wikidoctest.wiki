@@ -41,7 +41,7 @@ I haven't heard of any customers using C++ sims yet where this becomes an issue,
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00008
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00010
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00008
+ [2]: Issues.Issues
+ [3]: Issues.00010
+ [4]: Profiles.Frankie "Contact Info"

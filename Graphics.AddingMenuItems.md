@@ -69,8 +69,8 @@ The following tcl code will add some entries into the right click menu of EDGE:
 
 « [Timeouts On DCOMM Initialization Of Connection][1] | [EDGE User’s Guide][2] | [Using the FOV overlay][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.TimeoutsOnDCOMMInitializationOfConnection
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ShowActualFOV
+ [1]: Graphics.TimeoutsOnDCOMMInitializationOfConnection
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ShowActualFOV
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/options_menu_addition.jpg "Menu addition"
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/right_click_menu_addition.jpg "Menu addition"

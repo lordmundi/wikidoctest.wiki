@@ -45,8 +45,8 @@ Possible workaround: Write the prototypes and send them to me :) —[frankie][4]
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00009
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00011
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Trunkle
+ [1]: Issues.00009
+ [2]: Issues.Issues
+ [3]: Issues.00011
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Trunkle

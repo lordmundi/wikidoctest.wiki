@@ -45,7 +45,7 @@ In the meantime, only use the HIDE flags in the toggle block.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00099
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00101
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00099
+ [2]: Issues.Issues
+ [3]: Issues.00101
+ [4]: Profiles.Frankie "Contact Info"

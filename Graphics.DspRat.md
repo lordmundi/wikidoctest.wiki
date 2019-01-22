@@ -363,7 +363,7 @@ Last Updated: August 18, 2010, at 02:19 PM
     	/*
     	This tells EDGE to continue doing everything else it is doing. If a plugin function does not call 
     	ExecuteCore, execution of that stack terminates in that function. Check the wiki for more details:
-    	https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DougPluginFunctionReference#toc9
+    	Graphics.DougPluginFunctionReference#toc9
     	*/
     	DSF_ExecuteCore();
     	/*
@@ -465,6 +465,6 @@ Under Construction
  [4]: #toc2
  [5]: #toc3
  [6]: #toc4
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
+ [7]: Graphics.NewbieIndex
  [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_rat.c
  [9]: javascript:toggleObj('togglecode_id0','hide','Show dsp_rat.c complete source code','Show dsp_rat.c complete source code','')

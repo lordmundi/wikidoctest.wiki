@@ -41,7 +41,7 @@ Comm functino DCF\_GetRelPosAtt bases its calculations on the single precision m
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00172
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00174
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jeff
+ [1]: Issues.00172
+ [2]: Issues.Issues
+ [3]: Issues.00174
+ [4]: Profiles.Jeff

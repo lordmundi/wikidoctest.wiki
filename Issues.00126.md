@@ -70,8 +70,8 @@ Affected Files:
     configs/planet2_earth.cfg | 7 +++++++
      1 file changed, 7 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00125
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00127
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00125
+ [2]: Issues.Issues
+ [3]: Issues.00127
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=3425106a2771b06f89731a72b6e787bee54c84e9

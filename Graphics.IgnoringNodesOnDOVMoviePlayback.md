@@ -79,6 +79,6 @@ If you are interested in doing more advanced things with the record plugin, here
                                  strip_list and write out to "filename".  Note, if strip_list contains any nodes then the save_list is ignored.]
     record  print_movie [Prints out the contents of the movie file]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataRecord
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Trackcam
+ [1]: Graphics.DspSimdataRecord
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.Trackcam

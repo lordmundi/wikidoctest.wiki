@@ -43,7 +43,7 @@ It would be ice if this same logic applied when typing in a node name and hittin
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00108
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00110
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00108
+ [2]: Issues.Issues
+ [3]: Issues.00110
+ [4]: Profiles.Frankie "Contact Info"

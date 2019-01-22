@@ -45,7 +45,7 @@ right now, if the coneatron plugin is sourced via a config file (as usual), ever
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00628
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00630
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00628
+ [2]: Issues.Issues
+ [3]: Issues.00630
+ [4]: Profiles.Frankie "Contact Info"

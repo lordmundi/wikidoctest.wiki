@@ -43,8 +43,8 @@ A 64 bit comm library is requested so that it can be linked in with 64 bit sims.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00025
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00027
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMPatch071120ReleaseNotes
+ [1]: Issues.00025
+ [2]: Issues.Issues
+ [3]: Issues.00027
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.DCOMMPatch071120ReleaseNotes

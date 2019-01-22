@@ -40,20 +40,20 @@
 *   [Skipping Incompatible /usr/lib64/libGLU.so][16] 
 *   [Nothing happens when I make!][17]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GenericTroubleshootingGuide
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImprovingFramerates
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LoweringCPUUsage
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DOUGCommandNotFound
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UnableXVisual
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DOUGSegFault
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DOUGReturnNoError
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UnableToFindBufferToRenderErrorMessage
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CannotRestoreSegmentProtAfterRelocPermissionDenied
- [10]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GeomDataOfXxMBExceedsCurrentMaxGeomBufferSizeOfXyzMB
- [11]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MulticastIssues
- [12]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CrazyColorsProblems "Problem"
- [13]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EarthImageryLooksCrawly
- [14]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PiecesOfModelsFlickeringWhenFarAway
- [15]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.SunIsNotVisible
- [16]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LibGlueSharedObjectProblems
- [17]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MakefileFix
+ [1]: Graphics.GenericTroubleshootingGuide
+ [2]: Graphics.ImprovingFramerates
+ [3]: Graphics.LoweringCPUUsage
+ [4]: Graphics.DOUGCommandNotFound
+ [5]: Graphics.UnableXVisual
+ [6]: Graphics.DOUGSegFault
+ [7]: Graphics.DOUGReturnNoError
+ [8]: Graphics.UnableToFindBufferToRenderErrorMessage
+ [9]: Graphics.CannotRestoreSegmentProtAfterRelocPermissionDenied
+ [10]: Graphics.GeomDataOfXxMBExceedsCurrentMaxGeomBufferSizeOfXyzMB
+ [11]: Graphics.MulticastIssues
+ [12]: Graphics.CrazyColorsProblems "Problem"
+ [13]: Graphics.EarthImageryLooksCrawly
+ [14]: Graphics.PiecesOfModelsFlickeringWhenFarAway
+ [15]: Graphics.SunIsNotVisible
+ [16]: Graphics.LibGlueSharedObjectProblems
+ [17]: Graphics.MakefileFix

@@ -87,9 +87,9 @@ Affected Files:
      shaders/texmap.fs                       |   8 &plusmn;
      19 files changed, 731 insertions(+), 136 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00103
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00105
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00103
+ [2]: Issues.Issues
+ [3]: Issues.00105
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=527bc9e8feb2d820e60498bc2e44062848a59e63
  [6]: /gitweb/?p=edge;a=commit;h=665a43ca809be958f96b2484726c8913a2662a13

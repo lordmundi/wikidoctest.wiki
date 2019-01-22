@@ -48,8 +48,8 @@ Also, the native unit for EDGE is inches (by virtue of all the models we use, no
 
 « [Adding a node][1] | [EDGE User’s Guide][2] | [Adding a camera][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingANode
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingACamera
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImportBlender
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ModelingGuidelines
+ [1]: Graphics.AddingANode
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.AddingACamera
+ [4]: Graphics.ImportBlender
+ [5]: Graphics.ModelingGuidelines

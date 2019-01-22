@@ -41,7 +41,7 @@ Folks who do not wish to use DNS-SD to advertise services would like a simple DE
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00368
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00370
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00368
+ [2]: Issues.Issues
+ [3]: Issues.00370
+ [4]: Profiles.Frankie "Contact Info"

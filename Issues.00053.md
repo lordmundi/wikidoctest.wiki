@@ -49,9 +49,9 @@ You are correct Frankie, it comes from the fact that on the old SGI's for which 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00052
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00054
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00052
+ [2]: Issues.Issues
+ [3]: Issues.00054
+ [4]: Profiles.Smermel
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Profiles.Brad

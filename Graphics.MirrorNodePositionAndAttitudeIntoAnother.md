@@ -12,6 +12,6 @@ This can be done via the "mirror_nodes.tcl" script. To use it, you can either so
     del_node_mirror_pair <src_node>
     get_node_mirror_dest <src_node>
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ChangeTheBackgroundColor
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RenderAPosterFromEDGE
+ [1]: Graphics.ChangeTheBackgroundColor
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.RenderAPosterFromEDGE

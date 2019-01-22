@@ -43,7 +43,7 @@ Expected Behaviour: With camera tracking enabled, the Moon should always appear 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00512
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00514
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Stoy
+ [1]: Issues.00512
+ [2]: Issues.Issues
+ [3]: Issues.00514
+ [4]: Profiles.Stoy

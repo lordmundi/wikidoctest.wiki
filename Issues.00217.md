@@ -60,8 +60,8 @@ Affected Files:
      plugin_Linux_FC3/dsp_planet2.so    | Bin 429081 -> 429005 bytes
      4 files changed, 1 insertion(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00216
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00218
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00216
+ [2]: Issues.Issues
+ [3]: Issues.00218
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=0896b74817b33d8c2053aba8456fa1abc5a2c5d8

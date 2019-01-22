@@ -78,9 +78,9 @@ Affected Files:
      lib_Linux_FC3/libdsp_s.so | Bin 615169 -> 615201 bytes
      2 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00208
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00210
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00208
+ [2]: Issues.Issues
+ [3]: Issues.00210
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=f73238831fed2bfc14bb103f4624ffb33025eab1
  [6]: /gitweb/?p=edge;a=commit;h=ec4a5c5842adc85c44522ea7f28b2b017a294fd1

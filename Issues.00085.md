@@ -54,9 +54,9 @@ Affected Files:
      structs/eng_graph.str | 2001 ++++++++++++++++++++++++++++++++++++++&plusmn;---------
      2 files changed, 1592 insertions(+), 409 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00084
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00086
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Cgreve
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00084
+ [2]: Issues.Issues
+ [3]: Issues.00086
+ [4]: Profiles.Cgreve
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=1e0b7d0b2f35d27a8d3308ad13ac9d791a802d31

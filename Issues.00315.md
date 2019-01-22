@@ -110,10 +110,10 @@ Affected Files:
     src/plugins/dsp_state.c | 19 +++++++++++++++++++
      1 file changed, 19 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00314
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00316
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00314
+ [2]: Issues.Issues
+ [3]: Issues.00316
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=2e7630f944f959b86a437ba6aecc065a3acd75a5
  [6]: /gitweb/?p=edge;a=commit;h=c7712d3f0756874872382933b6c2b0af8363a85c
  [7]: /gitweb/?p=edge;a=commit;h=439f40aaa922ffec15cf48cd42ce2f817c306708

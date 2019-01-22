@@ -67,8 +67,8 @@ The following syntax could be used:
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00200
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00202
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Ncmerek
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00200
+ [2]: Issues.Issues
+ [3]: Issues.00202
+ [4]: Profiles.Ncmerek
+ [5]: Profiles.Frankie "Contact Info"

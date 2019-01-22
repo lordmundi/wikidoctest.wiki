@@ -43,7 +43,7 @@ Error compiling /users/dbankier/software/EDGE\_v2.4.1/gui/html/templates/xml\_pe
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00642
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00644
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00642
+ [2]: Issues.Issues
+ [3]: Issues.00644
+ [4]: Profiles.Dbankie

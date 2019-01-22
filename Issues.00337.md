@@ -67,8 +67,8 @@ Affected Files:
      userdata/user.cfg             |  14 &plusmn;
      11 files changed, 72 insertions(+), 544 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00336
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00338
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00336
+ [2]: Issues.Issues
+ [3]: Issues.00338
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=76d08c44c300b1f18e6c56817ddaa38ad6521160

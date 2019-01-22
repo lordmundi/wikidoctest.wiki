@@ -139,10 +139,10 @@ Affected Files:
      src/plugins/win32                               |    8 +
      56 files changed, 3058 insertions(+), 434 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00133
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00135
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00133
+ [2]: Issues.Issues
+ [3]: Issues.00135
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=3ea1cfd234dca5d0d66342d8756758f6a9d2fdbc
  [6]: /gitweb/?p=edge;a=commit;h=650bfa20b78efafd1c59cdbcafa5c17b4800dd8c
  [7]: /gitweb/?p=edge;a=commit;h=09d6b7cc3a6f1669762d9f02eb9c488693fde323

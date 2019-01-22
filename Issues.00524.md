@@ -43,7 +43,7 @@ This is a request for a command line option (such as the -quality argument) that
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00523
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00525
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00523
+ [2]: Issues.Issues
+ [3]: Issues.00525
+ [4]: Profiles.Frankie "Contact Info"

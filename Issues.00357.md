@@ -102,10 +102,10 @@ Affected Files:
      gui/dcomm_client_auto_reconnect.tcl | 157 ++++++++++++++++++++++++++++++++++++
      3 files changed, 159 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00356
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00358
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00356
+ [2]: Issues.Issues
+ [3]: Issues.00358
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=ef5c7d35ac58ad2d3c501545af1bc0629d57f3ba
  [6]: /gitweb/?p=edge;a=commit;h=3e43b2f2f30ab2818a9a2f3cfe66afc6cb371b5f
  [7]: /gitweb/?p=edge;a=commit;h=25437d85438dc5fc4345e12cf3081bbebd891281

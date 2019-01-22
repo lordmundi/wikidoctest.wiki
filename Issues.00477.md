@@ -57,10 +57,10 @@ Affected Files:
     lib_Linux_FC3/libjpeg.so.62.0.0 | Bin 135716 -> 119352 bytes
      1 file changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00476
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00478
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Rmolina3
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PlanetWCSPatch130228ReleaseNotes
+ [1]: Issues.00476
+ [2]: Issues.Issues
+ [3]: Issues.00478
+ [4]: Profiles.Rmolina3
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Graphics.PlanetWCSPatch130228ReleaseNotes
  [7]: /gitweb/?p=edge;a=commit;h=d6872efb58d23a6153ee4b58adce001e36cb983c

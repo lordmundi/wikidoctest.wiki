@@ -52,7 +52,7 @@ I can work around this by making a symbolic link (lib\_Win64/orbital\_body\_tran
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00638
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00640
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00638
+ [2]: Issues.Issues
+ [3]: Issues.00640
+ [4]: Profiles.Dbankie

@@ -43,8 +43,8 @@ The issue was noticed when a blank config was being used and a node called "Bott
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00064
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00066
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00064
+ [2]: Issues.Issues
+ [3]: Issues.00066
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad

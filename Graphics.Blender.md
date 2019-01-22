@@ -44,6 +44,6 @@ If you quit blender, and bring it back up, and select File→Import, [you should
 At this point… I only use Blender for import/export!
 
  [1]: http://www.blender.org
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.BlenderFC6 "Intro"
+ [2]: Graphics.BlenderFC6 "Intro"
  [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender_prefs_filepaths1.png
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender_import_select_wavefront.png

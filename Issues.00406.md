@@ -113,11 +113,11 @@ Affected Files:
     src/plugins/dsp_script.c | 24 ++++++++++++++++++++++&plusmn;
      1 file changed, 23 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00405
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00407
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00452
+ [1]: Issues.00405
+ [2]: Issues.Issues
+ [3]: Issues.00407
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00452
  [6]: /gitweb/?p=edge;a=commit;h=0bb222f02e53afda051b03eb7bdeae654c897c1d
  [7]: /gitweb/?p=edge;a=commit;h=ef063aaa2961515dd7ca5601884ec332cad00445
  [8]: /gitweb/?p=edge;a=commit;h=85b50bd32bfc3d2fc724254313db139c39ef8595

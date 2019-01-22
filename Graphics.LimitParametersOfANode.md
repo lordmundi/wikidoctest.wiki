@@ -22,6 +22,6 @@ For example:
 
 « [Using the doug cmd tcl command][1] | [EDGE User’s Guide][2] | [Adding a camera with a fixed field of view][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCmdTclCommand
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CameraWithFixedFieldOfView
+ [1]: Graphics.UsingTheDougCmdTclCommand
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.CameraWithFixedFieldOfView

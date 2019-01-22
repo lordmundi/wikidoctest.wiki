@@ -45,7 +45,7 @@ doug.plugin -autoload dsp_state state.load mystatefile
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00310
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00312
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00310
+ [2]: Issues.Issues
+ [3]: Issues.00312
+ [4]: Profiles.Brad

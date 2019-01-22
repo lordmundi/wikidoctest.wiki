@@ -178,11 +178,11 @@ Affected Files:
      src.dist/scripts/remote_commanding_client.tcl |   6 ++
      2 files changed, 69 insertions(+), 70 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00149
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00151
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RemoteCommandingCapability
+ [1]: Issues.00149
+ [2]: Issues.Issues
+ [3]: Issues.00151
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.RemoteCommandingCapability
  [6]: /gitweb/?p=edge;a=commit;h=51c0f1e48a28a1d8192bb7a997a6a88ffc2d69ba
  [7]: /gitweb/?p=edge;a=commit;h=7d3d6446aaf3e8097a282b55cd07b46468a75d07
  [8]: /gitweb/?p=edge;a=commit;h=45c535815019f1a06320473da1eab5c60a0b1217

@@ -41,7 +41,7 @@ this is a note to ask for more 64 bit testing. Some customers have reported that
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00127
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00129
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00127
+ [2]: Issues.Issues
+ [3]: Issues.00129
+ [4]: Profiles.Frankie "Contact Info"

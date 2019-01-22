@@ -108,9 +108,9 @@ I had a number of issues getting this to work. Here are some issues:
 
 « [Extending Doug With Tcl Commands][1] | [NewbieIndex][2] | [Clone Cube With Open GL][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeExtendingDougWithTcl
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDrawingWithOpenGL
+ [1]: Graphics.NewbieCubeExtendingDougWithTcl
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeDrawingWithOpenGL
  [4]: http://www.gimp.org
  [5]: javascript:toggleObj('gimp_new','hide','Create New Image','Hide','')
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dice-image-gimp-new.png ""

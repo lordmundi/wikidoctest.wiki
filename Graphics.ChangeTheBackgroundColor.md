@@ -27,7 +27,7 @@ The background color is set as a DEFINE and is defaulted in edge\_settings.cfg (
 
 To make it completely black, you would use "000000".
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConfigureStars
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MirrorNodePositionAndAttitudeIntoAnother
+ [1]: Graphics.ConfigureStars
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.MirrorNodePositionAndAttitudeIntoAnother
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/change_bg_color.jpg "EDGE Background Color GUI"

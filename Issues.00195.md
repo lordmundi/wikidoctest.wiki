@@ -43,7 +43,7 @@ It might be beat if a loader plugin could report a completion percentage and upd
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00194
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00196
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00194
+ [2]: Issues.Issues
+ [3]: Issues.00196
+ [4]: Profiles.Brad

@@ -20,7 +20,7 @@ A typical first step to confirm a good installation of EDGE is to run the benchm
 
 « [Running with a Simple Scene][1] | [EDGE User’s Guide][2] | [Basic EDGE navigation][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningWithASimpleScene
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EngineeringGraphicsForDummies
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.VideoCards "Vendor Specs"
+ [1]: Graphics.RunningWithASimpleScene
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.EngineeringGraphicsForDummies
+ [4]: Graphics.VideoCards "Vendor Specs"

@@ -83,8 +83,8 @@ Affected Files:
      &hellip;/transforms/orbital_transform_jeod3_mod2.cpp    |  24 +&plusmn;-
      27 files changed, 192 insertions(+), 30 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00535
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00537
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00535
+ [2]: Issues.Issues
+ [3]: Issues.00537
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=d4ee1ba7114163fe8806d2bc29f6a50575afc482

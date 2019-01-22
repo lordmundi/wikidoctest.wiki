@@ -57,9 +57,9 @@ Affected Files:
     .doug_cshrc | 2 &plusmn;
      1 file changed, 1 insertion(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00083
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00085
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PiecesOfModelsFlickeringWhenFarAway
+ [1]: Issues.00083
+ [2]: Issues.Issues
+ [3]: Issues.00085
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.PiecesOfModelsFlickeringWhenFarAway
  [6]: /gitweb/?p=edge;a=commit;h=ae591e1340fd610f5b08ac48819ad602f8917b01

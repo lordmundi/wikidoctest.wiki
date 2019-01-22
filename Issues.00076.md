@@ -55,8 +55,8 @@ Affected Files:
     gui/interface_libraries/math_utils_library.tcl | 252 +++++++++++++++++++++++&plusmn;
      1 file changed, 242 insertions(+), 10 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00075
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00077
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00075
+ [2]: Issues.Issues
+ [3]: Issues.00077
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=e90c1b1feadb5413cb4c897c5c861016b4d952cb

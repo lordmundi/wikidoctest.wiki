@@ -39,7 +39,7 @@ Now that we increased ztiles to 6, we can see the ztile boundaries in the planet
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00101
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00103
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00101
+ [2]: Issues.Issues
+ [3]: Issues.00103
+ [4]: Profiles.Frankie "Contact Info"

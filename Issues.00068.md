@@ -87,10 +87,10 @@ Affected Files:
      states/BASE_CEV           | 2360 ++++++++++++++++++++++++++&plusmn;-----------------
      4 files changed, 1630 insertions(+), 944 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00067
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00069
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00067
+ [2]: Issues.Issues
+ [3]: Issues.00069
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=30de7215eeb5e89c8c2341536fd2722327bd30d4
  [6]: /gitweb/?p=edge;a=commit;h=3d26c9c88693a228d2b7bcbbb6cd5295e83161c0
  [7]: /gitweb/?p=edge;a=commit;h=a6915b3d8f88aa9b199d1bb5c93a09925185d9b1

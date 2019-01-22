@@ -70,9 +70,9 @@ Affected Files:
     gui/keybinds.tcl | 16 +++++++&plusmn;-------
      1 file changed, 8 insertions(+), 8 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00171
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00173
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00171
+ [2]: Issues.Issues
+ [3]: Issues.00173
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=01b4a9373fe3947e35a7d12e6ab02e729af7bfd4
  [6]: /gitweb/?p=edge;a=commit;h=ffc67a180b6e851a4b9bb37c8fa572d1486ec435

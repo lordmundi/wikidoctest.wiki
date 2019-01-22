@@ -70,9 +70,9 @@ Affected Files:
     src/plugins/dsp_acloader.c | 82 +++++++++++++++++++++++++++++&plusmn;---------------
      1 file changed, 54 insertions(+), 28 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00338
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00340
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00338
+ [2]: Issues.Issues
+ [3]: Issues.00340
+ [4]: Profiles.Brad
  [5]: /gitweb/?p=edge;a=commit;h=30bdc67bd6fd822f23e6bd0008f85c6f1d0611ed
  [6]: /gitweb/?p=edge;a=commit;h=e645c5edbaf2618c08a4f22e08989bf27b1c9555

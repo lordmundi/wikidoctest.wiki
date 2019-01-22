@@ -79,9 +79,9 @@ Affected Files:
     src/plugins/dsp_trail.c | 6 +++&plusmn;-
      1 file changed, 4 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00429
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00431
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00429
+ [2]: Issues.Issues
+ [3]: Issues.00431
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=bf8b929c1ee0a2a62080026410908bf3bee04ff9
  [6]: /gitweb/?p=edge;a=commit;h=fa205ec12c5822d9da0daa201e92fdeafca9abc3

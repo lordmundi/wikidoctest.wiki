@@ -58,8 +58,8 @@ Affected Files:
      gui/cam_targets_rel.tcl | 969 ++++++++++++++++++++++++++++++++++++++++++++++++
      2 files changed, 970 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00030
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00032
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00030
+ [2]: Issues.Issues
+ [3]: Issues.00032
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=9c9b4b3d8dc0b3268f3378caf02596fc2e580e0e

@@ -15,6 +15,6 @@ To tell cctv to not draw the viewport borders, adjust the command-line options f
                     -plugin cctv        '-nofocusdraw -nofocus'
                     ...
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DisableRightClickMenus
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ModelingGuidelines
+ [1]: Graphics.DisableRightClickMenus
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ModelingGuidelines

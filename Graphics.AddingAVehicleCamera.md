@@ -18,6 +18,6 @@ Correspondingly, you need to specify the the pan node and tilt node in 2 places:
 1.  Create a file under $DSP\_USER\_OPTION\_PATH called "cam.user". "DSP\_USER\_OPTION\_PATH" defaults to "$USERDATA/options". In the file called cam.user, use the same syntax as the existing file at "./options/cam.default". These files are both sourced by keybinds.tcl and sets up the corresponding arrays so that point #1 above is honored. The syntax for this is specified in the cam.default file. It basically specifies what pan/tilt nodes to use, the limits, the polarity (for example if pushing the right arrow on the keyboard should increment or decrement the pan angle), and vehicle name (to specify that a camera is actually tied to a vehicle and is not free_flying in space). Again, see cam.default for syntax. 
 2.  When creating the cameras in the "DSP\_CONFIG→DATA→SCENE\_LOAD→CAMERAS" block, make sure you specify a "pan\_node" and "tilt\_node" for the camera. They syntax for this is outlined in userdata/user.cfg.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingACamera
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingATclScript
+ [1]: Graphics.AddingACamera
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.AddingATclScript

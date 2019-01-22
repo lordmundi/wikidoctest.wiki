@@ -43,8 +43,8 @@ OSX Support of EDGE for Mac Users
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00077
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00079
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Skorkows
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00077
+ [2]: Issues.Issues
+ [3]: Issues.00079
+ [4]: Profiles.Skorkows
+ [5]: Profiles.Frankie "Contact Info"

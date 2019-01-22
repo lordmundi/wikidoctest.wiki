@@ -55,7 +55,7 @@ Linux separators don't work on Windows, and Windows separators don't work on Lin
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00637
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00639
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00637
+ [2]: Issues.Issues
+ [3]: Issues.00639
+ [4]: Profiles.Dbankie

@@ -127,4 +127,4 @@ Width has nothing to do with anything. IMHO, environment variables named "WIDTH"
 
 « | [NewbieIndex][1] | »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
+ [1]: Graphics.NewbieIndex

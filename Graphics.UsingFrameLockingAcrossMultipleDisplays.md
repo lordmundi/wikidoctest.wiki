@@ -93,6 +93,6 @@ So there are really only two sets of data that the user can customize. The dcomm
 
 « [Creating multi-headed displays][1] | [EDGE User’s Guide][2] | [Allowing For Offscreen Light Flares And Blooms][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CreatingMulti-headedDisplays
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AllowingForOffscreenLightFlaresAndBlooms
+ [1]: Graphics.CreatingMulti-headedDisplays
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.AllowingForOffscreenLightFlaresAndBlooms

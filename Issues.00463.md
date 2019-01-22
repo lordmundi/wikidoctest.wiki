@@ -57,8 +57,8 @@ Affected Files:
     gui/joystick2_demo.tcl | 14 ++++++++&plusmn;----
      1 file changed, 9 insertions(+), 5 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00462
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00464
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00462
+ [2]: Issues.Issues
+ [3]: Issues.00464
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=e7abf01498cfb71623a88b763029281dd30ea678

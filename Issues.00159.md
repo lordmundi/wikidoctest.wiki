@@ -79,10 +79,10 @@ Affected Files:
     src.dist/plugins/dsp_fltloader.c | 26 ++++++++++++++++++++&plusmn;----
      1 file changed, 21 insertions(+), 5 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00158
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00160
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00158
+ [2]: Issues.Issues
+ [3]: Issues.00160
+ [4]: Profiles.Frankie "Contact Info"
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/0001-Issue-00159-Fixed-.-bug-and-added-warnings.patch
  [6]: /gitweb/?p=edge;a=commit;h=53fb03db9c4a9c97d4f8e175913f382e367a2e5f
  [7]: /gitweb/?p=edge;a=commit;h=75af16db0b39bba50ca79500fb52cf0ddd6c8b06

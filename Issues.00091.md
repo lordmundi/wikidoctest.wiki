@@ -43,8 +43,8 @@ a benchmark utility that will let users and developers quantify changes in perfo
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00090
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00092
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.VideoCards "Vendor Specs"
+ [1]: Issues.00090
+ [2]: Issues.Issues
+ [3]: Issues.00092
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.VideoCards "Vendor Specs"

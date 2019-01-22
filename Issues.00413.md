@@ -55,11 +55,11 @@ The red and blue channels disabled
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00412
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00414
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00353
+ [1]: Issues.00412
+ [2]: Issues.Issues
+ [3]: Issues.00414
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
+ [6]: Issues.00353
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/rgb_channel_scaling.jpg
  [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/rgb_channel_scaling.jpg

@@ -100,10 +100,10 @@ Affected Files:
      eng_graph.pkg             | Bin 607407 -> 607848 bytes
      4 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00236
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00238
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00236
+ [2]: Issues.Issues
+ [3]: Issues.00238
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=bb53771ceb8444e84bc31ec12bd61a61090991ed
  [6]: /gitweb/?p=edge;a=commit;h=8a07af58bdb394e18308e82232a1c0792d74fbf3
  [7]: /gitweb/?p=edge;a=commit;h=be5f8eafe009735e4f2c2f02b1c836d9ce11f894

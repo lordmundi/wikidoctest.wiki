@@ -45,9 +45,9 @@ Need reference documentation on the canvas plugin describing inputs for Tcl func
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00493
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00495
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Enermw
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGECanvasPluginReference
+ [1]: Issues.00493
+ [2]: Issues.Issues
+ [3]: Issues.00495
+ [4]: Profiles.Enermw
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Graphics.EDGECanvasPluginReference

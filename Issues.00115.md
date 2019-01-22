@@ -84,7 +84,7 @@ dsp\_joystick2.status -connection\_status
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00114
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00116
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00114
+ [2]: Issues.Issues
+ [3]: Issues.00116
+ [4]: Profiles.Frankie "Contact Info"

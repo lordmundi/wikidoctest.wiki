@@ -98,11 +98,11 @@ Affected Files:
      states/BASE_CEV                  |   6 ++&plusmn;--
      4 files changed, 5 insertions(+), 3 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00029
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00031
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Trackcam
+ [1]: Issues.00029
+ [2]: Issues.Issues
+ [3]: Issues.00031
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.Trackcam
  [6]: /gitweb/?p=edge;a=commit;h=c1328f3d859dcff043ffd1968c2a93974b8ef7e0
  [7]: /gitweb/?p=edge;a=commit;h=aa9a3f41babdeac0f2a3cae8fe6481d29791ac53
  [8]: /gitweb/?p=edge;a=commit;h=72f5cc306aa39e9836ef7014baadaddcf31ce531

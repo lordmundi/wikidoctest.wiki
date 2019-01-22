@@ -54,8 +54,8 @@ Affected Files:
      edge_env.sh | 50 ++++++++++++++++++++++++++++++++++++++++++++++++++
      2 files changed, 53 insertions(+), 4 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00339
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00341
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00339
+ [2]: Issues.Issues
+ [3]: Issues.00341
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=27affb24480a8dcbd726f6901ecf7bd0d3bda043

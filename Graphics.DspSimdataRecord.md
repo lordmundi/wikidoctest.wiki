@@ -115,9 +115,9 @@ Depending on the hardware configuration and the options chosen, producing the mo
 
 « [Using Custom Data Formats With the Simdata Plugin][1] | [EDGE User’s Guide][2] | [Ignoring Nodes on DOV Movie Playback][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataCustomData
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.IgnoringNodesOnDOVMoviePlayback
+ [1]: Graphics.DspSimdataCustomData
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.IgnoringNodesOnDOVMoviePlayback
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata-initial.png ""
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata-onetouch.png ""
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata-expanded.png ""

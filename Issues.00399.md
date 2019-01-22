@@ -120,8 +120,8 @@ Affected Files:
      src.dist/plugins/playback/playback.cpp             | 148 +++++++++++++++++&plusmn;--
      36 files changed, 272 insertions(+), 83 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00398
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00400
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
+ [1]: Issues.00398
+ [2]: Issues.Issues
+ [3]: Issues.00400
+ [4]: Profiles.Mark
  [5]: /gitweb/?p=edge;a=commit;h=41a08a3b0323ca42a9b5068413fbcccd453e30ca

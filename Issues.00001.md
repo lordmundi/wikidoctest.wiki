@@ -39,6 +39,6 @@ When ztile is enabled, reflections do not work correctly.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00002
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.Issues
+ [2]: Issues.00002
+ [3]: Profiles.Frankie "Contact Info"

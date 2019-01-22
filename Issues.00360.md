@@ -80,10 +80,10 @@ Affected Files:
     src/doug/doug.c | 228 ++++++++++++++++++++++++++++++++++++++&plusmn;----------------
      1 file changed, 161 insertions(+), 67 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00359
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00361
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00359
+ [2]: Issues.Issues
+ [3]: Issues.00361
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=a0904bdbe7397dde5e4b100e151755ec6dfe5c19
  [7]: /gitweb/?p=edge;a=commit;h=9a0625efb3348aecf8046879ed8f9a5f1b6f0ef2

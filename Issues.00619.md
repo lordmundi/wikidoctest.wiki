@@ -45,8 +45,8 @@ sometimes fonts are tiny! make them scalable.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00618
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00620
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00618
+ [2]: Issues.Issues
+ [3]: Issues.00620
+ [4]: Profiles.Alin
+ [5]: Profiles.Frankie "Contact Info"

@@ -71,9 +71,9 @@ Affected Files:
      gui/lightsoff.tcl | 19 +++++++++++++++++++
      2 files changed, 20 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00220
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00222
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00220
+ [2]: Issues.Issues
+ [3]: Issues.00222
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=71032b86c8e681366f2d7a62e577eacbdf60b05e
  [6]: /gitweb/?p=edge;a=commit;h=79f858e743a69467b7363cd0907bcd2d4218c09c

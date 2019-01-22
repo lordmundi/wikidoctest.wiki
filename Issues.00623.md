@@ -53,8 +53,8 @@ Affected Files:
     reconfigs/reconfig_ISS | 1 -
      1 file changed, 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00622
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00624
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00622
+ [2]: Issues.Issues
+ [3]: Issues.00624
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=179c10d94d0898c123ded70c94370e923c8ec02b

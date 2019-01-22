@@ -90,7 +90,7 @@ One you have included the package in your script, you can use the following comm
 
 « [Import Lightwave models into EDGE][1] | [EDGE User’s Guide][2] | [Remote Commanding Capability][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImportLightwave
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RemoteCommandingCapability
+ [1]: Graphics.ImportLightwave
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.RemoteCommandingCapability
  [4]: http://en.wikipedia.org/wiki/Zero_configuration_networking

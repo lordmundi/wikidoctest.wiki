@@ -41,7 +41,7 @@ When running under Mac OS X 10.11 (El Capitan), the menu bar and focus on the DO
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00569
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00571
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Ezcrues
+ [1]: Issues.00569
+ [2]: Issues.Issues
+ [3]: Issues.00571
+ [4]: Profiles.Ezcrues

@@ -94,9 +94,9 @@ Affected Files:
      include/tcltk8.6.6/tkPlatDecls.h        |  176 +
      29 files changed, 35166 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00623
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00625
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00623
+ [2]: Issues.Issues
+ [3]: Issues.00625
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=ae98fcc2a1e833f469fe47799bb79ae7b55abd75
  [6]: /gitweb/?p=edge;a=commit;h=a7a5e328467fe96ec9ee6b31f137397191bcf952

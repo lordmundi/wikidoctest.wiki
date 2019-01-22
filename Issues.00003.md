@@ -43,8 +43,8 @@ When water is viewed at the highest resolutions, it may show up as black texture
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00002
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00004
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00002
+ [2]: Issues.Issues
+ [3]: Issues.00004
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad

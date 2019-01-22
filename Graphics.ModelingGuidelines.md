@@ -34,8 +34,8 @@ This is a working document. Feel free to add your suggestions (add comments as n
 
 « [Removing Viewport Borders][1] | [EDGE User’s Guide][2] | [Import Blender models into EDGE][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RemovingViewportBorders
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImportBlender
+ [1]: Graphics.RemovingViewportBorders
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ImportBlender
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender_cube.jpg "Blender Cube"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Documents "Wiki articles:"
+ [5]: Graphics.Documents "Wiki articles:"

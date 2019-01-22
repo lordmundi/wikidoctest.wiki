@@ -56,8 +56,8 @@ Affected Files:
      states/BASE_CEV        | 23 ++++++&plusmn;---------------
      3 files changed, 13 insertions(+), 24 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00032
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00034
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Evelyn
+ [1]: Issues.00032
+ [2]: Issues.Issues
+ [3]: Issues.00034
+ [4]: Profiles.Evelyn
  [5]: /gitweb/?p=edge;a=commit;h=9d5dd9221c187a27f1989dca3bbc7a92e1229ca7

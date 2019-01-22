@@ -55,8 +55,8 @@ Affected Files:
      plugin_Win32/dsp_canvas.dll    | Bin 520933 -> 520933 bytes
      3 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00539
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00541
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00539
+ [2]: Issues.Issues
+ [3]: Issues.00541
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=52d466455d89fe308f382970a22f64d2f349fca1

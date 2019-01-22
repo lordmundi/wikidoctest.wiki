@@ -90,8 +90,8 @@ Save the state of the cube while it is visible, then return to it.
 
 « [Beyond Black][1] | [NewbieIndex][2] | [Decoration][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeBeyondBlack
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDecoration
+ [1]: Graphics.NewbieCubeBeyondBlack
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeDecoration
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-newbie-state-save.png ""
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-state-load.png ""

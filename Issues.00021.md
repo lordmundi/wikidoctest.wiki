@@ -39,7 +39,7 @@ In chute\_graphics.h, the "att" variable in the "CHUTE\_GRAPHICS\_ELEMENT\_OUT" 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00020
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00022
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00020
+ [2]: Issues.Issues
+ [3]: Issues.00022
+ [4]: Profiles.Frankie "Contact Info"

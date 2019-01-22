@@ -77,9 +77,9 @@ Affected Files:
      gui/html/templates/xml_status.tmpl | 8 ++++++++
      3 files changed, 20 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00447
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00449
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00447
+ [2]: Issues.Issues
+ [3]: Issues.00449
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=a0889c5a988f9d94384da920d9458a1ac22ef010
  [6]: /gitweb/?p=edge;a=commit;h=92a93f0ee7b728c2642327908cde8aa98f8a519c

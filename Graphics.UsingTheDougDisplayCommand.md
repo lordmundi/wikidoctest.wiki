@@ -196,7 +196,7 @@ If the above examples are not enough info, or you need more information about a 
 
 « [Using the doug plugin command][1] | [EDGE User’s Guide][2] | [Using the doug scene command][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougPluginCommand
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougSceneCommand
+ [1]: Graphics.UsingTheDougPluginCommand
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingTheDougSceneCommand
  [4]: javascript:toggleObj('togglecode_id0','hide','Show DOUG_DISPLAY_cmd source code','Show DOUG_DISPLAY_cmd source code','')

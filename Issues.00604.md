@@ -129,10 +129,10 @@ Affected Files:
      src/Togl2.1-SnapPy/toglNSOpenGL.c | 6 +++&plusmn;-
      2 files changed, 5 insertions(+), 3 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00603
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00605
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00603
+ [2]: Issues.Issues
+ [3]: Issues.00605
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=2f9eb20e6d3c4fffa3f243c9c81cdc388f29088e
  [6]: /gitweb/?p=edge;a=commit;h=9944d3dae131939e05d909aaa8fbcd3844f483e2
  [7]: /gitweb/?p=edge;a=commit;h=c931a8ccad0750a672d09d94ab53f820daf62f15

@@ -2451,7 +2451,7 @@ If the above examples are not enough info, or you need more information about a 
 
 « [Using the FOV overlay][1] | [EDGE User’s Guide][2] | [Using the doug callback command][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ShowActualFOV
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCallbackCommand
+ [1]: Graphics.ShowActualFOV
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingTheDougCallbackCommand
  [4]: javascript:toggleObj('togglecode_id0','hide','Show DOUG_NODE_cmd source code','Show DOUG_NODE_cmd source code','')

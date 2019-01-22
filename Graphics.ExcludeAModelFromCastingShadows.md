@@ -30,6 +30,6 @@ As you can see, the node listing in that block can also include a wildcard chara
 
 Another way you could do this if the items you want to exclude are not nodes, is to exclude a specific material from casting shadows. This is done in the "DSP\_SPEEDTEST → MATERIAL\_TEXTURES" block. You can see examples of this and all of the possible field definitions in $EDGE_HOME/configs/speedy.cfg. Check out the comments in that file. This will allow you to define material settings anywhere a particular texture name is used on a model and in those material settings, one of the possible fields is "disable(shadows)". Again, see speedy.cfg for more details.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ExcludeAModelFromAView
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningFullscreen
+ [1]: Graphics.ExcludeAModelFromAView
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.RunningFullscreen

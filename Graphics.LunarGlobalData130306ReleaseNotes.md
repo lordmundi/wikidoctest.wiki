@@ -94,4 +94,4 @@ Run EDGE normally. This patch should not change any existing behavior other than
  [5]: #toc4
  [6]: #toc5
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_lunar_global_comparison_large.jpg
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Download.Download
+ [8]: Download.Download

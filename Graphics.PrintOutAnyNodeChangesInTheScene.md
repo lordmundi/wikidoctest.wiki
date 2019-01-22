@@ -30,6 +30,6 @@ While the plugin is loaded, you can enable or disable the node change printouts 
 
 For reference, the source code will be in "src.dist/plugins/examples". If you want to build it, you can copy it up a directory to "src.dist/plugins" and type "make".
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PerformImageDistortion
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImprovingFramerates
+ [1]: Graphics.PerformImageDistortion
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ImprovingFramerates

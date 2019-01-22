@@ -73,9 +73,9 @@ Affected Files:
      src/dsp/mac       | 26 ++++++++++++&plusmn;------------
      2 files changed, 15 insertions(+), 15 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00421
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00423
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00421
+ [2]: Issues.Issues
+ [3]: Issues.00423
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=1c9aa1863df2be8ca3bc114ff593f3d59aebb0ee
  [6]: /gitweb/?p=edge;a=commit;h=2d0e0a7360378ffce57fcf1623dacdb29dd27014

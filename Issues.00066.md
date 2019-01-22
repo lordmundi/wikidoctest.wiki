@@ -99,11 +99,11 @@ Affected Files:
      gui/cev_plume_drive.tcl | 98 ++++++++++++++++++++++++++++++++++++++&plusmn;---------
      2 files changed, 123 insertions(+), 65 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00065
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00067
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Release20
+ [1]: Issues.00065
+ [2]: Issues.Issues
+ [3]: Issues.00067
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.Release20
  [6]: /gitweb/?p=edge;a=commit;h=2b94bd89faa9f1aa634a244fa1b40fb7e6bc563c
  [7]: /gitweb/?p=edge;a=commit;h=7f637a6e6de3387352d3ea0d855dc40a2a118341
  [8]: /gitweb/?p=edge;a=commit;h=f85986ddccbea1d26b420444a378746495f7a06b

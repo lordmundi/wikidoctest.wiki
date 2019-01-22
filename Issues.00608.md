@@ -41,7 +41,7 @@ the WCS video stuff seems to have broken in 2.4. Going to the /video URL just sh
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00607
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00609
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00607
+ [2]: Issues.Issues
+ [3]: Issues.00609
+ [4]: Profiles.Frankie "Contact Info"

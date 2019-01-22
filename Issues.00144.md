@@ -45,7 +45,7 @@ many of the sim folks have asked for a way to visualize certain frames (such as 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00143
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00145
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00143
+ [2]: Issues.Issues
+ [3]: Issues.00145
+ [4]: Profiles.Frankie "Contact Info"

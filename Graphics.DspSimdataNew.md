@@ -108,11 +108,11 @@ The simdata controls largely function as normal, but note that you are controlli
 
 « [Customizing the view layout][1] | [EDGE User’s Guide][2] | [Simdata API File Reference page][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DisplayContext
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReferenceNew
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdata
+ [1]: Graphics.DisplayContext
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ApiFileReferenceNew
+ [4]: Graphics.DspSimdata
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_sim_data.jpg ""
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00028
+ [6]: Issues.00028
  [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata_live.png ""
  [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata_live_running.png ""

@@ -45,12 +45,12 @@ For help exporting blender models to AC3D, see the following articles:
 
 « [Modeling Guidelines][1] | [EDGE User’s Guide][2] | [Import Lightwave models into EDGE][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ModelingGuidelines
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImportLightwave
+ [1]: Graphics.ModelingGuidelines
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ImportLightwave
  [4]: http://www.blender3d.org/cms/Import___Export.5.0.html
  [5]: http://mediawiki.blender.org/index.php/Scripts/Manual/Export/AC3D
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Blender
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingAModel
+ [6]: Graphics.Blender
+ [7]: Graphics.AddingAModel
  [8]: http://wiki.flightgear.org/flightgear_wiki/index.php?title=Normals_and_Transparency_Tutorial
  [9]: http://wiki.flightgear.org/Normals_and_Transparency_Tutorial

@@ -56,7 +56,7 @@ The syntax for a node:
 
 « [Using the Tree Editor Tool][1] | [EDGE User’s Guide][2] | [Adding a model][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.TreeEditor
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingAModel
+ [1]: Graphics.TreeEditor
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.AddingAModel
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/node_selection_menu.jpg ""

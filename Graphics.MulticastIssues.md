@@ -66,7 +66,7 @@ If you can't get multicast to work (perhaps the config changes required are not 
     
       &mdash; [vetter][4] June 26, 2007, at 03:49 PM
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Lab.MulticastTester
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConnectingClientsToManagerWithoutMulticast
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMPatch071120ReleaseNotes
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Vetter
+ [1]: Lab.MulticastTester
+ [2]: Graphics.ConnectingClientsToManagerWithoutMulticast
+ [3]: Graphics.DCOMMPatch071120ReleaseNotes
+ [4]: Profiles.Vetter

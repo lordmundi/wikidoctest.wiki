@@ -53,8 +53,8 @@ Affected Files:
     gui/lightning_test.tcl | 2 ++
      1 file changed, 2 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00367
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00369
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00367
+ [2]: Issues.Issues
+ [3]: Issues.00369
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=70b6fa89e605c2004cc2c2d2c730839a8c55136c

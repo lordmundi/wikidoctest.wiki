@@ -43,8 +43,8 @@ Cores if user inputs 0 or uses backspaces.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00187
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00189
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Evelyn
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00187
+ [2]: Issues.Issues
+ [3]: Issues.00189
+ [4]: Profiles.Evelyn
+ [5]: Profiles.Brad

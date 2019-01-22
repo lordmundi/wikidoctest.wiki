@@ -54,8 +54,8 @@ Affected Files:
      configs/planet2.cfg | 27 ++++++++++++++++++++++++&plusmn;-
      2 files changed, 29 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00175
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00177
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00175
+ [2]: Issues.Issues
+ [3]: Issues.00177
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=96615352132b78d17ec5e24e5276b2c48c7ffd0f

@@ -123,10 +123,10 @@ Affected Files:
      gui/web_commanding_server.tcl                      |  266 &plusmn;
      19 files changed, 10657 insertions(+), 13 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00392
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00394
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00392
+ [2]: Issues.Issues
+ [3]: Issues.00394
+ [4]: Profiles.Frankie "Contact Info"
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/mobile_wcs1.jpg
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/mobile_wcs1.jpg
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/mobile_wcs2.jpg

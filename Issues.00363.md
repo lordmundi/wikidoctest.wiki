@@ -53,8 +53,8 @@ Affected Files:
     configs/iss.cfg | 1 +
      1 file changed, 1 insertion(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00362
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00364
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Ddeno
+ [1]: Issues.00362
+ [2]: Issues.Issues
+ [3]: Issues.00364
+ [4]: Profiles.Ddeno
  [5]: /gitweb/?p=edge;a=commit;h=7d725d27d6b8fb346546cf09b113f95a9d6b2f1e

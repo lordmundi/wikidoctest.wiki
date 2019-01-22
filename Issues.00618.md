@@ -166,11 +166,11 @@ Affected Files:
      src/plugins/dsp_coneatron2.cpp | 16 ++++++&plusmn;---
      5 files changed, 57 insertions(+), 33 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00617
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00619
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEConeatronPluginReference
+ [1]: Issues.00617
+ [2]: Issues.Issues
+ [3]: Issues.00619
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.EDGEConeatronPluginReference
  [6]: /gitweb/?p=edge;a=commit;h=b91f16e0bd2bf962eafc44da2d56e6a7ece3b513
  [7]: /gitweb/?p=edge;a=commit;h=a98dba285a23805035f299c41d7c3bde945f93e0
  [8]: /gitweb/?p=edge;a=commit;h=cbe2ba7477b01107edc5d31f7f3c51b6f01717ef

@@ -83,10 +83,10 @@ Affected Files:
     src/plugins/dsp_cctv.c | 121 ++++++++++++++++++++++++++++++++++++++++++&plusmn;-----
      1 file changed, 107 insertions(+), 14 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00529
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00531
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00529
+ [2]: Issues.Issues
+ [3]: Issues.00531
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=5bccc70180b18d1e284cec75be1586dd9762105f
  [6]: /gitweb/?p=edge;a=commit;h=8d3957a4f6005736afe585d0215345f324c5b89e
  [7]: /gitweb/?p=edge;a=commit;h=ea7f80c45d7b0783cf6e85886a3277f5093f30be

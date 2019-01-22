@@ -61,9 +61,9 @@ Affected Files:
     gui/web_commanding_server.tcl | 11 +++++++&plusmn;--
      1 file changed, 8 insertions(+), 3 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00614
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00616
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mmcfarla
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00614
+ [2]: Issues.Issues
+ [3]: Issues.00616
+ [4]: Profiles.Mmcfarla
+ [5]: Profiles.Frankie "Contact Info"
  [6]: /gitweb/?p=edge;a=commit;h=2c6b2aca3b7e089df11ce4e017eef5c5d514e490

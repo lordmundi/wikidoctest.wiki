@@ -55,8 +55,8 @@ Affected Files:
      src.dist/plugins/examples/default_stars_vs.c | 66 ++++++++++++++++++++++++++++
      3 files changed, 110 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00625
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00627
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00625
+ [2]: Issues.Issues
+ [3]: Issues.00627
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=3909da714cba1c34b1625a57a4cbeb24939b6646

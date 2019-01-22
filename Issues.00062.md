@@ -77,10 +77,10 @@ Affected Files:
     gde.csh | 2 &plusmn;
      1 file changed, 1 insertion(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00061
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00063
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00061
+ [2]: Issues.Issues
+ [3]: Issues.00063
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=8689b31ca752a87c4b2887d02f38205bd3e29974
  [6]: /gitweb/?p=edge;a=commit;h=ab713982312d932562115e0986863d5b0bb4676a
  [7]: /gitweb/?p=edge;a=commit;h=71d7db286e2c80f6bdd1d26cbc6107bd2f9e6beb

@@ -132,10 +132,10 @@ Affected Files:
      src.dist/includes/tkIntDecls8.5.8.h   |   2 &plusmn;
      32 files changed, 143 insertions(+), 21 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00203
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00205
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00203
+ [2]: Issues.Issues
+ [3]: Issues.00205
+ [4]: Profiles.Frankie "Contact Info"
  [5]: https://graphics.jsc.nasa.gov/public_files/doug_timing_profiler.avi
  [6]: /gitweb/?p=edge;a=commit;h=e5ae6b793ad191223a7c9cdc6a57aa22f027beff
  [7]: /gitweb/?p=edge;a=commit;h=f6aef9f8231560efc631bff576b48c8284cc5873

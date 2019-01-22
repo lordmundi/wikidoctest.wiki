@@ -19,14 +19,14 @@
 *   [DOUG\_Comm\_Guide_Rev1.doc][10] 
 *   [Constellation - Level 2 Coordinate Systems / EDGE Baseline Guide][11]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEUsageAgreement
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ModelingGuidelines
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EngineeringGraphicsForDummies
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReference
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DougPluginFunctionReference
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DOUGPluginAPIReference
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEPerformanceCaseStudyOnNVIDIA8600MGT
+ [1]: Graphics.CEVUserGuide10
+ [2]: Graphics.EDGEUsageAgreement
+ [3]: Graphics.ModelingGuidelines
+ [4]: Graphics.EngineeringGraphicsForDummies
+ [5]: Graphics.ApiFileReference
+ [6]: Graphics.DougPluginFunctionReference
+ [7]: Graphics.DOUGPluginAPIReference
+ [8]: Graphics.EDGEPerformanceCaseStudyOnNVIDIA8600MGT
  [9]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/DOUG_Plugin_Guide.doc
  [10]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/DOUG_Comm_Guide_Rev1.doc
  [11]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/Constellation-Level2_Coordinate_System.doc

@@ -62,8 +62,8 @@ To make things even easier to toggle fullscreen on and off, and toggle the blipp
 
 « [Exclude A Model From Casting Shadows][1] | [EDGE User’s Guide][2] | [Running without a border and blipper menu][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ExcludeAModelFromCastingShadows
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningWithoutBorderAndBlipperMenu
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.FullscreenHelper
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.FullscreenHelper2
+ [1]: Graphics.ExcludeAModelFromCastingShadows
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.RunningWithoutBorderAndBlipperMenu
+ [4]: Graphics.FullscreenHelper
+ [5]: Graphics.FullscreenHelper2

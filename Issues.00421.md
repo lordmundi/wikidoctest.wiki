@@ -41,7 +41,7 @@ This is a request for a 64 bit version of DOUG. It is possible that a native 64 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00420
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00422
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00420
+ [2]: Issues.Issues
+ [3]: Issues.00422
+ [4]: Profiles.Frankie "Contact Info"

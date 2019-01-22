@@ -387,7 +387,7 @@ trick.stop(60) |
 
 « [Respin Cube Using Tcl][1] | [NewbieIndex][2] | [Cube Playback With Trick Data][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSpinWithTcl
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSimPlayback
+ [1]: Graphics.NewbieCubeSpinWithTcl
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeSimPlayback
  [4]: http://trick.jsc.nasa.gov

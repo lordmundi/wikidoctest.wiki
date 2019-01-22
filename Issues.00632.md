@@ -292,10 +292,10 @@ Affected Files:
      src/win32.mk               |     3 &plusmn;
      192 files changed, 10 insertions(+), 108156 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00631
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00633
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00631
+ [2]: Issues.Issues
+ [3]: Issues.00633
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=d34adcc4aa42d00457666c2ea7a2f0fdfe1902ae
  [6]: /gitweb/?p=edge;a=commit;h=75cbf8ab3b7245797b9b978d8015367ca8c7250f
  [7]: /gitweb/?p=edge;a=commit;h=a5e244fe5cadc908c6284c7ae75db4f090ec76fb

@@ -55,9 +55,9 @@ Affected Files:
     states/BASE_CEV | 2 &plusmn;
      1 file changed, 1 insertion(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00028
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00030
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DOUGStateFileBatchEditor
+ [1]: Issues.00028
+ [2]: Issues.Issues
+ [3]: Issues.00030
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.DOUGStateFileBatchEditor
  [6]: /gitweb/?p=edge;a=commit;h=1da531902eb24657f85c2bc6e54a84c71c2504b1

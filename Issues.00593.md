@@ -45,9 +45,9 @@ In dsp\_plugin\_common.h there are 3 routines DSF\_LogStatusQ, DSF\_LogWarningQ,
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00592
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00594
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00558
+ [1]: Issues.00592
+ [2]: Issues.Issues
+ [3]: Issues.00594
+ [4]: Profiles.Alin
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Issues.00558

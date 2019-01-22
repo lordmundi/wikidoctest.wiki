@@ -76,8 +76,8 @@ Affected Files:
      src.dist/scripts/doug_mgr_spy/manager_spy.c | 101 ++++++++++++++++++++++++++++
      4 files changed, 215 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00456
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00458
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00456
+ [2]: Issues.Issues
+ [3]: Issues.00458
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=bc820820c345779c2e97f9e279aa461c9c8be192

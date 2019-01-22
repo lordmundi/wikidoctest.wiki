@@ -43,5 +43,5 @@ This indicates that when any translation/rotation is made on camera\_node, the c
 
 **[frankie][1] September 08, 2011, at 05:48 PM:** That's correct Jeff. This configuration is exactly what is already done by default for JimboCam, which is why it works in the above instructions without these extra steps. If you have added your own, you will need to specify that the system node that the camera is parented to is what you want to move when you pan, tilt, roll, and translate using Jeff's commands above.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jjoltes
+ [1]: Profiles.Frankie "Contact Info"
+ [2]: Profiles.Jjoltes

@@ -94,8 +94,8 @@ Affected Files:
      &hellip;/PixelStream/samples/PixelStreamReader.cc       | 219 +++++++++++
      42 files changed, 1662 insertions(+), 1090 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00621
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00623
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00621
+ [2]: Issues.Issues
+ [3]: Issues.00623
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=379021e6eb43cb1b938cfc01c01b42fe8772b6f1

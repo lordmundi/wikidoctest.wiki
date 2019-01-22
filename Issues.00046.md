@@ -55,8 +55,8 @@ Affected Files:
     gui/tree.tcl | 1014 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
      1 file changed, 1014 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00045
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00047
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00045
+ [2]: Issues.Issues
+ [3]: Issues.00047
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=bf375ced1b3d633d639f7db94ea442803d108146

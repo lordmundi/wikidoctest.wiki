@@ -41,7 +41,7 @@ Quality of life improvement: sort the live sims in the Simdata Dlg. Finding my s
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00652
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00654
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00652
+ [2]: Issues.Issues
+ [3]: Issues.00654
+ [4]: Profiles.Dbankie

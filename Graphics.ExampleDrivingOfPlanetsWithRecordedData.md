@@ -131,16 +131,16 @@ This example is visualizing data after a simulation has finished executing and h
 
 « [EDGE 3D TV Tutorial][1] | [EDGE User’s Guide][2] | [Setting up a Control Node][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGE3dTVTutorial
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.SetUpAControlNode
+ [1]: Graphics.EDGE3dTVTutorial
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.SetUpAControlNode
  [4]: http://en.wikipedia.org/wiki/Comma-separated_values
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataNew
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReferenceNew
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataCSV
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserdataDirectory
+ [5]: Graphics.DspSimdataNew
+ [6]: Graphics.ApiFileReferenceNew
+ [7]: Graphics.DspSimdataCSV
+ [8]: Graphics.UserdataDirectory
  [9]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/planet_position_example.csv
  [10]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/planet_positions.api
- [11]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougNodeTclCommand
+ [11]: Graphics.UsingTheDougNodeTclCommand
  [12]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/planet_driving_example_diagram.jpg "Diagram showing the nodes used in this example"
- [13]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Speedfly
+ [13]: Graphics.Speedfly

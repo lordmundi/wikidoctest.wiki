@@ -90,8 +90,8 @@ doug.plugin dsp\_coneatron get -index <n> \[-node\] \[-base\] \[-top\] \[-height
 
 Retrieves cone parameters. The color will be returned in a the form of a hex triplet "#rrggbb".
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEInfoPluginReference
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTrails
+ [1]: Graphics.EDGEInfoPluginReference
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingTrails
  [4]: https://graphics.jsc.nasa.gov/public_files/coneatron_rev3.avi
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/coneatron_170614.png "Coneatron Plugin"

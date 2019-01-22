@@ -331,12 +331,12 @@ For example, here is a more complete set of code including the call to a functio
 
 « [Texture Cube][1] | [NewbieIndex][2] | [NewbieCubeOverlays][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTexturing
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeOverlays
+ [1]: Graphics.NewbieCubeTexturing
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeOverlays
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_open_gl_cube.c
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/open_gl_cube_pic.jpg ""
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/open_gl_and_green_cube_pic.jpg ""
  [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/open_gl_cube_trans_pic.jpg ""
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DougPluginFunctionReference
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DOUGPluginAPIReference
+ [8]: Graphics.DougPluginFunctionReference
+ [9]: Graphics.DOUGPluginAPIReference

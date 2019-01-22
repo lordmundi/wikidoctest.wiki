@@ -73,9 +73,9 @@ Affected Files:
      gui/tkcon.tcl                | 6166 ++++++++++++++++++++++++++++++++++++++++++
      2 files changed, 6237 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00240
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00242
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00240
+ [2]: Issues.Issues
+ [3]: Issues.00242
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=b554444dd4e287fd9a0419f4e915937b4efd8367
  [6]: /gitweb/?p=edge;a=commit;h=fdba440a2873bd5a31f67361fbbf0569f0eca2ab

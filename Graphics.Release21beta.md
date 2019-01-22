@@ -118,9 +118,9 @@ Will add this in when we make a full release
  [9]: #toc8
  [10]: #toc9
  [11]: #toc10
- [12]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [13]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ReleaseNotes
- [14]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00154
- [15]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00183
- [16]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00175
- [17]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataNew
+ [12]: Graphics.CEVUserGuide10
+ [13]: Graphics.ReleaseNotes
+ [14]: Issues.00154
+ [15]: Issues.00183
+ [16]: Issues.00175
+ [17]: Graphics.DspSimdataNew

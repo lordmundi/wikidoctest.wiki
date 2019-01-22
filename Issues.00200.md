@@ -45,8 +45,8 @@ it would be great if the simdata plugin had a button to drop each timestep to an
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00199
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00201
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataRecord
+ [1]: Issues.00199
+ [2]: Issues.Issues
+ [3]: Issues.00201
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.DspSimdataRecord

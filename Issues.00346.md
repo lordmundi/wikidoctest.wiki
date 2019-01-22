@@ -56,8 +56,8 @@ Affected Files:
      shaders/texbmpmap.fs | 4 +&plusmn;-
      2 files changed, 4 insertions(+), 4 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00345
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00347
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00345
+ [2]: Issues.Issues
+ [3]: Issues.00347
+ [4]: Profiles.Brad
  [5]: /gitweb/?p=edge;a=commit;h=fad3c2904f9bc1f3c1a49caf8b9c991e2f5b5453

@@ -45,7 +45,7 @@ the camera types can be hard to override. It would be nice if some of the camera
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00122
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00124
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00122
+ [2]: Issues.Issues
+ [3]: Issues.00124
+ [4]: Profiles.Frankie "Contact Info"

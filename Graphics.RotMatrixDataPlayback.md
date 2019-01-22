@@ -101,5 +101,5 @@ Step 3: Add in a script that will drive the att node after gathering the data fr
 
 Step 4: Add that script to your user.cfg in your GUI block. If you are not familiar with doing this, read about [Display Contexts][2].
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00076
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DisplayContext
+ [1]: Issues.00076
+ [2]: Graphics.DisplayContext

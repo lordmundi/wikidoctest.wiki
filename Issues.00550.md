@@ -64,8 +64,8 @@ Affected Files:
     gui/mirror_nodes.tcl | 62 ++++++++++++++++++++++++++++++++++++++++++++++++++++
      1 file changed, 62 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00549
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00551
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00549
+ [2]: Issues.Issues
+ [3]: Issues.00551
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=6786516717d7f907a9b0767052c141dd342e6277

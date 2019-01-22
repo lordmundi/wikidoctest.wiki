@@ -49,10 +49,10 @@ Note that right now, for orbital sims, the preferred method is to use the DOUG c
 
 « [Driving Flags Over DCOMM][1] | [EDGE User’s Guide][2] | [Timeouts On DCOMM Initialization Of Connection][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DrivingFlagsOverDCOMM
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.TimeoutsOnDCOMMInitializationOfConnection
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMPatch071120ReleaseNotes
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConnectingClientsToManagerWithoutMulticast
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Lab.MulticastTester
+ [1]: Graphics.DrivingFlagsOverDCOMM
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.TimeoutsOnDCOMMInitializationOfConnection
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.DCOMMPatch071120ReleaseNotes
+ [6]: Graphics.ConnectingClientsToManagerWithoutMulticast
+ [7]: Lab.MulticastTester

@@ -54,7 +54,7 @@ Looks like this will be best achieved by two scripts: one to setup animation par
 | Author:  | `Frank Graffagnino`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | Date:    | `Mon Apr 23 15:21:34 2007 -0500`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | Message: | [@00035: Updated plume animation to split animation init and drive 
-Changed the plumes script to perform animation setup at init in one script and the actual driving via show/hide in another script. This lets multi-machine setups have one machine to drive the visibility of plumes but let all clients use the init script to setup the animation parameters. This keeps the clients from all hammering on the manager with the same information. More issue info here: <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00035> @] |
+Changed the plumes script to perform animation setup at init in one script and the actual driving via show/hide in another script. This lets multi-machine setups have one machine to drive the visibility of plumes but let all clients use the init script to setup the animation parameters. This keeps the clients from all hammering on the manager with the same information. More issue info here: <Issues.00035> @] |
 
 Affected Files: 
 
@@ -65,8 +65,8 @@ Affected Files:
      gui/cev_plume_init.tcl  |  18 +++++
      5 files changed, 117 insertions(+), 193 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00034
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00036
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00034
+ [2]: Issues.Issues
+ [3]: Issues.00036
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=98ad84feb0c6eb8f468cbdfa9b155d33aa8bb9a4

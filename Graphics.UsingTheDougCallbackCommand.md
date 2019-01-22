@@ -252,7 +252,7 @@ If the above examples are not enough info, or you need more information about a 
 
 « [Using the doug node tcl command][1] | [EDGE User’s Guide][2] | [Using the doug camera tcl command][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougNodeTclCommand
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCameraTclCommand
+ [1]: Graphics.UsingTheDougNodeTclCommand
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingTheDougCameraTclCommand
  [4]: javascript:toggleObj('togglecode_id0','hide','Show DOUG_CALLBACK_cmd source code','Show DOUG_CALLBACK_cmd source code','')

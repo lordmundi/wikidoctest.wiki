@@ -58,8 +58,8 @@ Affected Files:
      gui/tcl_puts_redirect.tcl | 73 +++++++++++++++++++++++++++++++++++++++++++++++
      4 files changed, 99 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00480
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00482
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00480
+ [2]: Issues.Issues
+ [3]: Issues.00482
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=eeaaf73eaaee2bf07e5e8167f7160ec4ddd22d4e

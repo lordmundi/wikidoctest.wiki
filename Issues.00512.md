@@ -43,7 +43,7 @@ Expected Behaviour: Simdata dialogue, or any other dialogue window (tree view, n
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00511
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00513
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Stoy
+ [1]: Issues.00511
+ [2]: Issues.Issues
+ [3]: Issues.00513
+ [4]: Profiles.Stoy

@@ -93,10 +93,10 @@ Affected Files:
     gui/interface_libraries/math_utils_library.tcl | 12 +++++&plusmn;-----
      1 file changed, 6 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00115
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00117
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jbullock
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00115
+ [2]: Issues.Issues
+ [3]: Issues.00117
+ [4]: Profiles.Jbullock
+ [5]: Profiles.Frankie "Contact Info"
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/0001-Issue-00116-Fixed-typo-in-MxMt.patch
  [7]: /gitweb/?p=edge;a=commit;h=78f9edf239b384dedd03d5ee23fa3b888c9089f8

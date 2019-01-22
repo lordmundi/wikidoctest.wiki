@@ -69,11 +69,11 @@ Affected Files:
      plugin_Win32/dsp_info.dll    | Bin 429438 -> 465983 bytes
      3 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00547
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00549
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00518
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00548
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEInfoPluginReference
+ [1]: Issues.00547
+ [2]: Issues.Issues
+ [3]: Issues.00549
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00518
+ [6]: Issues.00548
+ [7]: Graphics.EDGEInfoPluginReference
  [8]: /gitweb/?p=edge;a=commit;h=dc92c5db53adb2cb6f386d0ccca1747913fcf878

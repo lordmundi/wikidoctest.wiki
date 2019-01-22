@@ -24,8 +24,8 @@ Please post your experiences here and advice to others!!!
 *   AC3D can be purchased here: <http://www.ac3d.org/> 
 *   Enigma can be downloaded here: <http://tommy.jsc.nasa.gov/igoal/downloads.htm>
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImportBlender
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingDNSServiceDiscovery
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ModelingGuidelines
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
+ [1]: Graphics.ImportBlender
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingDNSServiceDiscovery
+ [4]: Graphics.ModelingGuidelines
+ [5]: Profiles.Smermel

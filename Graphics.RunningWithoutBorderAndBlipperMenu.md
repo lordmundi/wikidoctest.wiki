@@ -34,6 +34,6 @@ Removing the window border and decorations is easy: just add "-noborder" to your
 
 If you also want to run fullscreen, add the "-fullscreen" option as well as described in the [Running fullscreen][1] article.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningFullscreen
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DisableRightClickMenus
+ [1]: Graphics.RunningFullscreen
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DisableRightClickMenus

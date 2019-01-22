@@ -31,6 +31,6 @@ You can see all of the default settings in the edge_settings.cfg file.
 
 « [DCOMM Notes][1] | [EDGE User’s Guide][2] | [DCOMM Settings][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMNotes
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMSettings
+ [1]: Graphics.DCOMMNotes
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DCOMMSettings

@@ -60,8 +60,8 @@ If the above examples are not enough info, or you need more information about a 
 
 « [Using the doug camera tcl command][1] | [EDGE User’s Guide][2] | [Using the doug display command][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCameraTclCommand
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougDisplayCommand
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DougPluginFunctionReference
+ [1]: Graphics.UsingTheDougCameraTclCommand
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingTheDougDisplayCommand
+ [4]: Graphics.DougPluginFunctionReference
  [5]: javascript:toggleObj('togglecode_id0','hide','Show DOUG_PLUGIN_cmd source code','Show DOUG_PLUGIN_cmd source code','')

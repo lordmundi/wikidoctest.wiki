@@ -61,9 +61,9 @@ Affected Files:
      run_standalone.bat     | 2 &plusmn;
      5 files changed, 5 insertions(+), 5 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00478
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00480
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PlanetWCSPatch130228ReleaseNotes
+ [1]: Issues.00478
+ [2]: Issues.Issues
+ [3]: Issues.00480
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.PlanetWCSPatch130228ReleaseNotes
  [6]: /gitweb/?p=edge;a=commit;h=7fb4bece212cfdbcc6cedce54559730d08e2f0a9

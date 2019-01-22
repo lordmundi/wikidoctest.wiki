@@ -105,7 +105,7 @@ ${USERDATA}/gui/flycam2_joystick.tcl
 | Author:  | `Frank Graffagnino`                                                                                                                                                            |
 | Date:    | `Tue Jan 8 16:41:13 2013 -0600`                                                                                                                                                |
 | Message: | [@Issue 00469: Added example for flying camera with flycam and joystick 
-Documentation on how to use is at: <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00469> @] |
+Documentation on how to use is at: <Issues.00469> @] |
 
 Affected Files: 
 
@@ -114,9 +114,9 @@ Affected Files:
      gui/flycam2_joystick.tcl           | 171 +++++++++++++++++++++++++++++++++++++
      3 files changed, 297 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00468
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00470
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00115
+ [1]: Issues.00468
+ [2]: Issues.Issues
+ [3]: Issues.00470
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00115
  [6]: /gitweb/?p=edge;a=commit;h=dfd0e5d25fd7060c628a8fa10a92f4e933649357

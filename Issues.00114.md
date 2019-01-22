@@ -85,9 +85,9 @@ To see a note describing how fix the broadcast address or manually override it, 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00113
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00115
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMPatch071120ReleaseNotes
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jeff
+ [1]: Issues.00113
+ [2]: Issues.Issues
+ [3]: Issues.00115
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.DCOMMPatch071120ReleaseNotes
+ [6]: Profiles.Jeff

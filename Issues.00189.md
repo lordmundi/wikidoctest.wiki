@@ -97,12 +97,12 @@ Affected Files:
      reconfigs/reconfig_PLANET2       |   1 +
      3 files changed, 10 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00188
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00190
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConfigureStars
+ [1]: Issues.00188
+ [2]: Issues.Issues
+ [3]: Issues.00190
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
+ [6]: Graphics.ConfigureStars
  [7]: http://tdc-www.harvard.edu/catalogs/bsc5.html
  [8]: /gitweb/?p=edge;a=commit;h=b6304bd94cf0e29b84f8145f96fec1dc475ed77a
  [9]: /gitweb/?p=edge;a=commit;h=7420d53efed8e683c8507dd721c4a62cd6582853

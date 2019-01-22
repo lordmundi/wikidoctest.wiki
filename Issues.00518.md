@@ -82,13 +82,13 @@ Affected Files:
     src/plugins/dsp_info.c | 233 ++++++++++++++++++++++++++++++++++++++&plusmn;---------
      1 file changed, 189 insertions(+), 44 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00517
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00519
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00518
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00547
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00548
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEInfoPluginReference
+ [1]: Issues.00517
+ [2]: Issues.Issues
+ [3]: Issues.00519
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00518
+ [6]: Issues.00547
+ [7]: Issues.00548
+ [8]: Graphics.EDGEInfoPluginReference
  [9]: /gitweb/?p=edge;a=commit;h=dc92c5db53adb2cb6f386d0ccca1747913fcf878
  [10]: /gitweb/?p=edge;a=commit;h=1a4feecb3abe185f2ac4b07b36252cd9bf372526

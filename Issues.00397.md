@@ -70,9 +70,9 @@ Affected Files:
     src/plugins/dsp_drawcanvas.c | 7 +++++++
      1 file changed, 7 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00396
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00398
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00396
+ [2]: Issues.Issues
+ [3]: Issues.00398
+ [4]: Profiles.Brad
  [5]: /gitweb/?p=edge;a=commit;h=8204d362eb57b12b116bf69292d4def4140b1bf2
  [6]: /gitweb/?p=edge;a=commit;h=e089569bb8ce0119fc02b286d4421cd812572e76

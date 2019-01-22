@@ -105,8 +105,8 @@ Affected Files:
      lib_Linux_FC3/libjpeg.so.62.0.0 | Bin 0 -> 135716 bytes
      3 files changed, 2 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00416
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00418
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00416
+ [2]: Issues.Issues
+ [3]: Issues.00418
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=6e54cc37ca5f06a27954cc2715727abb1202f9d3

@@ -205,9 +205,9 @@ If you want to run with comm to EDGE so that graphics run realtime with the sim,
 
 « [Adding overlays (more advanced)][1] | [EDGE User’s Guide][2] | [DCOMM Notes][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DougGuiOverlays
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMNotes
+ [1]: Graphics.DougGuiOverlays
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DCOMMNotes
  [4]: javascript:toggle('tocid');
  [5]: #toc1
  [6]: #toc2
@@ -218,7 +218,7 @@ If you want to run with comm to EDGE so that graphics run realtime with the sim,
  [11]: #toc7
  [12]: #toc8
  [13]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/trick_cannonball_plot.jpg "TRICK plot"
- [14]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AresIntegration
- [15]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [14]: Graphics.AresIntegration
+ [15]: Profiles.Frankie "Contact Info"
  [16]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_sim_data.jpg ""
- [17]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdata
+ [17]: Graphics.DspSimdata

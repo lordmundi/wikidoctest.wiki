@@ -28,7 +28,7 @@ The userdata/configs/user_models.cfg file should be getting included in the post
 
 « [Adding a model][1] | [EDGE User’s Guide][2] | [Adding a Vehicle Camera][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingAModel
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingAVehicleCamera
+ [1]: Graphics.AddingAModel
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.AddingAVehicleCamera
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/camera_assign_menu.jpg ""

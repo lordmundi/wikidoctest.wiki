@@ -49,8 +49,8 @@ A solution using something industry standard like zeroconf would be best.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00148
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00150
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00290
+ [1]: Issues.00148
+ [2]: Issues.Issues
+ [3]: Issues.00150
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00290

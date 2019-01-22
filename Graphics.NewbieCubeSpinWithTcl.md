@@ -85,7 +85,7 @@ Well now that you've configured everything, and saved old states because you car
 
 « [Spin The Cube][1] | [NewbieIndex][2] | [Spin With Trick][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSpin
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTrickSim
+ [1]: Graphics.NewbieCubeSpin
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeTrickSim
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/spincube.tcl

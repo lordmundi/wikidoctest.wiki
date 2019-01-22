@@ -113,10 +113,10 @@ Affected Files:
      src.dist/plugins/dsp_idfcam/dsp_idfcam.cpp | 255 +++++++++++++++++++++++++++++
      5 files changed, 478 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00594
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00596
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00594
+ [2]: Issues.Issues
+ [3]: Issues.00596
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=0587c8fb3e9147c59f40b14bd13ab909041c163f
  [6]: /gitweb/?p=edge;a=commit;h=e182652a088d9c210cca861b1ef8339e4d927d6d
  [7]: /gitweb/?p=edge;a=commit;h=a40a38a83a62afd2dbc2cbd8e3ca977f1c211832

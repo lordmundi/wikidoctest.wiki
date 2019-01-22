@@ -153,11 +153,11 @@ DSP_CONFIG {
 
 « [Advanced Lighting Effects][1] | [EDGE User’s Guide][2] | [Using the simdata plugin for data playback][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AdvancedLightingEffects
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataNew
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.FullscreenHelper
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Myount
+ [1]: Graphics.AdvancedLightingEffects
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DspSimdataNew
+ [4]: Profiles.Smermel
+ [5]: Graphics.FullscreenHelper
+ [6]: Profiles.Frankie "Contact Info"
+ [7]: Profiles.Myount
  [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/display_context_chooser.jpg ""

@@ -98,10 +98,10 @@ Affected Files:
     src/doug/doug.c | 5 ++&plusmn;-
      1 file changed, 3 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00334
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00336
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00334
+ [2]: Issues.Issues
+ [3]: Issues.00336
+ [4]: Profiles.Brad
  [5]: /gitweb/?p=edge;a=commit;h=aee9ffb81279694f74dd93b14fe5976dc27b77d5
  [6]: /gitweb/?p=edge;a=commit;h=8b719c8c88018a1004050c419a6bbf9817170b91
  [7]: /gitweb/?p=edge;a=commit;h=722640229832e4ec4616cfa7e23f45da801f8627

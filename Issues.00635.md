@@ -45,7 +45,7 @@ Having a hard limit of 20 on the number of trails that can be displayed at any o
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00634
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00636
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Sharmeye
+ [1]: Issues.00634
+ [2]: Issues.Issues
+ [3]: Issues.00636
+ [4]: Profiles.Sharmeye

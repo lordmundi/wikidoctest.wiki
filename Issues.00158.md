@@ -69,9 +69,9 @@ Affected Files:
     src.dist/common.mk | 3 +++
      1 file changed, 3 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00157
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00159
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00157
+ [2]: Issues.Issues
+ [3]: Issues.00159
+ [4]: Profiles.Frankie "Contact Info"
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/0001-Issue-00158-Added-__LINUX__-define-to-common.mk.patch
  [6]: /gitweb/?p=edge;a=commit;h=6c1a136e4669f329de51ec0f20939289d39d386a

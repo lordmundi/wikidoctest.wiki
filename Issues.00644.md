@@ -47,8 +47,8 @@ The zeroconf library I was trying to use to discover EDGE services wouldn't allo
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00643
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00645
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Admin
+ [1]: Issues.00643
+ [2]: Issues.Issues
+ [3]: Issues.00645
+ [4]: Profiles.Dbankie
+ [5]: Profiles.Admin

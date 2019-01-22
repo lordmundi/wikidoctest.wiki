@@ -93,10 +93,10 @@ Affected Files:
     src/dsp/dsp_scene.c | 34 +++++++++++++++++++++++++++++++&plusmn;-
      1 file changed, 32 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00528
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00530
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Tbrain
+ [1]: Issues.00528
+ [2]: Issues.Issues
+ [3]: Issues.00530
+ [4]: Profiles.Tbrain
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/result.jpg
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/result.jpg
  [7]: /gitweb/?p=edge;a=commit;h=f0841ead667e7c02f30b2147306a77bb387a7b29

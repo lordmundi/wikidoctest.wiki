@@ -80,9 +80,9 @@ Affected Files:
      plugin_Win32/dsp_speedtest3.dll    | Bin 1020757 -> 1020757 bytes
      6 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00519
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00521
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NVIDIADriverHotfix150223ReleaseNotes
+ [1]: Issues.00519
+ [2]: Issues.Issues
+ [3]: Issues.00521
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.NVIDIADriverHotfix150223ReleaseNotes
  [6]: /gitweb/?p=edge;a=commit;h=1eb7f95eecd838992a75eb3f62e687534ae58b2c

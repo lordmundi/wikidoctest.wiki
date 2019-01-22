@@ -76,9 +76,9 @@ Functionality (detailed below)
 
 « [Using Speedfly to Navigate large distances][1] | [EDGE User’s Guide][2] | [Adding a node][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Speedfly
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingANode
+ [1]: Graphics.Speedfly
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.AddingANode
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_tree_editor.jpg ""
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_tree_node_edit.png ""
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_tree_node_highlight.png ""

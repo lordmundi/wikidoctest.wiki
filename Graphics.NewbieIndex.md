@@ -33,28 +33,28 @@ NOTE: If you are new to EDGE, you will want to read through the [User’s Guide]
     1.  [Doug Config File][24] 
     2.  [Doug Commandline][25]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIntroduction
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieInstall
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieHelloWorld
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieLaunchingDoug
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCube
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeBeyondBlack
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSaveState
- [10]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDecoration
- [11]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeHelloPlugin
- [12]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSpin
- [13]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSpinWithTcl
- [14]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTrickSim
- [15]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSimPlayback
- [16]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDriveWithLiveSimData
- [17]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTrickToDougVarServerInterface
- [18]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTrickDougInterfacePostView
- [19]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeExtendingDougWithTcl
- [20]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTexturing
- [21]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDrawingWithOpenGL
- [22]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeOverlays
- [23]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeAppendix
- [24]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieDougConfigFile
- [25]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieDougCommandline
+ [1]: Graphics.CEVUserGuide10
+ [2]: Profiles.Frankie "Contact Info"
+ [3]: Graphics.NewbieIntroduction
+ [4]: Graphics.NewbieInstall
+ [5]: Graphics.NewbieHelloWorld
+ [6]: Graphics.NewbieLaunchingDoug
+ [7]: Graphics.NewbieCube
+ [8]: Graphics.NewbieCubeBeyondBlack
+ [9]: Graphics.NewbieCubeSaveState
+ [10]: Graphics.NewbieCubeDecoration
+ [11]: Graphics.NewbieCubeHelloPlugin
+ [12]: Graphics.NewbieCubeSpin
+ [13]: Graphics.NewbieCubeSpinWithTcl
+ [14]: Graphics.NewbieCubeTrickSim
+ [15]: Graphics.NewbieCubeSimPlayback
+ [16]: Graphics.NewbieCubeDriveWithLiveSimData
+ [17]: Graphics.NewbieCubeTrickToDougVarServerInterface
+ [18]: Graphics.NewbieCubeTrickDougInterfacePostView
+ [19]: Graphics.NewbieCubeExtendingDougWithTcl
+ [20]: Graphics.NewbieCubeTexturing
+ [21]: Graphics.NewbieCubeDrawingWithOpenGL
+ [22]: Graphics.NewbieCubeOverlays
+ [23]: Graphics.NewbieCubeAppendix
+ [24]: Graphics.NewbieDougConfigFile
+ [25]: Graphics.NewbieDougCommandline

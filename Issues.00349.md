@@ -41,7 +41,7 @@ Record performs an sscanf for most string arguments to its plugin commands. This
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00348
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00350
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00348
+ [2]: Issues.Issues
+ [3]: Issues.00350
+ [4]: Profiles.Frankie "Contact Info"

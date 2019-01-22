@@ -74,8 +74,8 @@ Affected Files:
      src.dist/plugins/common/libtc/hostspec.hh    |   1 +
      20 files changed, 19 insertions(+), 3 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00382
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00384
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
+ [1]: Issues.00382
+ [2]: Issues.Issues
+ [3]: Issues.00384
+ [4]: Profiles.Mark
  [5]: /gitweb/?p=edge;a=commit;h=7c727a58d707ade75821ef4407eb42bad81c37fd

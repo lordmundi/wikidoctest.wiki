@@ -44,4 +44,4 @@ If you want to get the same information from a C plugin, here is how you might d
         DSF_InstallPluginFunction( pplug->handle, UpdateScene, DSD_PLUGIN_UPDATE_SCENE );
     }
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Planet2ElevationThroughTCL
+ [1]: Graphics.Planet2ElevationThroughTCL

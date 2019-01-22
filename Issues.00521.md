@@ -74,9 +74,9 @@ Affected Files:
     src/plugins/dsp_planet2.c | 27 ++++++++++++++&plusmn;-----------
      1 file changed, 15 insertions(+), 12 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00520
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00522
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00520
+ [2]: Issues.Issues
+ [3]: Issues.00522
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=ddfe5804c086f211bd754eaef599666d058f00f1
  [6]: /gitweb/?p=edge;a=commit;h=b403b44b89cb951a1c81f7c365a3755a2ac7903f

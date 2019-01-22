@@ -45,7 +45,7 @@ some users/facilities have requested the ability to show ground tracks to reflec
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00136
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00138
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00136
+ [2]: Issues.Issues
+ [3]: Issues.00138
+ [4]: Profiles.Frankie "Contact Info"

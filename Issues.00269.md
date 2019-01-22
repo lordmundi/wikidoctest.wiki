@@ -79,8 +79,8 @@ Affected Files:
      tcltk_unix/tcl8.5/mime/smtp.tcl       | 1510 +++++++++++++
      13 files changed, 7942 insertions(+), 4 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00268
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00270
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00268
+ [2]: Issues.Issues
+ [3]: Issues.00270
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=18ff2b44f879c20a7ab9c17981ccaa4407aecf5b

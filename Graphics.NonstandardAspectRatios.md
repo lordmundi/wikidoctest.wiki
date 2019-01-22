@@ -180,6 +180,6 @@ Yeah. I was just converting my cameras and my study to use 4:3 aspect ratios. I 
 
 See? 4:3 is cool.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingACamera
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ShowActualFOV
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Graphics.AddingACamera
+ [2]: Graphics.ShowActualFOV
+ [3]: Profiles.Frankie "Contact Info"

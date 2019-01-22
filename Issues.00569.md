@@ -43,7 +43,7 @@ For example, it is often desired for graphics and contact models to match regard
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00568
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00570
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Tbrain
+ [1]: Issues.00568
+ [2]: Issues.Issues
+ [3]: Issues.00570
+ [4]: Profiles.Tbrain

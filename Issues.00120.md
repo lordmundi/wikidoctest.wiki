@@ -86,10 +86,10 @@ Affected Files:
      src.dist/mapplugin/gdal_mapplugins/lib/libpng.a    | Bin 0 -> 178472 bytes
      4 files changed, 2 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00119
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00121
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00119
+ [2]: Issues.Issues
+ [3]: Issues.00121
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=bf9d1880f850920a79c8f75973577ce8b6df5e35
  [6]: /gitweb/?p=edge;a=commit;h=babf11c4dab065efa911f3bbe0181f9e09cd1bb9
  [7]: /gitweb/?p=edge;a=commit;h=85bc0e988678bb93f50a2dc81338ab9c3a1ba35f

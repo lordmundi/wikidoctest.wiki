@@ -60,8 +60,8 @@ Affected Files:
      src.dist/plugins/dsp_tclscript.c  |  86 ++++++++++++++++++++++++++++++++++++++
      2 files changed, 86 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00311
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00313
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00311
+ [2]: Issues.Issues
+ [3]: Issues.00313
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=8f920c32c9d7d90c20e02ce40a9deb194bf5a35d

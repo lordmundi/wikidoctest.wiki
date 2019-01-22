@@ -122,8 +122,8 @@ Hope that helps.
 
 « [Using the Command Console][1] | [EDGE User’s Guide][2] | [Adding a simple 3D overlay][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheCommandConsole
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGESimple3dOverlay
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingATclScript
+ [1]: Graphics.UsingTheCommandConsole
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.EDGESimple3dOverlay
+ [4]: Graphics.AddingATclScript
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simple_overlay.jpg ""

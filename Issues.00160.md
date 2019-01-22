@@ -45,8 +45,8 @@ the openflight plugin supports models up to 16.0. This is a request for more ver
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00159
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00161
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jstermer
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00159
+ [2]: Issues.Issues
+ [3]: Issues.00161
+ [4]: Profiles.Jstermer
+ [5]: Profiles.Frankie "Contact Info"

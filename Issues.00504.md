@@ -120,10 +120,10 @@ Affected Files:
     src/dcomm/src/dcomm_queue.c | 7 +++++&plusmn;
      1 file changed, 6 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00503
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00505
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00503
+ [2]: Issues.Issues
+ [3]: Issues.00505
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=6ca82f2e3d117413e8c3e3bc916c4988a31e7226
  [6]: /gitweb/?p=edge;a=commit;h=f243fdfde0b2ad11106743976646aeb5fa502ab1
  [7]: /gitweb/?p=edge;a=commit;h=882486d99eab20613447f47a54497933383a5f64

@@ -18,7 +18,7 @@ Just subsitute the filename and the x,y resolutions as needed. Bigger resolution
 
 3. Finally, [send me][4] a copy of whatever image you make so I can enjoy it as my wallpaper!!
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MirrorNodePositionAndAttitudeIntoAnother
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGE3dTVTutorial
+ [1]: Graphics.MirrorNodePositionAndAttitudeIntoAnother
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.EDGE3dTVTutorial
  [4]: mailto:frank.graffagnino@metecs.com

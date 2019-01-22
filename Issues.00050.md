@@ -65,9 +65,9 @@ Affected Files:
     gui/keycuecard_cev.tcl | 654 ++++++++++++++++++++++++&plusmn;-----------------------
      1 file changed, 331 insertions(+), 323 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00049
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00051
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Vetter
+ [1]: Issues.00049
+ [2]: Issues.Issues
+ [3]: Issues.00051
+ [4]: Profiles.Vetter
  [5]: /gitweb/?p=edge;a=commit;h=4ad7bc37f5fee4235690a0577da7561a1e2b51bb
  [6]: /gitweb/?p=edge;a=commit;h=dc37b90b32bd95b62812a36908777c17c970c7e7

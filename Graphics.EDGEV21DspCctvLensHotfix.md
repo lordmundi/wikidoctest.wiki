@@ -56,4 +56,4 @@ Unpack the patch into the EDGE toplevel directory. (Other patches with previous 
  [4]: #toc3
  [5]: #toc4
  [6]: #toc5
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00320
+ [7]: Issues.00320

@@ -76,7 +76,7 @@ I don't think the grey color is coming from my source imagery since I had a filt
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00120
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00122
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00120
+ [2]: Issues.Issues
+ [3]: Issues.00122
+ [4]: Profiles.Frankie "Contact Info"

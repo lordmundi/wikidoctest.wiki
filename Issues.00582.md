@@ -41,7 +41,7 @@ The node "SCENE_ATTENUATION" affects lights when the x, y, and z fields are adju
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00581
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00583
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Zahn
+ [1]: Issues.00581
+ [2]: Issues.Issues
+ [3]: Issues.00583
+ [4]: Profiles.Zahn

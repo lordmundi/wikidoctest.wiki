@@ -21,18 +21,18 @@ Please feel free to share your models. Be sure to read the [modeling guidelines 
     *   [Star Trek Enterprise][14] 
     *   [Parrot AR Drone Model][15]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ModelingGuidelines
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ChutedroguereefAc
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ChutedroguefullAc
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ChutemainpilotIv
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ChutemainpilotAc
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Chutemainreef1Ac
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Chutemainreef2Ac
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ChutemainfullAc
- [10]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [11]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.TDRS
- [12]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.VaderTie
- [13]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.TieBomber
- [14]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EnterpriseModel
- [15]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ParrotARDroneModel
+ [1]: Graphics.ModelingGuidelines
+ [2]: Profiles.Smermel
+ [3]: Graphics.ChutedroguereefAc
+ [4]: Graphics.ChutedroguefullAc
+ [5]: Graphics.ChutemainpilotIv
+ [6]: Graphics.ChutemainpilotAc
+ [7]: Graphics.Chutemainreef1Ac
+ [8]: Graphics.Chutemainreef2Ac
+ [9]: Graphics.ChutemainfullAc
+ [10]: Profiles.Frankie "Contact Info"
+ [11]: Graphics.TDRS
+ [12]: Graphics.VaderTie
+ [13]: Graphics.TieBomber
+ [14]: Graphics.EnterpriseModel
+ [15]: Graphics.ParrotARDroneModel

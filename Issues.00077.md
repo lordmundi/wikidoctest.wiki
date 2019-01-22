@@ -47,8 +47,8 @@ Since it is much more preferrable to record euler angles, and since there is a w
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00076
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00078
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RotMatrixDataPlayback
+ [1]: Issues.00076
+ [2]: Issues.Issues
+ [3]: Issues.00078
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.RotMatrixDataPlayback

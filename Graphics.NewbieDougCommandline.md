@@ -104,5 +104,5 @@ Normally one launches Doug by running the *run_graphics* script. In order to fin
 
 <<[NewbieIndex][2]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieDougConfigFile
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
+ [1]: Graphics.NewbieDougConfigFile
+ [2]: Graphics.NewbieIndex

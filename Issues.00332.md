@@ -45,8 +45,8 @@ Add the ability for the dsp_record plugin to be queried for current status, such
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00331
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00333
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jeff
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
+ [1]: Issues.00331
+ [2]: Issues.Issues
+ [3]: Issues.00333
+ [4]: Profiles.Jeff
+ [5]: Profiles.Mark

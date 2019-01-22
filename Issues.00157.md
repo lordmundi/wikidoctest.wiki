@@ -61,17 +61,17 @@ These will be in the user guide and will also in the HowTo section. —FG
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00156
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00158
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jstermer
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougNodeTclCommand
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCallbackCommand
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCameraTclCommand
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougPluginCommand
- [10]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougDisplayCommand
- [11]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougSceneCommand
- [12]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougViewCommand
- [13]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougDynamicPluginLoadingCommands
- [14]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCmdTclCommand
+ [1]: Issues.00156
+ [2]: Issues.Issues
+ [3]: Issues.00158
+ [4]: Profiles.Jstermer
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Graphics.UsingTheDougNodeTclCommand
+ [7]: Graphics.UsingTheDougCallbackCommand
+ [8]: Graphics.UsingTheDougCameraTclCommand
+ [9]: Graphics.UsingTheDougPluginCommand
+ [10]: Graphics.UsingTheDougDisplayCommand
+ [11]: Graphics.UsingTheDougSceneCommand
+ [12]: Graphics.UsingTheDougViewCommand
+ [13]: Graphics.UsingTheDougDynamicPluginLoadingCommands
+ [14]: Graphics.UsingTheDougCmdTclCommand

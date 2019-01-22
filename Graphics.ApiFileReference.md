@@ -75,5 +75,5 @@ Getting unit declarations that work well using both comm and the simdata plugin 
 
 « | [EDGE User’s Guide][1] | »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReferenceNew
+ [1]: Graphics.CEVUserGuide10
+ [2]: Graphics.ApiFileReferenceNew

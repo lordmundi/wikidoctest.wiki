@@ -56,8 +56,8 @@ Affected Files:
      sim_data/iss_spin.h5  | Bin 0 -> 77911 bytes
      2 files changed, 5 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00221
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00223
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Admin
+ [1]: Issues.00221
+ [2]: Issues.Issues
+ [3]: Issues.00223
+ [4]: Profiles.Admin
  [5]: /gitweb/?p=edge;a=commit;h=ba99aae04a8e199dd7d0f1fd605b2ffddd3372c3

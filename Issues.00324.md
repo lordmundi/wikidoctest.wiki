@@ -109,8 +109,8 @@ Affected Files:
      src.dist/plugins/playback/test/Windows/api-river   | Bin 5314280 -> 5433421 bytes
      57 files changed, 40 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00323
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00325
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
+ [1]: Issues.00323
+ [2]: Issues.Issues
+ [3]: Issues.00325
+ [4]: Profiles.Mark
  [5]: /gitweb/?p=edge;a=commit;h=8fcd31a87ed5414b5746a3b4f6cb8141c1726bcc

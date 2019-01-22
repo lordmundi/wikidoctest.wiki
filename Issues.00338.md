@@ -74,9 +74,9 @@ Affected Files:
      run_manager     | 8 ++++++&plusmn;
      2 files changed, 10 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00337
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00339
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00337
+ [2]: Issues.Issues
+ [3]: Issues.00339
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=bbe8c12de67dfc17841abd8db63140890fc3c8e5
  [6]: /gitweb/?p=edge;a=commit;h=6eb6a7936abf0adb37a3a98c597c0bdf4bf29512

@@ -50,7 +50,7 @@ Added independent variable to scale zoom. Right now the only modified is the spa
 | Author:  | `Frank Graffagnino`                                                                                                                                                                                                                                                                                                                                               |
 | Date:    | `Thu Jun 14 16:34:56 2007 -0500`                                                                                                                                                                                                                                                                                                                                  |
 | Message: | [@Issue 00008: fixed scaling of zoom with speedfly 
-Added an independant scale variable for zoom (instead of it using the translate scale factor) in keybinds.tcl, then updated keycuecard_cev.tcl and speedfly so that the space bar still increments the rate for zoom. For more issue info: <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00008> @] |
+Added an independant scale variable for zoom (instead of it using the translate scale factor) in keybinds.tcl, then updated keycuecard_cev.tcl and speedfly so that the space bar still increments the rate for zoom. For more issue info: <Issues.00008> @] |
 
 Affected Files: 
 
@@ -59,8 +59,8 @@ Affected Files:
      gui/speedfly.tcl       |  2 ++
      3 files changed, 11 insertions(+), 5 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00007
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00009
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00007
+ [2]: Issues.Issues
+ [3]: Issues.00009
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=8aeacad5de5be7772817b78fb7ffcbca9b8df86b

@@ -45,8 +45,8 @@ This is a request for global elevation maps of the moon for EDGE.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00481
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00483
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LunarGlobalData130306ReleaseNotes
+ [1]: Issues.00481
+ [2]: Issues.Issues
+ [3]: Issues.00483
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.LunarGlobalData130306ReleaseNotes

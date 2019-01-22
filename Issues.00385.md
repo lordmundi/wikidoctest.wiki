@@ -58,8 +58,8 @@ Affected Files:
      plugin_Darwin/dsp_simdata.so | Bin 4228352 -> 4232396 bytes
      4 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00384
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00386
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
+ [1]: Issues.00384
+ [2]: Issues.Issues
+ [3]: Issues.00386
+ [4]: Profiles.Mark
  [5]: /gitweb/?p=edge;a=commit;h=30822cd61224c7896c82c6e8687b0e0d2f1f7de4

@@ -69,9 +69,9 @@ Affected Files:
     src/dsp/dsp_geom.c | 29 ++++++++++++++++++++++&plusmn;-----
      1 file changed, 23 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00371
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00373
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00371
+ [2]: Issues.Issues
+ [3]: Issues.00373
+ [4]: Profiles.Brad
  [5]: /gitweb/?p=edge;a=commit;h=8eae569bd6dacb78ae96f0860be8da8711bc7bde
  [6]: /gitweb/?p=edge;a=commit;h=c40b5df210edc25abd88da955d2a715240b963f7

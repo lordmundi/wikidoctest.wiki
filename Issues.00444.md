@@ -41,7 +41,7 @@ Add the ability to play back an audio file, preferably as a Tcl/Tk script.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00443
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00445
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jeff
+ [1]: Issues.00443
+ [2]: Issues.Issues
+ [3]: Issues.00445
+ [4]: Profiles.Jeff

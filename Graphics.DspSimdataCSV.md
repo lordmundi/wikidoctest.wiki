@@ -108,6 +108,6 @@ The differences between the RFC and libcsv are:
         to signify the end of a record. This is to increase portability 
         among systems that use different combinations to denote a newline sequence.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReferenceNew
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataCustomData
+ [1]: Graphics.ApiFileReferenceNew
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DspSimdataCustomData

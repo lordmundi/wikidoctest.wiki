@@ -143,14 +143,14 @@ The tutorial continues with another fun filled chapter which will hopefully walk
 
 « [Starting Doug][1] | [NewbieIndex][2] | [Beyond Black][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieLaunchingDoug
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeBeyondBlack
+ [1]: Graphics.NewbieLaunchingDoug
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeBeyondBlack
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/newbie_cube.png ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieBlenderWavefrontToAC3D "Goal"
+ [5]: Graphics.NewbieBlenderWavefrontToAC3D "Goal"
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube.ac
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.BareBonesDoug
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserdataDirectory
+ [7]: Graphics.BareBonesDoug
+ [8]: Graphics.UserdataDirectory
  [9]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube.str
  [10]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube.cfg
  [11]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_splash.jpg ""

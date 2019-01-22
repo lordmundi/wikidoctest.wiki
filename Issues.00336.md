@@ -54,8 +54,8 @@ Affected Files:
      gui/cev_plume_drive.tcl |  9 +++++++++
      2 files changed, 35 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00335
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00337
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00335
+ [2]: Issues.Issues
+ [3]: Issues.00337
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=9d43467a3afbcca07f08e309fff45f478e9adb4f

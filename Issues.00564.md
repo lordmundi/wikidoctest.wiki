@@ -66,9 +66,9 @@ Affected Files:
      gui/undo.tcl           | 136 ++++++++++
      3 files changed, 544 insertions(+), 265 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00563
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00565
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00563
+ [2]: Issues.Issues
+ [3]: Issues.00565
+ [4]: Profiles.Frankie "Contact Info"
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/editmodels_EDGE_160113.png "Flag Undo Buttons"
  [6]: /gitweb/?p=edge;a=commit;h=493a660d13bea5b91b825c8e1a22bebddc90f333

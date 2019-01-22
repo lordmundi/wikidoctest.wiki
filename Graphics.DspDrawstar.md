@@ -210,7 +210,7 @@ If you took the dsp_drawstar.c plugin from EDGE v2.4 and moved it to EDGE v2.3 (
 
 In a terminal, navigate to src.dist and type *make*. If you have any errors, refer to the [Release Notes][27].
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Aprhodes
+ [1]: Profiles.Aprhodes
  [2]: javascript:toggle('tocid');
  [3]: #toc1
  [4]: #toc2
@@ -234,6 +234,6 @@ In a terminal, navigate to src.dist and type *make*. If you have any errors, ref
  [22]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/StellarAberration.tcl
  [23]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/default_stars_vs.c
  [24]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/default_stars_fs.c
- [25]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReferenceNew
- [26]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Release23
- [27]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Release241
+ [25]: Graphics.ApiFileReferenceNew
+ [26]: Graphics.Release23
+ [27]: Graphics.Release241

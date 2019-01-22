@@ -73,11 +73,11 @@ Affected Files:
      plugin_Linux_FC3/dsp_drawstar.so | Bin 31098 -> 35527 bytes
      4 files changed, 31 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00151
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00153
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00189
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConfigureStars
+ [1]: Issues.00151
+ [2]: Issues.Issues
+ [3]: Issues.00153
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00189
+ [6]: Graphics.ConfigureStars
  [7]: /gitweb/?p=edge;a=commit;h=466ca24f5d8137c00d738c4e723608e759d646b2
  [8]: /gitweb/?p=edge;a=commit;h=b442e690211e74d885c28ed018bc95e139b6354e

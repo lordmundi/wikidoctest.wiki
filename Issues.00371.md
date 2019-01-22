@@ -101,11 +101,11 @@ Affected Files:
     src/plugins/dsp_acloader.c | 14 +++++++++++&plusmn;-
      1 file changed, 12 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00370
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00372
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00370
+ [2]: Issues.Issues
+ [3]: Issues.00372
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=71115e4d64622b83fb57a9653273d07b86f3f051
  [7]: /gitweb/?p=edge;a=commit;h=06f23b366baa8b60b5524dcbe5be01c5b23d35c7
  [8]: /gitweb/?p=edge;a=commit;h=de60acc01f5bb201fe9137143b149a03e92d8607

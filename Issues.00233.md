@@ -72,8 +72,8 @@ The following Tcl/Tk commands are now available to control/query the throttling 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00232
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00234
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jeff
+ [1]: Issues.00232
+ [2]: Issues.Issues
+ [3]: Issues.00234
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Jeff

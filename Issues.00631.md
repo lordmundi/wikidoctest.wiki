@@ -82,9 +82,9 @@ Affected Files:
      tcltk_local/tcl8.6/bonjour1.1/pkgIndex.tcl | 2 &plusmn;
      2 files changed, 2 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00630
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00632
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00630
+ [2]: Issues.Issues
+ [3]: Issues.00632
+ [4]: Profiles.Alin
+ [5]: Profiles.Frankie "Contact Info"
  [6]: /gitweb/?p=edge;a=commit;h=c6596f87c0a6f763df7246a41dfa574ded95c32f

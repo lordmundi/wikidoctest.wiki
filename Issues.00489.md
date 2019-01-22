@@ -60,8 +60,8 @@ Affected Files:
      gui/web_commanding_server.tcl    | 3 +&plusmn;
      2 files changed, 4 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00488
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00490
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00488
+ [2]: Issues.Issues
+ [3]: Issues.00490
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=02086099017c1d6dd0785c35ab12fb00a0aead10

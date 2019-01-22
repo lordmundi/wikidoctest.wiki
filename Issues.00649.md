@@ -45,9 +45,9 @@ In addition to x, y, z, pitch, yaw, and roll, it would be nice if we could drive
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00648
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00650
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00058
+ [1]: Issues.00648
+ [2]: Issues.Issues
+ [3]: Issues.00650
+ [4]: Profiles.Dbankie
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Issues.00058

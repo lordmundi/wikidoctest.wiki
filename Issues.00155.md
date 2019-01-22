@@ -58,9 +58,9 @@ Affected Files:
      plugin_Linux_FC3/dsp_speedtest3.so | Bin 449061 -> 463587 bytes
      2 files changed, 12 insertions(+), 253 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00154
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00156
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00154
+ [2]: Issues.Issues
+ [3]: Issues.00156
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=fc295f9976020873ef7692613ca05bb19cdc1cd7

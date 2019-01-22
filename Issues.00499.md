@@ -56,8 +56,8 @@ Affected Files:
      lib_Win64/libdsp.dll       | Bin 0 -> 1712681 bytes
      4 files changed, 1237 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00498
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00500
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00498
+ [2]: Issues.Issues
+ [3]: Issues.00500
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=6e81b4e16123a515bf7342d5c7dd7afc185200b6

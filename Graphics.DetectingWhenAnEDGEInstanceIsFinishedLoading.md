@@ -40,6 +40,6 @@ In that case, the proc "myproc\_drop\_startup_file" would get called 1.2 seconds
 
 There are probably others, but those are 3 quick ones that come to mind. Options 1 and 3 are probably the easiest to implement.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.WebCommandingCapability
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ChangingAnti-AliasingLevels
+ [1]: Graphics.WebCommandingCapability
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ChangingAnti-AliasingLevels

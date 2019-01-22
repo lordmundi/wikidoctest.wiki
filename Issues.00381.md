@@ -54,8 +54,8 @@ Affected Files:
     lib_Darwin/libviewer.a | Bin 1217616 -> 1217680 bytes
      1 file changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00380
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00382
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00380
+ [2]: Issues.Issues
+ [3]: Issues.00382
+ [4]: Profiles.Brad
  [5]: /gitweb/?p=edge;a=commit;h=43dc6aed0ce626aad64b4325d8532c783022add0

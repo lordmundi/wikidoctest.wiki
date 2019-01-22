@@ -68,6 +68,6 @@ default\_doug\_variables.txt
 
 **[areeves][3] June 16, 2009, at 02:36 PM**
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEEnvironmentConfiguration
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00135
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Areeves
+ [1]: Graphics.EDGEEnvironmentConfiguration
+ [2]: Issues.00135
+ [3]: Profiles.Areeves

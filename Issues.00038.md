@@ -37,8 +37,8 @@ Provide hooks to allow users to use their own digital elevation map data (either
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00037
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00039
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Tesmith
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00037
+ [2]: Issues.Issues
+ [3]: Issues.00039
+ [4]: Profiles.Tesmith
+ [5]: Profiles.Brad

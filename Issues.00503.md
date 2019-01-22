@@ -45,8 +45,8 @@ This is a request for an exported version of the entire ISS model in either the 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00502
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00504
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00446
+ [1]: Issues.00502
+ [2]: Issues.Issues
+ [3]: Issues.00504
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00446

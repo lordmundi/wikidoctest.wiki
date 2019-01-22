@@ -69,8 +69,8 @@ Affected Files:
     edge_settings.cfg | 6 ++&plusmn;--
      1 file changed, 3 insertions(+), 3 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00475
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00477
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00475
+ [2]: Issues.Issues
+ [3]: Issues.00477
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=a4c4a1ba2d76632042d03f6c397616a9f962f7d7

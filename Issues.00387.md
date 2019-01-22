@@ -41,7 +41,7 @@ other station cameras show the pan and tilt nodes moving as the cameras are pann
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00386
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00388
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00386
+ [2]: Issues.Issues
+ [3]: Issues.00388
+ [4]: Profiles.Frankie "Contact Info"

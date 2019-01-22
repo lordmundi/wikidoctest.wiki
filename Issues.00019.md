@@ -44,7 +44,7 @@ Currently, there is no way to remove a reconfig from the base delivery using the
 | Author:  | `Frank Graffagnino`                                                                                                                                                                                                                                                                                                                                                                                                |
 | Date:    | `Tue Jun 12 18:26:38 2007 -0500`                                                                                                                                                                                                                                                                                                                                                                                   |
 | Message: | [@Issue 00019: added new reconfigs and updated mechanism 
-Added some new reconfigs, cleaned up some old ones, and also added a mechansim using env variables to reference individual reconfig files that way users can selectively remove some using their user_env.csh file to override the pointers to the default ones. For more issue info: <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00019> @] |
+Added some new reconfigs, cleaned up some old ones, and also added a mechansim using env variables to reference individual reconfig files that way users can selectively remove some using their user_env.csh file to override the pointers to the default ones. For more issue info: <Issues.00019> @] |
 
 Affected Files: 
 
@@ -64,8 +64,8 @@ Affected Files:
      userdata/reconfigs/input.USER    |  21 &plusmn;-
      14 files changed, 356 insertions(+), 455 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00018
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00020
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00018
+ [2]: Issues.Issues
+ [3]: Issues.00020
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=025398f0463a2b89f56aef5352976ce0609b72ea

@@ -61,8 +61,8 @@ Affected Files:
      benchmarks/test6/user_env.csh | 2 &plusmn;
      5 files changed, 5 insertions(+), 5 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00121
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00123
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00121
+ [2]: Issues.Issues
+ [3]: Issues.00123
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=fc4e4d86f21d332e79be589dc5cf272de762c73c

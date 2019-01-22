@@ -77,9 +77,9 @@ For more details about the example client, you can inspect the source code at "s
 
 « [MJPEG Video Streaming][1] | [EDGE User’s Guide][2] | [Writing a Custom Pick Functionality][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MJPEGVideoStreaming
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.WritingACustomPickFunctionality
+ [1]: Graphics.MJPEGVideoStreaming
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.WritingACustomPickFunctionality
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/pixelstream.jpg
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/pixelstream.jpg
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [6]: Profiles.Frankie "Contact Info"

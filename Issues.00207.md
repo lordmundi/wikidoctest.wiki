@@ -47,7 +47,7 @@ using the filename as the target might be nice since it would allow autocomplete
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00206
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00208
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00206
+ [2]: Issues.Issues
+ [3]: Issues.00208
+ [4]: Profiles.Frankie "Contact Info"

@@ -56,10 +56,10 @@ Affected Files:
      plugin_Linux_FC3/dsp_script.so    | Bin 107940 -> 108020 bytes
      2 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00086
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00088
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ReconfigHotfixForAC3DPatch
+ [1]: Issues.00086
+ [2]: Issues.Issues
+ [3]: Issues.00088
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
+ [6]: Graphics.ReconfigHotfixForAC3DPatch
  [7]: /gitweb/?p=edge;a=commit;h=a6094e8d3ffe006a46214d4dc80318a9aeef77a3

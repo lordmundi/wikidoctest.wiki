@@ -66,9 +66,9 @@ Affected Files:
     gui/lighting_effects_menu.tcl | 91 +++++++++++++++++++++++++++++++++++++++&plusmn;--
      1 file changed, 85 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00328
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00330
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00328
+ [2]: Issues.Issues
+ [3]: Issues.00330
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=e485a63474494f4fbec87d037a82c5e011ce28d7
  [6]: /gitweb/?p=edge;a=commit;h=af8a7b6f39b90cc2dae6eddf92875673094ba9c2

@@ -58,9 +58,9 @@ lastly, being able to bring over 1d and 2d arrays will be needed because many of
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00131
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00133
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataNew
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReferenceNew
+ [1]: Issues.00131
+ [2]: Issues.Issues
+ [3]: Issues.00133
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.DspSimdataNew
+ [6]: Graphics.ApiFileReferenceNew

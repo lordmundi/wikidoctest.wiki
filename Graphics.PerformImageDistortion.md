@@ -615,9 +615,9 @@ The "programs" developed to run on the GPU and referenced above as <prog\_name> 
 
 « [Allowing For Offscreen Light Flares And Blooms][1] | [EDGE User’s Guide][2] | [Print Out Any Node Changes In The Scene][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AllowingForOffscreenLightFlaresAndBlooms
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PrintOutAnyNodeChangesInTheScene
+ [1]: Graphics.AllowingForOffscreenLightFlaresAndBlooms
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.PrintOutAnyNodeChangesInTheScene
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/image_distort_example.jpg
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/image_distort_example.jpg
  [6]: javascript:toggle('tocid');

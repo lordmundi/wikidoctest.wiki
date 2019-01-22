@@ -117,9 +117,9 @@ The active control node allows the user to drive a node in a different frame, ra
 
 « [Example Driving of Planets with Recorded Data][1] | [EDGE User’s Guide][2] | [Defining Camera Lenses][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ExampleDrivingOfPlanetsWithRecordedData
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DefiningLenses
+ [1]: Graphics.ExampleDrivingOfPlanetsWithRecordedData
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DefiningLenses
  [4]: javascript:toggle('tocid');
  [5]: #toc1
  [6]: #toc2

@@ -192,10 +192,10 @@ Affected Files:
     gui/remote_commanding_server.tcl | 50 +++++++++++++++++++++++++++++++&plusmn;-------
      1 file changed, 41 insertions(+), 9 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00273
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00275
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00273
+ [2]: Issues.Issues
+ [3]: Issues.00275
+ [4]: Profiles.Frankie "Contact Info"
  [5]: http://files.dns-sd.org/draft-cheshire-dnsext-dns-sd.txt
  [6]: /gitweb/?p=edge;a=commit;h=3eaf963ad96ed7d4afb44d6fe3b425855c3edb60
  [7]: /gitweb/?p=edge;a=commit;h=708693ab524343ec08175c496df26ffa192df0ff

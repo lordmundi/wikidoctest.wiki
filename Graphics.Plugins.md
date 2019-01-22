@@ -24,9 +24,9 @@ We really want to get more users developing their own plugins. Some source code 
 
 [A detailed description of plugin development is here][6]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdata
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Trackcam
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGECanvasPluginReference
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserPlugins
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
+ [1]: Graphics.DspSimdata
+ [2]: Graphics.Trackcam
+ [3]: Graphics.EDGECanvasPluginReference
+ [4]: Graphics.UserPlugins
+ [5]: Graphics.NewbieIndex
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/DOUG_Plugin_Guide.doc

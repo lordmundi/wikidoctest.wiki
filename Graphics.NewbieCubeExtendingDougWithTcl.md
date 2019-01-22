@@ -46,6 +46,6 @@ This is a rough sketch:
 
 « [Looking Back On The Doug-Trick Interface][1] | [NewbieIndex][2] | [Texture Cube][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTrickDougInterfacePostView
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTexturing
+ [1]: Graphics.NewbieCubeTrickDougInterfacePostView
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeTexturing

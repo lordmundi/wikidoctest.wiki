@@ -81,9 +81,9 @@ Affected Files:
      gui/cev_plume_init.tcl  | 11 ++++++++&plusmn;-
      3 files changed, 19 insertions(+), 4 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00053
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00055
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00053
+ [2]: Issues.Issues
+ [3]: Issues.00055
+ [4]: Profiles.Smermel
+ [5]: Profiles.Frankie "Contact Info"
  [6]: /gitweb/?p=edge;a=commit;h=55cdf0c6f1012deb9789d1de8dba839c948d7b2f

@@ -27,7 +27,7 @@ If you are run into multicast issues (i.e., cannot detect the comm server), chec
 
 « [Notes about the userdata directory][1] | [EDGE User’s Guide][2] | [Running with multiple clients and a manager][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserdataDirectory
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ManagerSetup
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MulticastIssues
+ [1]: Graphics.UserdataDirectory
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ManagerSetup
+ [4]: Graphics.MulticastIssues

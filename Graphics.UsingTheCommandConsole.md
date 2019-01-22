@@ -33,8 +33,8 @@ One useful feature is the ability to attach to other interpreters, including ove
 
 « [Using the Trackcam plugin][1] | [EDGE User’s Guide][2] | [Adding a simple overlay][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Trackcam
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGESimpleOverlay
+ [1]: Graphics.Trackcam
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.EDGESimpleOverlay
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tcl_command_console.jpg ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RemoteCommandingCapability
+ [5]: Graphics.RemoteCommandingCapability

@@ -77,11 +77,11 @@ Affected Files:
      src/plugins/planet_shaders/planet2_funcs2.fs | 5 ++&plusmn;-
      6 files changed, 18 insertions(+), 12 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00477
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00479
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PlanetWCSPatch130228ReleaseNotes
+ [1]: Issues.00477
+ [2]: Issues.Issues
+ [3]: Issues.00479
+ [4]: Profiles.Brad
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Graphics.PlanetWCSPatch130228ReleaseNotes
  [7]: /gitweb/?p=edge;a=commit;h=8d11dfdc4d4792fc734ab45dce50fa818270d504
  [8]: /gitweb/?p=edge;a=commit;h=cabb93555f4db32a264a2ba29f36d4b55df19e62

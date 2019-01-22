@@ -73,10 +73,10 @@ Affected Files:
      gui/fullscreen_helper2.tcl | 35 +++++++++++++++++++++++++++++++++++
      2 files changed, 36 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00501
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00503
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.FullscreenHelper2
+ [1]: Issues.00501
+ [2]: Issues.Issues
+ [3]: Issues.00503
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.FullscreenHelper2
  [6]: /gitweb/?p=edge;a=commit;h=0be9d80c1b4d19d49a8e524eab3a72314503723a
  [7]: /gitweb/?p=edge;a=commit;h=99d7d1f179b23c342f26a24ac4d8311c1ba33b1a

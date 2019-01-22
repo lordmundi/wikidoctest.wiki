@@ -41,7 +41,7 @@ training facilities will require the capability to reboot a manager or handle a 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00207
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00209
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00207
+ [2]: Issues.Issues
+ [3]: Issues.00209
+ [4]: Profiles.Frankie "Contact Info"

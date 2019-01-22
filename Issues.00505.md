@@ -45,8 +45,8 @@ Folks developing simulations sometimes need a simple outline of the calls to mak
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00504
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00506
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ASimpleDCOMMLightClient
+ [1]: Issues.00504
+ [2]: Issues.Issues
+ [3]: Issues.00506
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.ASimpleDCOMMLightClient

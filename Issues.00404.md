@@ -61,8 +61,8 @@ Affected Files:
      src.dist/plugins/common/libriver/CsvRiver.cpp |  19 ++++++++++++&plusmn;-----
      7 files changed, 13 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00403
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00405
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
+ [1]: Issues.00403
+ [2]: Issues.Issues
+ [3]: Issues.00405
+ [4]: Profiles.Mark
  [5]: /gitweb/?p=edge;a=commit;h=ae40836fb5dcac07b264884328d8043ebc6a88e2

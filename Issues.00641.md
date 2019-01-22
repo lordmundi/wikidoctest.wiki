@@ -41,7 +41,7 @@ You know how the star field fades away when you point a camera at the sun? With 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00640
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00642
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00640
+ [2]: Issues.Issues
+ [3]: Issues.00642
+ [4]: Profiles.Dbankie

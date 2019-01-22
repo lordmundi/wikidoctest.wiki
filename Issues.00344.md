@@ -57,8 +57,8 @@ Affected Files:
     src.dist/scripts/generate_config_skeleton.tcl | 52 +++++++++++++++++++++++++++
      1 file changed, 52 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00343
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00345
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00343
+ [2]: Issues.Issues
+ [3]: Issues.00345
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=f30baef87f6f09a8ef4f6fc79635897726dd0001

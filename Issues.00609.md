@@ -51,7 +51,7 @@ others, such as the one in libplot/libdp seem to be missing the HDF_INCLUDE alto
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00608
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00610
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00608
+ [2]: Issues.Issues
+ [3]: Issues.00610
+ [4]: Profiles.Frankie "Contact Info"

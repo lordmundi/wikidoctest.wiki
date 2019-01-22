@@ -70,9 +70,9 @@ Affected Files:
      src/includes/dsp_double.h  | 4 +&plusmn;-
      4 files changed, 10 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00516
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00518
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00516
+ [2]: Issues.Issues
+ [3]: Issues.00518
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=0232f806e4a70cc909c2c1aaedd28e3126335a07
  [6]: /gitweb/?p=edge;a=commit;h=383eb42366c354c24dcc38e81f88052367113fff

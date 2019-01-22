@@ -15,7 +15,7 @@
     % cd <EDGE installation directory>
      % ./run_graphics
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieInstall
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieLaunchingDoug
+ [1]: Graphics.NewbieInstall
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieLaunchingDoug
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/atmos2a.jpg ""

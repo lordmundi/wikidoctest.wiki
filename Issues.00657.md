@@ -43,8 +43,8 @@ It would be useful to list callbacks, and maybe list them by type, or ones that 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00656
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00658
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCallbackCommand
+ [1]: Issues.00656
+ [2]: Issues.Issues
+ [3]: Issues.00658
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.UsingTheDougCallbackCommand

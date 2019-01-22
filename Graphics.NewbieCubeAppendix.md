@@ -7,7 +7,7 @@
 1.  [Doug Config File][3] 
 2.  [Doug Commandline][4]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeOverlays
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieDougConfigFile
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieDougCommandline
+ [1]: Graphics.NewbieCubeOverlays
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieDougConfigFile
+ [4]: Graphics.NewbieDougCommandline

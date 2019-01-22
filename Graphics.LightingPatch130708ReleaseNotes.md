@@ -55,5 +55,5 @@ Run EDGE normally. This patch should not change any existing behavior other than
  [4]: #toc3
  [5]: #toc4
  [6]: #toc5
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00491
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Download.Download
+ [7]: Issues.00491
+ [8]: Download.Download

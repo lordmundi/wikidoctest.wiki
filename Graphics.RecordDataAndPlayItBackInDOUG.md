@@ -43,5 +43,5 @@ Then select the header and data files. These should be in your run directory, an
 
 Once you select the third file, you'll likely see a lot of debug messages in the window where you started DOUG. If everything worked as it should, your playback is ready. Use the controls in the dialog box to play, fast forward, rewind or stop the playback.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdata
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Graphics.DspSimdata
+ [2]: Profiles.Frankie "Contact Info"

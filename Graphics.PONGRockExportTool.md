@@ -50,4 +50,4 @@ Contact [Frank Graffagnino][3] if any updates are made or if you have requested 
 
  [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/pong_rock_export_GUI.jpg ""
  [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/pong_rock_export_140701.tgz
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [3]: Profiles.Frankie "Contact Info"

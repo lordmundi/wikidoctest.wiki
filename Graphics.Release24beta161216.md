@@ -267,7 +267,7 @@ Will add this in when we make a full release
 
 « | [EDGE User’s Guide][1] | »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
+ [1]: Graphics.CEVUserGuide10
  [2]: javascript:toggle('tocid');
  [3]: #toc1
  [4]: #toc2
@@ -293,30 +293,30 @@ Will add this in when we make a full release
  [24]: #toc22
  [25]: #toc23
  [26]: #toc24
- [27]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ReleaseNotes
+ [27]: Graphics.ReleaseNotes
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lunar_soil.jpg
  [29]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lunar_soil.jpg
- [30]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00507
- [31]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00204
- [32]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00486
+ [30]: Issues.00507
+ [31]: Issues.00204
+ [32]: Issues.00486
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/toggle_fullscreen.jpg
  [34]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/toggle_fullscreen.jpg
- [35]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00502
- [36]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00504
- [37]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00541
+ [35]: Issues.00502
+ [36]: Issues.00504
+ [37]: Issues.00541
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_coneatron.png
  [39]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_coneatron.png
- [40]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEConeatronPluginReference
- [41]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEInfoPluginReference
+ [40]: Graphics.EDGEConeatronPluginReference
+ [41]: Graphics.EDGEInfoPluginReference
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/node_order_in_dialog_crop.png
  [43]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/node_order_in_dialog_crop.png
- [44]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00544
- [45]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PixelstreamPlugin
+ [44]: Issues.00544
+ [45]: Graphics.PixelstreamPlugin
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/image_distort_example.jpg
  [47]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/image_distort_example.jpg
- [48]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PerformImageDistortion
- [49]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [50]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Zuqunli
- [51]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mghart
- [52]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataNew
- [53]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ASimpleDCOMMLightClient
+ [48]: Graphics.PerformImageDistortion
+ [49]: Profiles.Frankie "Contact Info"
+ [50]: Profiles.Zuqunli
+ [51]: Profiles.Mghart
+ [52]: Graphics.DspSimdataNew
+ [53]: Graphics.ASimpleDCOMMLightClient

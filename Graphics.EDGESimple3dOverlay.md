@@ -50,8 +50,8 @@ This code is virtually identical to the code in the [EDGESimpleOverlay][1] artic
 
 « [Adding a simple overlay][1] | [EDGE User’s Guide][2] | [EDGE Canvas Plugin Reference][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGESimpleOverlay
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGECanvasPluginReference
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingATclScript
+ [1]: Graphics.EDGESimpleOverlay
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.EDGECanvasPluginReference
+ [4]: Graphics.AddingATclScript
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simple_3d_overlay.jpg ""

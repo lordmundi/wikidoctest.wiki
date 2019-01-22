@@ -62,8 +62,8 @@ Affected Files:
      run_standalone     | 19 ++++++++++++++++&plusmn;-
      4 files changed, 60 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00251
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00253
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00251
+ [2]: Issues.Issues
+ [3]: Issues.00253
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=eeb9090adeea9b8b6f48652670223869642b23dd

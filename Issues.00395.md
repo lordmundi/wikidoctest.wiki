@@ -55,8 +55,8 @@ See Issue [00418][5] for the change of the other printous from warnings to statu
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00394
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00396
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00418
+ [1]: Issues.00394
+ [2]: Issues.Issues
+ [3]: Issues.00396
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00418

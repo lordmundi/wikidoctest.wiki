@@ -61,11 +61,11 @@ Affected Files:
     bin_Linux_FC3/dsp_manager | Bin 84791 -> 85397 bytes
      1 file changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00270
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00272
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Clholtz
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00270
+ [2]: Issues.Issues
+ [3]: Issues.00272
+ [4]: Profiles.Clholtz
+ [5]: Profiles.Brad
+ [6]: Profiles.Frankie "Contact Info"
  [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/EDGE_v2.1_dsp_manager_notcltk_hotfix.tgz
  [8]: /gitweb/?p=edge;a=commit;h=81088f2a75a540f9375d26a41e32bfdc16084de6

@@ -43,7 +43,7 @@ The ability to scale on load already exists, so presumably this would alter the 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00525
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00527
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Ezcrues
+ [1]: Issues.00525
+ [2]: Issues.Issues
+ [3]: Issues.00527
+ [4]: Profiles.Ezcrues

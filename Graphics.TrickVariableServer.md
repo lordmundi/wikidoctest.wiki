@@ -247,4 +247,4 @@ The following routine will connect to a Trick simulation (localhost, port 7000) 
          }
      }
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataNew
+ [1]: Graphics.DspSimdataNew

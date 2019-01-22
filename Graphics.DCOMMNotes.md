@@ -172,9 +172,9 @@ If for some reason this is not a possibility (no root access to edit the file, f
         }
     }
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.OrbitalSimIntegration
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConnectingClientsToManagerWithoutMulticast
+ [1]: Graphics.OrbitalSimIntegration
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ConnectingClientsToManagerWithoutMulticast
  [4]: javascript:toggle('tocid');
  [5]: #toc1
  [6]: #toc2

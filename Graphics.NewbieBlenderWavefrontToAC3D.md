@@ -48,8 +48,8 @@ You must enable an addon script that allows for AC3D export.
 
 << [NewbieCube][2]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Blender
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCube
+ [1]: Graphics.Blender
+ [2]: Graphics.NewbieCube
  [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender_import_select_wavefront.png
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender_imported_wavefront_cube.png
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender_export_as_ac3d.png

@@ -45,8 +45,8 @@ See this openGL plugin tutorial at [Newbie Cube Drawing with Open GL][5].
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00155
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00157
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Asena
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDrawingWithOpenGL
+ [1]: Issues.00155
+ [2]: Issues.Issues
+ [3]: Issues.00157
+ [4]: Profiles.Asena
+ [5]: Graphics.NewbieCubeDrawingWithOpenGL

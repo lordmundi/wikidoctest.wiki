@@ -429,10 +429,10 @@ Here's the deal. We're about to introduce something we haven't talked about in t
 
 « [Cube Playback With Trick Data][1] | [NewbieIndex][2] | [Drive Cube Using Trick-Doug Var Server Interface][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSimPlayback
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTrickToDougVarServerInterface
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Djordan
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSpinWithTcl
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ManagerSetup
+ [1]: Graphics.NewbieCubeSimPlayback
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeTrickToDougVarServerInterface
+ [4]: Profiles.Djordan
+ [5]: Graphics.NewbieCubeSpinWithTcl
+ [6]: Graphics.ManagerSetup
  [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube_drive_with_sim1.jpg ""

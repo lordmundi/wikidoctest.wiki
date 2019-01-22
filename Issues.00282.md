@@ -59,8 +59,8 @@ Affected Files:
      src.dist/plugins/common/libplot/plot.cpp          |  12 +++++++&plusmn;---
      5 files changed, 15 insertions(+), 5 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00281
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00283
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
+ [1]: Issues.00281
+ [2]: Issues.Issues
+ [3]: Issues.00283
+ [4]: Profiles.Mark
  [5]: /gitweb/?p=edge;a=commit;h=f0f4bc64ae7554a77bea8013f7ffa24761629b1d

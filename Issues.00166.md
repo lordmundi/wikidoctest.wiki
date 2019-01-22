@@ -59,8 +59,8 @@ Affected Files:
      gui/camera_track_menu.tcl | 57 +++++++++++++++++++++++++++++++++++++++++++++++
      3 files changed, 69 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00165
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00167
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00165
+ [2]: Issues.Issues
+ [3]: Issues.00167
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=a603e141ec6301cdac88c59996d11948fe1813ad

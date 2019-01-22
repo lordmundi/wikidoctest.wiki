@@ -59,8 +59,8 @@ Affected Files:
      gui/popup.tcl | 4 +&plusmn;-
      3 files changed, 6 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00629
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00631
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00629
+ [2]: Issues.Issues
+ [3]: Issues.00631
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=5a0d9ba9e4ca4ed3cfa889c000259862dc5fb42f

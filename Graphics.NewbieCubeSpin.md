@@ -122,8 +122,8 @@ Fixed these issues. Thanks Angela!
 
 « [Hello Cube Plugin][1] | [NewbieIndex][2] | [Respin Cube Using Tcl][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeHelloPlugin
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSpinWithTcl
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Areeves
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Djordan
+ [1]: Graphics.NewbieCubeHelloPlugin
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeSpinWithTcl
+ [4]: Profiles.Areeves
+ [5]: Profiles.Djordan

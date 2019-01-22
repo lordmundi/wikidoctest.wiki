@@ -53,8 +53,8 @@ Affected Files:
     src.dist/defns.mk | 14 ++++++&plusmn;------
      1 file changed, 7 insertions(+), 7 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00505
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00507
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mmcfarla
+ [1]: Issues.00505
+ [2]: Issues.Issues
+ [3]: Issues.00507
+ [4]: Profiles.Mmcfarla
  [5]: /gitweb/?p=edge;a=commit;h=6d51e8e8478c133f05067653e4e54b62d1af3bba

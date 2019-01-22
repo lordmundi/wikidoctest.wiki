@@ -21,6 +21,6 @@ Be sure to read the [EDGE Usage Agreement][3].
 
 « [Title Page][1] | [EDGE User’s Guide][2] | [EDGE Usage Agreement][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.TitlePage
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEUsageAgreement
+ [1]: Graphics.TitlePage
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.EDGEUsageAgreement

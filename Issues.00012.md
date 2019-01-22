@@ -37,9 +37,9 @@ A camera was never assigned to F5-F11. A new issue has been opened up to correct
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00011
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00013
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00033
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Evelyn
+ [1]: Issues.00011
+ [2]: Issues.Issues
+ [3]: Issues.00013
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00033
+ [6]: Profiles.Evelyn

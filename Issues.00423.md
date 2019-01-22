@@ -52,9 +52,9 @@ MJPEG video streaming to a web browser at the "/video" URL of the WCS
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00422
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00424
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MJPEGVideoStreaming
+ [1]: Issues.00422
+ [2]: Issues.Issues
+ [3]: Issues.00424
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.MJPEGVideoStreaming
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/mjpeg_streaming_video.jpg

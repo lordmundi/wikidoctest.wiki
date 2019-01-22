@@ -98,10 +98,10 @@ Affected Files:
      .doug_cshrc       | 34 ++++++++++++++++++++&plusmn;------------
      2 files changed, 39 insertions(+), 23 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00134
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00136
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEConfigurationUtility
+ [1]: Issues.00134
+ [2]: Issues.Issues
+ [3]: Issues.00136
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.EDGEConfigurationUtility
  [6]: /gitweb/?p=edge;a=commit;h=508eaf95a59d8d1194fd266d65ccd353a30ca665
  [7]: /gitweb/?p=edge;a=commit;h=2d316aa6753075fb0edfdce78f5749c225c24e09

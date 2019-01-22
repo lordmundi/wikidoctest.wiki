@@ -83,9 +83,9 @@ By default all viewports are enabled to keep compatibility with previous uses of
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00105
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00107
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00277
+ [1]: Issues.00105
+ [2]: Issues.Issues
+ [3]: Issues.00107
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
+ [6]: Issues.00277

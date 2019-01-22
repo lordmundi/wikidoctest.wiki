@@ -66,10 +66,10 @@ Affected Files:
      lib_Linux_FC3/libviewer_s.so | Bin 841762 -> 830078 bytes
      4 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00129
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00131
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00187
+ [1]: Issues.00129
+ [2]: Issues.Issues
+ [3]: Issues.00131
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
+ [6]: Issues.00187
  [7]: /gitweb/?p=edge;a=commit;h=8ce4bdbc50b04f254006c248df73e75353651c39

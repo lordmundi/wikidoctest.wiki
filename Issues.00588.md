@@ -79,8 +79,8 @@ Affected Files:
      src/plugins/linux.mk                              |    2 +
      27 files changed, 2199 insertions(+), 2166 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00587
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00589
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Sharmeye
+ [1]: Issues.00587
+ [2]: Issues.Issues
+ [3]: Issues.00589
+ [4]: Profiles.Sharmeye
  [5]: /gitweb/?p=edge;a=commit;h=4e9347b60bf476917943a75a4602f94dad17c7e3

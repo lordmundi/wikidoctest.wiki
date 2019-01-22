@@ -106,12 +106,12 @@ Affected Files:
     .doug_cshrc | 8 ++++++&plusmn;
      1 file changed, 7 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00060
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00062
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Tesmith
+ [1]: Issues.00060
+ [2]: Issues.Issues
+ [3]: Issues.00062
+ [4]: Profiles.Tesmith
  [5]: javascript:toggleObj('dougcshrc','hide','.doug_cshrc','.doug_cshrc','')
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Vetter
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [6]: Profiles.Vetter
+ [7]: Profiles.Frankie "Contact Info"
  [8]: /gitweb/?p=edge;a=commit;h=022aa64570d5d4674cd4d206f8837d84e54da8a7
  [9]: /gitweb/?p=edge;a=commit;h=f88e487190f85cce218d9ae149600a5b8803e1dc

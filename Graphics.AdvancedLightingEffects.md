@@ -40,10 +40,10 @@ Shadows, environment reflections, blooming, auto-iris, and ambient occlusion ena
 
 « [Adding reconfigs and toggles][1] | [EDGE User’s Guide][2] | [Customizing the view layout][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingAReconfig
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DisplayContext
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DefiningLenses
+ [1]: Graphics.AddingAReconfig
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DisplayContext
+ [4]: Graphics.DefiningLenses
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_effects_menu.jpg ""
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_none.jpeg
  [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_none.jpeg

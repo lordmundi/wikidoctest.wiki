@@ -158,7 +158,7 @@ run socbox in qemu with above script (note: next steps can not be done out-of-or
 
 socbox should now boot with hardware accelerated graphics. 
 
-download EDGE <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Download.Download> 
+download EDGE <Download.Download> 
 
 symbolic links missing from edge: 
 

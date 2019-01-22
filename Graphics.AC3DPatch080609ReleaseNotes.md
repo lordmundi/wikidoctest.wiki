@@ -57,5 +57,5 @@ Unpack the patch into the EDGE toplevel directory. (Other patches with previous 
  [4]: #toc3
  [5]: #toc4
  [6]: #toc5
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ReconfigHotfixForAC3DPatch
+ [7]: Profiles.Frankie "Contact Info"
+ [8]: Graphics.ReconfigHotfixForAC3DPatch

@@ -67,9 +67,9 @@ Affected Files:
      cev.cfg   | 12 +++++&plusmn;-----
      2 files changed, 7 insertions(+), 7 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00593
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00595
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00593
+ [2]: Issues.Issues
+ [3]: Issues.00595
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=70f5358c67d1188c49ba5fb086594d4f2ad39936
  [6]: /gitweb/?p=edge;a=commit;h=594721dc07e98fcb3d239fe47bcfdda6e6d0d35b

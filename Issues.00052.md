@@ -48,7 +48,7 @@ My only beef so far is in model\_pack/generic/src/drive\_orbital\_graphics\_elem
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00051
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00053
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
+ [1]: Issues.00051
+ [2]: Issues.Issues
+ [3]: Issues.00053
+ [4]: Profiles.Smermel

@@ -67,9 +67,9 @@ Affected Files:
      makefiles/print_var.mk |  7 +++++
      2 files changed, 81 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00600
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00602
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00600
+ [2]: Issues.Issues
+ [3]: Issues.00602
+ [4]: Profiles.Alin
  [5]: /gitweb/?p=edge;a=commit;h=51ba011c1faef8d445232f64a7f51d5e6d5e1d27
  [6]: /gitweb/?p=edge;a=commit;h=1fc725ff8032aa1ee5384c153c923fc69eea837c

@@ -41,7 +41,7 @@ Upgraded to Xcode 9 and PixelStream no longer compiles. There are several pointe
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00635
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00637
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Alin
+ [1]: Issues.00635
+ [2]: Issues.Issues
+ [3]: Issues.00637
+ [4]: Profiles.Alin

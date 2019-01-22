@@ -83,10 +83,10 @@ Affected Files:
     src/plugins/dsp_canvas.c | 23 +++++++++++++++++++++&plusmn;
      1 file changed, 22 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00460
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00462
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00460
+ [2]: Issues.Issues
+ [3]: Issues.00462
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=8bff634511c2f1c6eb65c328bd7937245d1c8cbf
  [7]: /gitweb/?p=edge;a=commit;h=c337d2ef8ab5baf51b1674d44a031b0095d58952

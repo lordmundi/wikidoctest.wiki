@@ -97,11 +97,11 @@ Affected Files:
     eng_graph.pkg | Bin 611495 -> 612601 bytes
      1 file changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00550
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00552
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Rjohanni
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00550
+ [2]: Issues.Issues
+ [3]: Issues.00552
+ [4]: Profiles.Rjohanni
+ [5]: Profiles.Frankie "Contact Info"
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/node_order_in_dialog.png "Node Order Field"
  [7]: /gitweb/?p=edge;a=commit;h=493a660d13bea5b91b825c8e1a22bebddc90f333
  [8]: /gitweb/?p=edge;a=commit;h=6cefb5208eae40cca3d34feaf517f3e48bb3e490

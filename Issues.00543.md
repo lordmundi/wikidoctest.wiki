@@ -41,7 +41,7 @@ it would be nice if the color of the sun used in the planet2 plugin (and ultimat
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00542
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00544
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00542
+ [2]: Issues.Issues
+ [3]: Issues.00544
+ [4]: Profiles.Frankie "Contact Info"

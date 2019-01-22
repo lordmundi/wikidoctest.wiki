@@ -47,8 +47,8 @@ This appears to be limited to Windows on EDGE v2.4.1.
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00653
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00655
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00630
+ [1]: Issues.00653
+ [2]: Issues.Issues
+ [3]: Issues.00655
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00630

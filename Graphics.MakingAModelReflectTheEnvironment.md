@@ -36,9 +36,9 @@ The elements reflected in the material are configured in the speedtest configura
 
 « [Defining Materials In EDGE][1] | [EDGE User’s Guide][2] | [Exclude A Model From A View][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DefiningMaterialsInEDGE
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ExcludeAModelFromAView
+ [1]: Graphics.DefiningMaterialsInEDGE
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ExcludeAModelFromAView
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/env_reflections_blooming.jpg ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingReflection
+ [5]: Graphics.AddingReflection
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/specular_bloom_colors.jpg ""

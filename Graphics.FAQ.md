@@ -271,14 +271,14 @@ In terms of GLSL, it will be the latest that the driver allows. For example, on 
  [21]: #QQuestions21
  [22]: #QQuestions22
  [23]: #Questions
- [24]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.HardwareSoftwareRequirements
- [25]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Lab.DOUGChatroom
- [26]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImprovingFramerates
- [27]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LoweringCPUUsage
- [28]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UnderstandingPackageFiles
- [29]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00026
- [30]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DisplayContext
- [31]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [32]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00005
- [33]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Release11
- [34]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CrazyColorsProblems "Problem"
+ [24]: Graphics.HardwareSoftwareRequirements
+ [25]: Lab.DOUGChatroom
+ [26]: Graphics.ImprovingFramerates
+ [27]: Graphics.LoweringCPUUsage
+ [28]: Graphics.UnderstandingPackageFiles
+ [29]: Issues.00026
+ [30]: Graphics.DisplayContext
+ [31]: Profiles.Frankie "Contact Info"
+ [32]: Issues.00005
+ [33]: Graphics.Release11
+ [34]: Graphics.CrazyColorsProblems "Problem"

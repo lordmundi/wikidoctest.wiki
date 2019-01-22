@@ -113,9 +113,9 @@ Don't be afraid to have a look at the cev.cfg config file. I've heard not to tou
 
 « [Hello World][1] | [NewbieIndex][2] | [Hello Cube][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieHelloWorld
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCube
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieDougCommandline
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserdataDirectory
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieDougConfigFile
+ [1]: Graphics.NewbieHelloWorld
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCube
+ [4]: Graphics.NewbieDougCommandline
+ [5]: Graphics.UserdataDirectory
+ [6]: Graphics.NewbieDougConfigFile

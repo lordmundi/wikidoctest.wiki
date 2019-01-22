@@ -8,9 +8,9 @@
 
 **NOTE:** Also see our collection of mini tutorials in our [How To documents][6].
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGESimpleOverlay
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.WebCommandingCapability
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGE3dTVTutorial
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ExampleDrivingOfPlanetsWithRecordedData
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.HowTos
+ [1]: Graphics.NewbieIndex
+ [2]: Graphics.EDGESimpleOverlay
+ [3]: Graphics.WebCommandingCapability
+ [4]: Graphics.EDGE3dTVTutorial
+ [5]: Graphics.ExampleDrivingOfPlanetsWithRecordedData
+ [6]: Graphics.HowTos

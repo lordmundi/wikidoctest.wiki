@@ -53,8 +53,8 @@ Affected Files:
     benchmarks/benchmarks_results.pl | 12 ++++++++++++
      1 file changed, 12 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00554
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00556
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00554
+ [2]: Issues.Issues
+ [3]: Issues.00556
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=81c254839964d0a9a396a36c7ee902f27f004f4b

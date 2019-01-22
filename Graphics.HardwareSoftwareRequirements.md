@@ -150,30 +150,30 @@ If we were about to build a new hot-shot graphics machine, here is what we would
 
 « [Release Notes][1] | [EDGE User’s Guide][2] | [Features][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Release241
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Features
+ [1]: Graphics.Release241
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.Features
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/GTX680_card.jpg "GTX 680 card"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX1080Ti "GTX 1080 Ti"
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTXTitanX "GTX Titan X"
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX980Ti "GTX 980 Ti"
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTXTitan "GTX Titan"
- [10]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX1080 "GTX 1080"
- [11]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX780 "GTX 780"
- [12]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX980 "GTX 980"
- [13]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX680 "GTX 680"
- [14]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX580 "GTX 580"
- [15]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX480 "GTX 480"
- [16]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX280 "GTX 280"
- [17]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX285 "GTX 285"
- [18]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCardGTX260 "GTX 260"
- [19]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCard8800GTX "8800 GTX"
- [20]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCard9800GTX "9800 GTX"
- [21]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCard8800Ultra "8800 Ultra"
- [22]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCard8800GT "8800 GT"
- [23]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GraphicsCard8800GTS "8800 GTS"
- [24]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEPerformanceCaseStudyOnNVIDIA8600MGT
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Graphics.GraphicsCardGTX1080Ti "GTX 1080 Ti"
+ [7]: Graphics.GraphicsCardGTXTitanX "GTX Titan X"
+ [8]: Graphics.GraphicsCardGTX980Ti "GTX 980 Ti"
+ [9]: Graphics.GraphicsCardGTXTitan "GTX Titan"
+ [10]: Graphics.GraphicsCardGTX1080 "GTX 1080"
+ [11]: Graphics.GraphicsCardGTX780 "GTX 780"
+ [12]: Graphics.GraphicsCardGTX980 "GTX 980"
+ [13]: Graphics.GraphicsCardGTX680 "GTX 680"
+ [14]: Graphics.GraphicsCardGTX580 "GTX 580"
+ [15]: Graphics.GraphicsCardGTX480 "GTX 480"
+ [16]: Graphics.GraphicsCardGTX280 "GTX 280"
+ [17]: Graphics.GraphicsCardGTX285 "GTX 285"
+ [18]: Graphics.GraphicsCardGTX260 "GTX 260"
+ [19]: Graphics.GraphicsCard8800GTX "8800 GTX"
+ [20]: Graphics.GraphicsCard9800GTX "9800 GTX"
+ [21]: Graphics.GraphicsCard8800Ultra "8800 Ultra"
+ [22]: Graphics.GraphicsCard8800GT "8800 GT"
+ [23]: Graphics.GraphicsCard8800GTS "8800 GTS"
+ [24]: Graphics.EDGEPerformanceCaseStudyOnNVIDIA8600MGT
  [25]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tux.jpg "tux"
- [26]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMPatch071120ReleaseNotes
+ [26]: Graphics.DCOMMPatch071120ReleaseNotes
  [27]: http://www.nvidia.com/object/unix.html

@@ -88,4 +88,4 @@ Configuration of this node can be done via a GUI menu under "Options→AstroPix 
 Currently, haze is not available.
 
  [1]: mailto:thomas.e.smith@nasa.gov
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspKepler
+ [2]: Graphics.DspKepler

@@ -58,8 +58,8 @@ Run EDGE normally. This patch should not change any existing behavior other than
  [4]: #toc3
  [5]: #toc4
  [6]: #toc5
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00477
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00478
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00479
- [10]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00480
- [11]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Download.Download
+ [7]: Issues.00477
+ [8]: Issues.00478
+ [9]: Issues.00479
+ [10]: Issues.00480
+ [11]: Download.Download

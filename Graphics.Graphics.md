@@ -18,20 +18,20 @@
     *   [UserScripts][16] 
     *   [UserNotes][17]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Features
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.HardwareSoftwareRequirements
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Tutorials
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.FAQ
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.HowTos
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Troubleshooting "Generic"
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Documents "Wiki articles:"
- [10]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Plugins
- [11]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ReleaseNotes
- [12]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.VideoCards "Vendor Specs"
- [13]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Contrib
- [14]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserModels
- [15]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserPlugins
- [16]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserScripts
- [17]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserNotes
+ [1]: Graphics.CEVUserGuide10
+ [2]: Graphics.Features
+ [3]: Graphics.HardwareSoftwareRequirements
+ [4]: Graphics.Tutorials
+ [5]: Graphics.FAQ
+ [6]: Graphics.HowTos
+ [7]: Issues.Issues
+ [8]: Graphics.Troubleshooting "Generic"
+ [9]: Graphics.Documents "Wiki articles:"
+ [10]: Graphics.Plugins
+ [11]: Graphics.ReleaseNotes
+ [12]: Graphics.VideoCards "Vendor Specs"
+ [13]: Graphics.Contrib
+ [14]: Graphics.UserModels
+ [15]: Graphics.UserPlugins
+ [16]: Graphics.UserScripts
+ [17]: Graphics.UserNotes

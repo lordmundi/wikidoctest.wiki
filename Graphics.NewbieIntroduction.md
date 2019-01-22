@@ -93,6 +93,6 @@ Doug provides:
 
 « | [NewbieIndex][1] | [Installing EDGE][2] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieInstall
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieHelloWorld
+ [1]: Graphics.NewbieIndex
+ [2]: Graphics.NewbieInstall
+ [3]: Graphics.NewbieHelloWorld

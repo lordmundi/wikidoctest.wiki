@@ -54,8 +54,8 @@ Available Tcl/Tk commands to support throttling are:
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00233
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00235
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jeff
+ [1]: Issues.00233
+ [2]: Issues.Issues
+ [3]: Issues.00235
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Jeff

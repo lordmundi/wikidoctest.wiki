@@ -45,8 +45,8 @@ using command groups (documented in Issue [Issues.00258][5]), removing the first
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00428
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00430
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00258
+ [1]: Issues.00428
+ [2]: Issues.Issues
+ [3]: Issues.00430
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00258

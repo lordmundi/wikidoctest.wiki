@@ -34,6 +34,6 @@ Another option you have is to actually call functions that work with the flag na
 
 And lastly, if you are just hiding and showing nodes, you can see d\_comm.h that there are DCF\_NodeOff and DCF_NodeOn functions. These functions just set or clear the HIDE flag and you won't need to use flag names or IDs at all.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ASimpleDCOMMLightClient
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningWithComm
+ [1]: Graphics.ASimpleDCOMMLightClient
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.RunningWithComm

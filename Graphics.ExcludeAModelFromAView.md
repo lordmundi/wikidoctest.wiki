@@ -53,7 +53,7 @@ Here is a screenshot of two clients hooked up to the same manager, with one runn
 
 « [Making a Model Reflect the Environment][1] | [EDGE User’s Guide][2] | [Exclude A Model From Casting Shadows][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.MakingAModelReflectTheEnvironment
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ExcludeAModelFromCastingShadows
+ [1]: Graphics.MakingAModelReflectTheEnvironment
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ExcludeAModelFromCastingShadows
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/model_exclusion_example.jpg ""

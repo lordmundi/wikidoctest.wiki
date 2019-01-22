@@ -54,6 +54,6 @@ This plugin was made available in EDGE v1.1.
 
 « [Ignoring Nodes on DOV Movie Playback][1] | [EDGE User’s Guide][2] | [Using the Command Console][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.IgnoringNodesOnDOVMoviePlayback
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheCommandConsole
+ [1]: Graphics.IgnoringNodesOnDOVMoviePlayback
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingTheCommandConsole

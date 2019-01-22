@@ -43,8 +43,8 @@ A "fixup" config file that can postload a tcl script to force some changes regar
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00112
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00114
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Release20
+ [1]: Issues.00112
+ [2]: Issues.Issues
+ [3]: Issues.00114
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.Release20

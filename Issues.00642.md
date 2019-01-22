@@ -41,7 +41,7 @@ Trying to navigate to a camera's page results in "Not Found" if the camera's nam
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00641
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00643
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00641
+ [2]: Issues.Issues
+ [3]: Issues.00643
+ [4]: Profiles.Dbankie

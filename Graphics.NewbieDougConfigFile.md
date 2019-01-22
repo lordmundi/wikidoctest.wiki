@@ -69,12 +69,12 @@ If a POST/PRELOAD file is non-existent, it is silently ignored.
 
 « [Appendix][1] | [NewbieIndex][2] | [Doug Commandline][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeAppendix
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieDougCommandline
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieConfigFileLayout
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ModelLoads
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.SceneLoad
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConfigDoug
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConfigCache
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConfigManager
+ [1]: Graphics.NewbieCubeAppendix
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieDougCommandline
+ [4]: Graphics.NewbieConfigFileLayout
+ [5]: Graphics.ModelLoads
+ [6]: Graphics.SceneLoad
+ [7]: Graphics.ConfigDoug
+ [8]: Graphics.ConfigCache
+ [9]: Graphics.ConfigManager

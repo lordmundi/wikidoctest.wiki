@@ -84,8 +84,8 @@ tcl dictionaries are becoming more common now that EDGE is using tcl 8.5. A comm
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00363
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00365
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00393
+ [1]: Issues.00363
+ [2]: Issues.Issues
+ [3]: Issues.00365
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00393

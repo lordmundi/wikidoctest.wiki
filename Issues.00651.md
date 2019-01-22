@@ -41,7 +41,7 @@ Seeing all the files that start with '.' clutters up the dialog and makes it har
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00650
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00652
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00650
+ [2]: Issues.Issues
+ [3]: Issues.00652
+ [4]: Profiles.Dbankie

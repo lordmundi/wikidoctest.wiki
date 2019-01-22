@@ -173,6 +173,6 @@ bloom_image( ***image_file, size*** )
 *   ***image_file*** Is the image to blend with the scene to represent a camera specific blooming effect 
 *   ***size*** Is the size of the bloomimg image where 1.0 is the size of the viewport, if "< 0.0" then that means scale it by the brightness of the "flare-source".
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.SetUpAControlNode
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DefiningMaterialsInEDGE
+ [1]: Graphics.SetUpAControlNode
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DefiningMaterialsInEDGE

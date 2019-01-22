@@ -529,7 +529,7 @@ If the above examples are not enough info, or you need more information about a 
 
 « [Using the doug callback command][1] | [EDGE User’s Guide][2] | [Using the doug plugin command][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCallbackCommand
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougPluginCommand
+ [1]: Graphics.UsingTheDougCallbackCommand
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingTheDougPluginCommand
  [4]: javascript:toggleObj('togglecode_id0','hide','Show DOUG_CAMERA_cmd source code','Show DOUG_CAMERA_cmd source code','')

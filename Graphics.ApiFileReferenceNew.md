@@ -132,7 +132,7 @@ EDGE node values are specified as NODE.parameter (e.g. NODE.x, NODE.pitch). Ther
 
 « [Using the simdata plugin for data playback][1] | [EDGE User’s Guide][2] | [CSV Formatted Data With the Simdata Plugin][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataNew
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataCSV
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReference
+ [1]: Graphics.DspSimdataNew
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DspSimdataCSV
+ [4]: Graphics.ApiFileReference

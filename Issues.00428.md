@@ -68,9 +68,9 @@ Affected Files:
     fonts/symbol.glf | Bin 0 -> 133400 bytes
      1 file changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00427
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00429
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00427
+ [2]: Issues.Issues
+ [3]: Issues.00429
+ [4]: Profiles.Frankie "Contact Info"
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/edge_symbol_font.jpg ""
  [6]: /gitweb/?p=edge;a=commit;h=e1aa7aa1df99ecb04090417d452d4a02c98b6b98

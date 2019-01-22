@@ -172,8 +172,8 @@ You do NOT want to set your environment with MC\_PORT="5552" and MC\_GROUP="225.
 
 « [DCOMM Settings][1] | [EDGE User’s Guide][2] | [Driving Flags Over DCOMM][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DCOMMSettings
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DrivingFlagsOverDCOMM
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Documents "Wiki articles:"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Graphics.DCOMMSettings
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DrivingFlagsOverDCOMM
+ [4]: Graphics.Documents "Wiki articles:"
+ [5]: Profiles.Frankie "Contact Info"

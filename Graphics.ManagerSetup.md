@@ -65,7 +65,7 @@ If you wish to bypass multicast discovery of the manager and just specify the IP
 
 « [Running standalone][1] | [EDGE User’s Guide][2] | [Running with a Simple Scene][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningStandalone
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningWithASimpleScene
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ConnectingClientsToManagerWithoutMulticast
+ [1]: Graphics.RunningStandalone
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.RunningWithASimpleScene
+ [4]: Graphics.ConnectingClientsToManagerWithoutMulticast

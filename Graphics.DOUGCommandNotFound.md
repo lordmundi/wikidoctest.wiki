@@ -18,4 +18,4 @@
 
 *   I think this may also be possible if you have selinux enabled and don't have the proper execute permissions. We advise disabling selinux when running EDGE.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ReleaseNotes
+ [1]: Graphics.ReleaseNotes

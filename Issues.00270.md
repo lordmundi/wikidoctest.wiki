@@ -43,7 +43,7 @@ Currently you can set the euler sequence for a node through tcl/tk but have no w
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00269
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00271
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00269
+ [2]: Issues.Issues
+ [3]: Issues.00271
+ [4]: Profiles.Brad

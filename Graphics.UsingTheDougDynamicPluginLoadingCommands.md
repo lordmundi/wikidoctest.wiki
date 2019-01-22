@@ -112,7 +112,7 @@ If the above examples are not enough info, or you need more information about a 
 
 « [Using the doug view command][1] | [EDGE User’s Guide][2] | [Using the doug cmd tcl command][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougViewCommand
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougCmdTclCommand
+ [1]: Graphics.UsingTheDougViewCommand
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingTheDougCmdTclCommand
  [4]: javascript:toggleObj('togglecode_id0','hide','Show DOUG_MISC_cmd source code','Show DOUG_MISC_cmd source code','')

@@ -172,11 +172,11 @@ Affected Files:
      src/includes/dsp_structs.h |  24 ++&plusmn;
      10 files changed, 354 insertions(+), 26 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00326
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00328
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00326
+ [2]: Issues.Issues
+ [3]: Issues.00328
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=60bb988caf4bb4791392ccd825d2cf47aa31132f
  [7]: /gitweb/?p=edge;a=commit;h=3f272ddd10a9f2a7525f43e373c60a04f783ade0
  [8]: /gitweb/?p=edge;a=commit;h=c366b2573e82229cac20aec403a5fd63d31ff203

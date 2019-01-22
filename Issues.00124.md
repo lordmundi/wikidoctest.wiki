@@ -43,8 +43,8 @@ currently, a postloaded config cannot remove the definition of a cameras type. i
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00123
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00125
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00123
+ [2]: Issues.Issues
+ [3]: Issues.00125
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad

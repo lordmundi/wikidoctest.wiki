@@ -57,8 +57,8 @@ Affected Files:
      plugin_Win32/dsp_stlloader.dll    | Bin 437638 -> 438150 bytes
      3 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00332
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00334
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00332
+ [2]: Issues.Issues
+ [3]: Issues.00334
+ [4]: Profiles.Brad
  [5]: /gitweb/?p=edge;a=commit;h=10daead9740cf95739587b2202451b790b9e4257

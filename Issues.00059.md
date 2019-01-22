@@ -43,8 +43,8 @@ This has been done and submitted as a separate user script outside of EDGE. We m
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00058
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00060
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Mousefly "Description"
+ [1]: Issues.00058
+ [2]: Issues.Issues
+ [3]: Issues.00060
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.Mousefly "Description"

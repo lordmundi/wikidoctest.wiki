@@ -74,9 +74,9 @@ Affected Files:
     src/plugins/dsp_drawstar.c | 4 +&plusmn;-
      1 file changed, 2 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00624
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00626
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00624
+ [2]: Issues.Issues
+ [3]: Issues.00626
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=0386c661b600733ccd77089af4f3590acd473fbf
  [6]: /gitweb/?p=edge;a=commit;h=a830477d603014da2ac70d787f80c8bf372d7d20

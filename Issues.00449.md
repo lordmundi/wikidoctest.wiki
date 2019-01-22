@@ -85,10 +85,10 @@ Affected Files:
     src/plugins/dsp_dcomm_tc.c | 14 ++++++++++++++
      1 file changed, 14 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00448
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00450
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00448
+ [2]: Issues.Issues
+ [3]: Issues.00450
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=80d80be79e8625659565cf8c404314c92dc393cf
  [6]: /gitweb/?p=edge;a=commit;h=eb6110ba368b8aac384a5791e5ae45d8fe5bf741
  [7]: /gitweb/?p=edge;a=commit;h=4e2b7972802e5b50685c46643668d1c255f067cb

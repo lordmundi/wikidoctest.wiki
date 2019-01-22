@@ -107,10 +107,10 @@ A few notes and suggestions I compiled after many years of seeing USERDATA direc
 
 « [Notes about included models][1] | [EDGE User’s Guide][2] | [Running standalone][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ModelCoordinateSystems
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningStandalone
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00650
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UnderstandingPackageFiles
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Graphics.ModelCoordinateSystems
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.RunningStandalone
+ [4]: Issues.00650
+ [5]: Profiles.Smermel
+ [6]: Graphics.UnderstandingPackageFiles
+ [7]: Profiles.Frankie "Contact Info"

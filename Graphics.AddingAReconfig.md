@@ -90,7 +90,7 @@ The commands for the reconfig files are:
 
 « [Adding a Tcl Script][1] | [EDGE User’s Guide][2] | [Advanced Lighting Effects][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingATclScript
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AdvancedLightingEffects
+ [1]: Graphics.AddingATclScript
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.AdvancedLightingEffects
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/reconfig_menu.jpg ""

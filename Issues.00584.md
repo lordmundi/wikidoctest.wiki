@@ -73,9 +73,9 @@ Affected Files:
     gui/remote_commanding_server.tcl | 15 +++++++++++&plusmn;--
      1 file changed, 12 insertions(+), 3 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00583
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00585
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00583
+ [2]: Issues.Issues
+ [3]: Issues.00585
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=f42a9f64682ba29f18812412bb0c9aeeb0aa1051
  [6]: /gitweb/?p=edge;a=commit;h=5020abf4f53fe2a03dd6724d01739cb5209d3937

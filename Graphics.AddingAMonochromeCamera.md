@@ -14,6 +14,6 @@
 ![][3]  
 Monochrome camera view in DOUG
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingACamera
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserdataDirectory
+ [1]: Graphics.AddingACamera
+ [2]: Graphics.UserdataDirectory
  [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_monochrome.jpg ""

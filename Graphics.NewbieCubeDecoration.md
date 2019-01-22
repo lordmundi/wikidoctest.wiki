@@ -59,9 +59,9 @@ Two choices:
 
 « [Saving The State][1] | [NewbieIndex][2] | [Hello Cube Plugin][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeSaveState
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeHelloPlugin
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieBlenderGreenCube "Goal"
+ [1]: Graphics.NewbieCubeSaveState
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeHelloPlugin
+ [4]: Graphics.NewbieBlenderGreenCube "Goal"
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-vangogh.ac
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-doug-vangogh.png ""

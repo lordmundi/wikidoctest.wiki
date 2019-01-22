@@ -43,7 +43,7 @@ Under certain (rare) circumstances, the simdata status thread can become stuck d
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00413
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00415
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
+ [1]: Issues.00413
+ [2]: Issues.Issues
+ [3]: Issues.00415
+ [4]: Profiles.Mark

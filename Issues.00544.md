@@ -71,8 +71,8 @@ Affected Files:
      plugin_Win32/dsp_poster2.dll    | Bin 441752 -> 461533 bytes
      3 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00543
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00545
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00543
+ [2]: Issues.Issues
+ [3]: Issues.00545
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=28bb544dc41a4b77069c95b97c8b5796c4327b02

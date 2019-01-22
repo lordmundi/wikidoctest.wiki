@@ -58,8 +58,8 @@ Affected Files:
      lib_Linux_FC3/libavahi-common.so.3.5.1 | Bin 0 -> 47608 bytes
      4 files changed, 2 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00567
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00569
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00567
+ [2]: Issues.Issues
+ [3]: Issues.00569
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=20e7ca665a07f00777611980c0c3c4e9fca60554

@@ -80,8 +80,8 @@ Affected Files:
      tcltk_unix/tcl8.5/dandelion1.0/query.tcl.html     | 210 +++++++
      28 files changed, 2702 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00322
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00324
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00322
+ [2]: Issues.Issues
+ [3]: Issues.00324
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=04b0d1907bf82710ce798df273acbdadbcab2786

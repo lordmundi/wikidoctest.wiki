@@ -56,8 +56,8 @@ Affected Files:
      tcltk_win32/tcl8.5/dandelion1.0/mime.txt | 2 &plusmn;
      2 files changed, 2 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00484
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00486
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00484
+ [2]: Issues.Issues
+ [3]: Issues.00486
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=5e76287a0a9c59ad5013c33b548b1c4ea883bd23

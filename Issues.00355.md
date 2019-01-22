@@ -41,7 +41,7 @@ currently, all paths in these files are relative… so if the script could figur
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00354
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00356
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00354
+ [2]: Issues.Issues
+ [3]: Issues.00356
+ [4]: Profiles.Frankie "Contact Info"

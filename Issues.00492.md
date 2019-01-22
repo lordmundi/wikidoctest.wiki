@@ -50,17 +50,17 @@ There are ways to define materials in DOUG in the speedtest block. Examples of t
 | Author:  | `Frank Graffagnino`                                                                                                                                                                                                              |
 | Date:    | `Wed Apr 17 11:09:39 2013 -0500`                                                                                                                                                                                                 |
 | Message: | [@Issue 00492: Adding comments in speedy.cfg to explain material definitions 
-There is also a wiki page explaining it with an example at: <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DefiningMaterialsInEDGE> @] |
+There is also a wiki page explaining it with an example at: <Graphics.DefiningMaterialsInEDGE> @] |
 
 Affected Files: 
 
     configs/speedy.cfg | 67 +++++++++++++++++++++++++++++++++++++++++&plusmn;-----------
      1 file changed, 52 insertions(+), 15 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00491
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00493
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dshores
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DefiningMaterialsInEDGE
+ [1]: Issues.00491
+ [2]: Issues.Issues
+ [3]: Issues.00493
+ [4]: Profiles.Dshores
+ [5]: Profiles.Frankie "Contact Info"
+ [6]: Graphics.DefiningMaterialsInEDGE
  [7]: /gitweb/?p=edge;a=commit;h=065fcd4b4d3f5e94fe85174f5791c8c1411a9206

@@ -39,8 +39,8 @@ Illumination maps could provide the ability to mimic the sharper terminators for
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00036
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00038
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Tesmith
+ [1]: Issues.00036
+ [2]: Issues.Issues
+ [3]: Issues.00038
+ [4]: Profiles.Tesmith
  [5]: http://www.firedragon.com/~flashfire/images/landscapes/c07/Section-07-SAN/fig32.jpg

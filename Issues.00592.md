@@ -61,7 +61,7 @@ Since there can be many tcl callbacks on nodes, running them all twice could add
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00591
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00593
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00591
+ [2]: Issues.Issues
+ [3]: Issues.00593
+ [4]: Profiles.Frankie "Contact Info"

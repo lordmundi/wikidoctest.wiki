@@ -45,8 +45,8 @@ This is a request for the ability to disable the right-click menu in EDGE for di
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00657
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00659
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DisableRightClickMenus
+ [1]: Issues.00657
+ [2]: Issues.Issues
+ [3]: Issues.00659
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.DisableRightClickMenus

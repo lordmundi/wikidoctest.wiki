@@ -41,7 +41,7 @@ d_comm.h is currently missing from src.dist/include. It needs to be there to all
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00224
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00226
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mark
+ [1]: Issues.00224
+ [2]: Issues.Issues
+ [3]: Issues.00226
+ [4]: Profiles.Mark

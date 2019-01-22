@@ -55,8 +55,8 @@ Affected Files:
      plugin_Win32/dsp_state.dll    | Bin 485863 -> 485863 bytes
      3 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00521
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00523
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00521
+ [2]: Issues.Issues
+ [3]: Issues.00523
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=8d53f8ef49bdb3ee7f40228ce53fbcf6ac4db4eb

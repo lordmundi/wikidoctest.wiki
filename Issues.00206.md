@@ -94,11 +94,11 @@ Affected Files:
      run_graphics.compat |  13 +++++
      2 files changed, 178 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00205
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00207
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00154
+ [1]: Issues.00205
+ [2]: Issues.Issues
+ [3]: Issues.00207
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Issues.00154
  [6]: /gitweb/?p=edge;a=commit;h=053b41a54838689aa4927cf7a201feeff6dfa805
  [7]: /gitweb/?p=edge;a=commit;h=0214e56c268c28540302fe7d2b67702c07debc26
  [8]: /gitweb/?p=edge;a=commit;h=d15efd0ee74f4303bd2c788e372190a843f058ee

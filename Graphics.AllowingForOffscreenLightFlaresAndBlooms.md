@@ -56,6 +56,6 @@ An example:
          }
     }
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingFrameLockingAcrossMultipleDisplays
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PerformImageDistortion
+ [1]: Graphics.UsingFrameLockingAcrossMultipleDisplays
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.PerformImageDistortion

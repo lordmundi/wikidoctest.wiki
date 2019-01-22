@@ -60,7 +60,7 @@ This command is only meant to be used inside the pick callback, but it will retu
     Mouse is over GAMMA_STBD
     Mouse is over
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PixelstreamPlugin
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CreatingMulti-headedDisplays
+ [1]: Graphics.PixelstreamPlugin
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.CreatingMulti-headedDisplays
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_pick_model_to_edit.jpg "Pick Model to Edit"

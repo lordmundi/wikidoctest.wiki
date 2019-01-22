@@ -54,8 +54,8 @@ Affected Files:
      gui/atmosphere.tcl  | 566 ++++++++++++++++++++++++++++++++++++++++++++++++++++
      2 files changed, 567 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00161
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00163
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00161
+ [2]: Issues.Issues
+ [3]: Issues.00163
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=c920d92f5f41d2743b816a08814033465a87c4f3

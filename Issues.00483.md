@@ -54,8 +54,8 @@ Installing this will use more resources and could lower performance, so don't in
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00482
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00484
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LunarAitkenBasinData130306ReleaseNotes
+ [1]: Issues.00482
+ [2]: Issues.Issues
+ [3]: Issues.00484
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.LunarAitkenBasinData130306ReleaseNotes

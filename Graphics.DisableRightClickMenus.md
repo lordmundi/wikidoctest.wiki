@@ -18,7 +18,7 @@ You can do that by adding a script into your display's GUI block with the follow
 
 Those lines will remove the possibility of a right-click or middle click opening the DOUG popup menu.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningWithoutBorderAndBlipperMenu
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RemovingViewportBorders
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningFullscreen
+ [1]: Graphics.RunningWithoutBorderAndBlipperMenu
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.RemovingViewportBorders
+ [4]: Graphics.RunningFullscreen

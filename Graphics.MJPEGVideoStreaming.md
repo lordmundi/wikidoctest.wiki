@@ -35,12 +35,12 @@ Also, if you want to see how these are implemented, look in "gui/web\_commanding
 
 « [Changing Anti-Aliasing Levels][1] | [EDGE User’s Guide][2] | [Pixelstream Plugin][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ChangingAnti-AliasingLevels
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PixelstreamPlugin
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00423
+ [1]: Graphics.ChangingAnti-AliasingLevels
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.PixelstreamPlugin
+ [4]: Issues.00423
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/wcs_image.jpg
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/wcs_image.jpg
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/wcs_display.jpg
  [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/wcs_display.jpg
- [9]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.WebCommandingCapability
+ [9]: Graphics.WebCommandingCapability

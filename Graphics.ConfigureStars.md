@@ -55,9 +55,9 @@ roll
 
 « [Adding Reflection][1] | [EDGE User’s Guide][2] | [Change The Background Color][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingReflection
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ChangeTheBackgroundColor
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Graphics.AddingReflection
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ChangeTheBackgroundColor
+ [4]: Profiles.Frankie "Contact Info"
  [5]: http://tdc-www.harvard.edu/catalogs/bsc5.html
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00189
+ [6]: Issues.00189

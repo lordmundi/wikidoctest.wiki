@@ -126,10 +126,10 @@ Affected Files:
      structs/eng_graph.str  | 1972 ++++++++++++++++++&plusmn;--------------
      6 files changed, 4203 insertions(+), 3250 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00555
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00557
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00555
+ [2]: Issues.Issues
+ [3]: Issues.00557
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=55ae42983f58e2e4ef45395397155b665a15f54c
  [6]: /gitweb/?p=edge;a=commit;h=404c2ad86574247a1efd7e7e672b2a675be66ac0
  [7]: /gitweb/?p=edge;a=commit;h=fbca25a8470c4d59cdaeaddddeb035d156152d44

@@ -243,6 +243,6 @@ This worked pretty well for the HTC Vive too. Only delta was the left and right 
     node(LeftEye); xyz(-2613.4251 -997.3266 -11.3556); pyr(2.0899 -2.4377 -0.1274); parent( JimboCam );
                     node(RightEye); xyz(0, 2.3622, 0); pyr(0,-4,0); parent( LeftEye );
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mbenson1
+ [1]: Profiles.Mbenson1
  [2]: http://www.oculusvr.com/
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mghart
+ [3]: Profiles.Mghart

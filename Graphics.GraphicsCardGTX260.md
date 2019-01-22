@@ -24,4 +24,4 @@ MemoryBandwidth
 MemoryInterface
 :   448
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.VideoCards "Vendor Specs"
+ [1]: Graphics.VideoCards "Vendor Specs"

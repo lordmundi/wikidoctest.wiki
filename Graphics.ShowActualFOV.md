@@ -63,9 +63,9 @@ Most times you will want to run the cctv plugin since you can still define non-r
 
 « [Adding menu items][1] | [EDGE User’s Guide][2] | [Using the doug node tcl command][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingMenuItems
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougNodeTclCommand
+ [1]: Graphics.AddingMenuItems
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingTheDougNodeTclCommand
  [4]: javascript:toggle('tocid');
  [5]: #toc1
  [6]: #toc2

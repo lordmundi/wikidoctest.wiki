@@ -61,15 +61,15 @@ This has been fixed. To fix manually, edit the base state and change the APAS_CE
 | Author:  | `Frank Graffagnino`                                                                                                                                                                                                                                                                                                                                                                                   |
 | Date:    | `Wed Jun 27 10:57:25 2007 -0500`                                                                                                                                                                                                                                                                                                                                                                      |
 | Message: | [@00045 / 00011: Updated APAS_CEV to roll 180 degrees / adjusted boresight cam 
-Fixed the position of the APAS\_CEV. Also made a slight adjustment to the default pos of the CEV\_boresight camera in X and Zoom. This is addressed in Issue 00011. For more info: <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00045> <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00011> @] |
+Fixed the position of the APAS\_CEV. Also made a slight adjustment to the default pos of the CEV\_boresight camera in X and Zoom. This is addressed in Issue 00011. For more info: <Issues.00045> <Issues.00011> @] |
 
 Affected Files: 
 
     states/BASE_CEV | 6 ++&plusmn;--
      1 file changed, 3 insertions(+), 3 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00044
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00046
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00044
+ [2]: Issues.Issues
+ [3]: Issues.00046
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=bbbe064c40a6e35ef7cc51c70f132f4d391eb44c

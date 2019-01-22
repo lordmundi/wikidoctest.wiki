@@ -335,11 +335,11 @@ There are many doug.* commands available. See the [EDGE Tcl Commands][15] page f
 
 « [Using DNS Service Discovery][1] | [EDGE User’s Guide][2] | [Web Commanding Capability][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingDNSServiceDiscovery
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.WebCommandingCapability
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00150
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougNodeTclCommand
+ [1]: Graphics.UsingDNSServiceDiscovery
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.WebCommandingCapability
+ [4]: Issues.00150
+ [5]: Graphics.UsingTheDougNodeTclCommand
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/run_graphics.jpg ""
  [7]: javascript:toggleObj('togglecode_id0','hide','remote_commanding_client.tcl','remote_commanding_client.tcl','')
  [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/example_client_gui.jpg ""
@@ -349,4 +349,4 @@ There are many doug.* commands available. See the [EDGE Tcl Commands][15] page f
  [12]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/gui_cmd_2.jpg ""
  [13]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cmd_2_graphics_result.jpg ""
  [14]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/EDGE_array_deply.jpg ""
- [15]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DOUGTclCommands
+ [15]: Graphics.DOUGTclCommands

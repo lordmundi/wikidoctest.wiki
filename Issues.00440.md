@@ -68,8 +68,8 @@ Affected Files:
      plugin_Win32/dsp_nodeview.dll    | Bin 0 -> 436180 bytes
      3 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00439
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00441
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00439
+ [2]: Issues.Issues
+ [3]: Issues.00441
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=c4fd4c7e175b45c1e87cff572bdb55103189fb37

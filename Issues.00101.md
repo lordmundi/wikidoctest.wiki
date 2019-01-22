@@ -91,8 +91,8 @@ Affected Files:
      shaders/earth_ground_city_cloud.fs |   6 ++&plusmn;
      6 files changed, 69 insertions(+), 54 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00100
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00102
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00100
+ [2]: Issues.Issues
+ [3]: Issues.00102
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=490337b695af2890ccb93e64f0f2c8d92e403496

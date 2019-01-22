@@ -20,6 +20,6 @@ This functionality is only available for EDGE vX.X
 
 This document gives an example of how to create a data reader for a custom file format, and drive the scene with the data.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataCSV
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataRecord
+ [1]: Graphics.DspSimdataCSV
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DspSimdataRecord

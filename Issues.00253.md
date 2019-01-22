@@ -41,7 +41,7 @@ Currently within EDGE, there is no capability to have a Tcl GUI script auto code
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00252
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00254
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Ddeno
+ [1]: Issues.00252
+ [2]: Issues.Issues
+ [3]: Issues.00254
+ [4]: Profiles.Ddeno

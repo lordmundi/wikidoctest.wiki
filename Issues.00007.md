@@ -63,9 +63,9 @@ Affected Files:
     plugin_Linux_FC3/dsp_state.so | Bin 84051 -> 93005 bytes
      1 file changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00006
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00008
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Admin
+ [1]: Issues.00006
+ [2]: Issues.Issues
+ [3]: Issues.00008
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Admin
  [6]: /gitweb/?p=edge;a=commit;h=eaa84fd5a85a3b80b6c5a096e43cea7c9dd07f57

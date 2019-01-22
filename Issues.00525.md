@@ -84,9 +84,9 @@ Affected Files:
      plugin_Win32/dsp_planet2.dll    | Bin 1382537 -> 1382537 bytes
      3 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00524
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00526
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00524
+ [2]: Issues.Issues
+ [3]: Issues.00526
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=769c921904eb5441bc0df9bb5472a78bb53201cf
  [6]: /gitweb/?p=edge;a=commit;h=4204068922e3bc129e4f90ceab96bcf0b8a1a319

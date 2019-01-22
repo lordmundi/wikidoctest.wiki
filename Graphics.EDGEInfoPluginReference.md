@@ -11,6 +11,6 @@ For EDGE versions >= 2.4, the "dsp_info" plugin allows you to query a node for w
     doug.plugin dsp_info.node node_name -relposatt nodename2    # returns xyzPYR but in the order of nodename2
     doug.plugin dsp_info.node node_name -scale
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGECanvasPluginReference
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EDGEConeatronPluginReference
+ [1]: Graphics.EDGECanvasPluginReference
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.EDGEConeatronPluginReference

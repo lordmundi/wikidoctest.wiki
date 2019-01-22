@@ -60,8 +60,8 @@ Affected Files:
      plugin_Linux_FC3/dsp_texloader.so  | Bin 2461891 -> 2479085 bytes
      8 files changed, 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00209
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00211
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00209
+ [2]: Issues.Issues
+ [3]: Issues.00211
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=96d6f2cbeb01cff68cee2cee584dbb6a8e24b869

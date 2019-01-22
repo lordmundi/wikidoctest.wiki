@@ -33,7 +33,7 @@ In addition to the keys defined here, the speedfly script can also add some help
 
 « [Basic EDGE navigation][1] | [EDGE User’s Guide][2] | [Using Speedfly to Navigate large distances][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EngineeringGraphicsForDummies
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Speedfly
+ [1]: Graphics.EngineeringGraphicsForDummies
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.Speedfly
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/key_cue_card.jpg ""

@@ -147,10 +147,10 @@ Is that a record button you see? Why yes it is. You can actually record the data
 
 « [Spin With Trick][1] | [NewbieIndex][2] | [Drive Cube With Live Sim Data][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeTrickSim
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDriveWithLiveSimData
+ [1]: Graphics.NewbieCubeTrickSim
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeDriveWithLiveSimData
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube.api
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ApiFileReference
+ [5]: Graphics.ApiFileReference
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdatadlg.jpg ""
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DspSimdataNew
+ [7]: Graphics.DspSimdataNew

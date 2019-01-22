@@ -47,8 +47,8 @@ On Mars there is a long vertical grey line on the surface imagery that might be 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00513
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00515
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Ddexter
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00513
+ [2]: Issues.Issues
+ [3]: Issues.00515
+ [4]: Profiles.Ddexter
+ [5]: Profiles.Frankie "Contact Info"

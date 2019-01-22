@@ -43,7 +43,7 @@ For example, if I use the Arial font, I would like its characters to appear with
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00601
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00603
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Tfleming
+ [1]: Issues.00601
+ [2]: Issues.Issues
+ [3]: Issues.00603
+ [4]: Profiles.Tfleming

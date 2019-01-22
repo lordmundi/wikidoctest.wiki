@@ -63,8 +63,8 @@ Affected Files:
     tcltk_local/tcl8.6/dandelion1.0/dandelion.tcl | 6 +++&plusmn;-
      1 file changed, 4 insertions(+), 2 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00620
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00622
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00620
+ [2]: Issues.Issues
+ [3]: Issues.00622
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=91be8eb1fc8c723ca3c66873d44f35b51c5202e1

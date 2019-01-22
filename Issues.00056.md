@@ -70,10 +70,10 @@ Affected Files:
     gui/simdatadlg.tcl | 14 +++++++++&plusmn;---
      1 file changed, 10 insertions(+), 4 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00055
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00057
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Vetter
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00055
+ [2]: Issues.Issues
+ [3]: Issues.00057
+ [4]: Profiles.Vetter
+ [5]: Profiles.Frankie "Contact Info"
  [6]: /gitweb/?p=edge;a=commit;h=bbf4a6294d57fe3ac3ca878420232ad721ca3f72
  [7]: /gitweb/?p=edge;a=commit;h=9cd69a7eebdda6bacfe4897e5470deecd12a5f6a

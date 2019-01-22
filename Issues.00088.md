@@ -45,7 +45,7 @@ Turning some solar arrays on and off, or highlighting them can cause weird behav
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00087
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00089
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00087
+ [2]: Issues.Issues
+ [3]: Issues.00089
+ [4]: Profiles.Frankie "Contact Info"

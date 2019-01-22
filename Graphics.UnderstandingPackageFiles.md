@@ -48,6 +48,6 @@ This also explains why it is important to not extract things from the package fi
 
 « [Generic Troubleshooting Guide][1] | [EDGE User’s Guide][2] | [Building A Mapplugin][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.GenericTroubleshootingGuide
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.BuildingAMapplugin
+ [1]: Graphics.GenericTroubleshootingGuide
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.BuildingAMapplugin

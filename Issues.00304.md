@@ -77,10 +77,10 @@ Affected Files:
      lib_Win32/libviewer.dll      | Bin 619008 -> 619520 bytes
      6 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00303
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00305
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00303
+ [2]: Issues.Issues
+ [3]: Issues.00305
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=ef131215eefc54f68a28ab1ce7835b1d0091be4a
  [7]: /gitweb/?p=edge;a=commit;h=0eaf134708f1c76c6bb5d9045d6fe84a4ec864d3

@@ -118,4 +118,4 @@ Short Cut: Save GUI config with Ctrl-U | [![Click For Larger Image][3]][3] |
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender-cube-green-choose-color.png ""
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender-cube-green-change-material-name.png ""
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender-cube-green-export-to-ac3d.png
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDecoration
+ [8]: Graphics.NewbieCubeDecoration

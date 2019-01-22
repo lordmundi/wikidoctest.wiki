@@ -58,8 +58,8 @@ Affected Files:
      &hellip;/doug_command_client/send_doug_command.c        | 53 ++++++++++++++++&plusmn;----
      2 files changed, 43 insertions(+), 12 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00278
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00280
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00278
+ [2]: Issues.Issues
+ [3]: Issues.00280
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=76ede1ddab601328624118cc14a9ea9cceb6d14e

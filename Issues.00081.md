@@ -39,7 +39,7 @@ compiling can sometimes yield lots of warnings that dcomm is redefining "ASSERT"
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00080
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00082
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00080
+ [2]: Issues.Issues
+ [3]: Issues.00082
+ [4]: Profiles.Frankie "Contact Info"

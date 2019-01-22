@@ -69,9 +69,9 @@ Affected Files:
     userdata/simdata/README | 2 ++
      1 file changed, 2 insertions(+)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00019
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00021
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00019
+ [2]: Issues.Issues
+ [3]: Issues.00021
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=19e0a876bb9e8ac96d8c4b41e58abddcf0215ea9
  [6]: /gitweb/?p=edge;a=commit;h=0871d2a7dd64f1dd661854d43858a9ae88d02d0c

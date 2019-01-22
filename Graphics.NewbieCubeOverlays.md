@@ -14,6 +14,6 @@ Yes! Tk canvases can be rendered in the scene. In this section, we'll add a grid
 
 « [Clone Cube With Open GL][1] | [NewbieIndex][2] | [Appendix][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeDrawingWithOpenGL
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieIndex
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.NewbieCubeAppendix
+ [1]: Graphics.NewbieCubeDrawingWithOpenGL
+ [2]: Graphics.NewbieIndex
+ [3]: Graphics.NewbieCubeAppendix

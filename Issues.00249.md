@@ -50,7 +50,7 @@ Although there is no necessity to upgrade versions, it would be a nice feature a
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00248
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00250
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Theino
+ [1]: Issues.00248
+ [2]: Issues.Issues
+ [3]: Issues.00250
+ [4]: Profiles.Theino

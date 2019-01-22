@@ -218,9 +218,9 @@ The following code will create a bargraph overlay on each of the displays that e
 
 « [Using Trails][1] | [EDGE User’s Guide][2] | [Orbital sim integration][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTrails
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.OrbitalSimIntegration
+ [1]: Graphics.UsingTrails
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.OrbitalSimIntegration
  [4]: javascript:toggle('tocid');
  [5]: #toc1
  [6]: #toc2

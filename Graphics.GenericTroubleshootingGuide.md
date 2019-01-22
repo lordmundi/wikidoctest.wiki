@@ -153,9 +153,9 @@ If you are getting a segmentation fault, you might try checking all the items sp
 
 « [Improving Framerates][1] | [EDGE User’s Guide][2] | [Understanding package files][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ImprovingFramerates
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UnderstandingPackageFiles
+ [1]: Graphics.ImprovingFramerates
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UnderstandingPackageFiles
  [4]: javascript:toggle('tocid');
  [5]: #toc1
  [6]: #toc2
@@ -170,8 +170,8 @@ If you are getting a segmentation fault, you might try checking all the items sp
  [15]: #toc11
  [16]: #toc12
  [17]: #toc13
- [18]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [19]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Vetter
- [20]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00046
- [21]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [22]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DOUGSegFault
+ [18]: Profiles.Frankie "Contact Info"
+ [19]: Profiles.Vetter
+ [20]: Issues.00046
+ [21]: Issues.Issues
+ [22]: Graphics.DOUGSegFault

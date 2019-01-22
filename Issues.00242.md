@@ -75,9 +75,9 @@ Affected Files:
     run_client | 7 +++++&plusmn;
      1 file changed, 6 insertions(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00241
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00243
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Jbullock
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00241
+ [2]: Issues.Issues
+ [3]: Issues.00243
+ [4]: Profiles.Jbullock
+ [5]: Profiles.Frankie "Contact Info"
  [6]: /gitweb/?p=edge;a=commit;h=2335c27f0c641a7331cdddc272a936a8a341de02

@@ -71,9 +71,9 @@ Affected Files:
      src.dist/plugins/common/libriver/unit.cpp |  85 +++++++++++++++++++++++&plusmn;-----
      4 files changed, 70 insertions(+), 15 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00570
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00572
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Ezcrues
+ [1]: Issues.00570
+ [2]: Issues.Issues
+ [3]: Issues.00572
+ [4]: Profiles.Ezcrues
  [5]: /gitweb/?p=edge;a=commit;h=ad45a09886de62ada9a35e73bc860007a6fd6935
  [6]: /gitweb/?p=edge;a=commit;h=89570234d003416a66caa94b5f33c4e113d833a2

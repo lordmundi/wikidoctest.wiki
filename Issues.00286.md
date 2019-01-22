@@ -104,11 +104,11 @@ Affected Files:
      plugin_Win32/dsp_hslloader.dll    | Bin 24576 -> 24576 bytes
      8 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00285
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00287
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00285
+ [2]: Issues.Issues
+ [3]: Issues.00287
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=5bc2dc551747edab8e593d8d5941e9aac5c85dff
  [7]: /gitweb/?p=edge;a=commit;h=6f3e0b5960da43e5fa70faafcfd51a785e9a74dc
  [8]: /gitweb/?p=edge;a=commit;h=a344e6b2160417c2757a12604252b138b70d32f6

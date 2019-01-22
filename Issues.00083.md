@@ -57,9 +57,9 @@ Affected Files:
     .doug_cshrc | 2 &plusmn;
      1 file changed, 1 insertion(+), 1 deletion(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00082
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00084
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.EarthImageryLooksCrawly
+ [1]: Issues.00082
+ [2]: Issues.Issues
+ [3]: Issues.00084
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.EarthImageryLooksCrawly
  [6]: /gitweb/?p=edge;a=commit;h=29f039157ec52f288ec2d62f5bdf4a0d2a496aba

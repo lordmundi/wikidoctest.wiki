@@ -41,7 +41,7 @@ Viewports on Windows often seem to ignore the mouse entirely. Right-clicking doe
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00645
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00647
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dbankie
+ [1]: Issues.00645
+ [2]: Issues.Issues
+ [3]: Issues.00647
+ [4]: Profiles.Dbankie

@@ -19,11 +19,11 @@ Use this area to share notes and questions from your edge work. This is a great 
 *   [Danrae Pray][7] 
     *   [VS Code Support for EDGE][8]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Smermel
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.SmermelInt
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mbenson1
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.OculusRiftIntegration
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Mghart
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.PciPassthroughVm
- [7]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Dspray1
- [8]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.VSCodeSupport
+ [1]: Profiles.Smermel
+ [2]: Graphics.SmermelInt
+ [3]: Profiles.Mbenson1
+ [4]: Graphics.OculusRiftIntegration
+ [5]: Profiles.Mghart
+ [6]: Graphics.PciPassthroughVm
+ [7]: Profiles.Dspray1
+ [8]: Graphics.VSCodeSupport

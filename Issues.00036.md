@@ -50,15 +50,15 @@ Added fixed under fix\_ideal\_light.tcl - Jun 6, 2007 - Evelyn
 | Author:  | `Frank Graffagnino`                                                                                                                                                                                                                                       |
 | Date:    | `Wed Jun 13 11:03:35 2007 -0500`                                                                                                                                                                                                                          |
 | Message: | [@Issue 00036: further updates to ideal lighting fix 
-Changed the script to keep the checkbox variable in sync with the node rather than the node with the state. For more issue info: <https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00036> @] |
+Changed the script to keep the checkbox variable in sync with the node rather than the node with the state. For more issue info: <Issues.00036> @] |
 
 Affected Files: 
 
     gui/fix_ideal_light.tcl | 9 ++&plusmn;-----
      1 file changed, 3 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00035
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00037
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00035
+ [2]: Issues.Issues
+ [3]: Issues.00037
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=859c5d351ae4d9ad110345a5f64608d8eba7dd0b

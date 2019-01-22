@@ -35,6 +35,6 @@ Errors caused from sourcing the script may be seen in the console, but you can a
 
 « [Adding a Vehicle Camera][1] | [EDGE User’s Guide][2] | [Adding reconfigs and toggles][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingAVehicleCamera
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.AddingAReconfig
+ [1]: Graphics.AddingAVehicleCamera
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.AddingAReconfig

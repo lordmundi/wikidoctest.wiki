@@ -185,8 +185,8 @@ Similarly to others, add it to the GUI block in the user.cfg.
 
 « [Render A Poster From EDGE][1] | [EDGE User’s Guide][2] | [Example Driving of Planets with Recorded Data][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RenderAPosterFromEDGE
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ExampleDrivingOfPlanetsWithRecordedData
+ [1]: Graphics.RenderAPosterFromEDGE
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.ExampleDrivingOfPlanetsWithRecordedData
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_splitscreen.jpg "EDGE Splitscreen"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningFullscreen
+ [5]: Graphics.RunningFullscreen

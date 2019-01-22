@@ -57,8 +57,8 @@ Affected Files:
      userdata/user_env.csh | 6 ++++&plusmn;
      3 files changed, 8 insertions(+), 3 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00031
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00033
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00031
+ [2]: Issues.Issues
+ [3]: Issues.00033
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=d57fde40acf2566562882dcc69d1bd36e8f2f27c

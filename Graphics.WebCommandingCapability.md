@@ -162,9 +162,9 @@ Example 3 is the same as Example 0, but under a different URI.
 
 « [Remote Commanding Capability][1] | [EDGE User’s Guide][2] | [Detecting When An EDGE Instance Is Finished Loading][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RemoteCommandingCapability
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.DetectingWhenAnEDGEInstanceIsFinishedLoading
+ [1]: Graphics.RemoteCommandingCapability
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.DetectingWhenAnEDGEInstanceIsFinishedLoading
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_wcs1.jpg
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_wcs1.jpg
  []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_wcs_example_0.jpg

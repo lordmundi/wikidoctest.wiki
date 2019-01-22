@@ -41,7 +41,7 @@ when the loader for structure files tryies to load some of the newer unsupported
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00414
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00416
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00414
+ [2]: Issues.Issues
+ [3]: Issues.00416
+ [4]: Profiles.Frankie "Contact Info"

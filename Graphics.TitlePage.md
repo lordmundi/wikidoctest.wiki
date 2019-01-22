@@ -14,5 +14,5 @@ Frank Graffagino
 
 frank.j.graffagnino@nasa.gov
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Disclaimer
+ [1]: Graphics.CEVUserGuide10
+ [2]: Graphics.Disclaimer

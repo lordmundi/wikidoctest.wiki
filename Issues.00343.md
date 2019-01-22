@@ -77,10 +77,10 @@ Affected Files:
      src/doug/win32           |   2 &plusmn;
      6 files changed, 73 insertions(+), 311 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00342
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00344
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00342
+ [2]: Issues.Issues
+ [3]: Issues.00344
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=910f8091f40f4e21c448ccd32ca40ca10a86ddff
  [7]: /gitweb/?p=edge;a=commit;h=bbafceac5042116f56cb52bd91c980cbe241086c

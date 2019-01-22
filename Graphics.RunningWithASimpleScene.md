@@ -39,7 +39,7 @@ For example, if you want a blank scene but you want to add in the earth you coul
 
 « [Running with multiple clients and a manager][1] | [EDGE User’s Guide][2] | [Running the benchmarks][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.ManagerSetup
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.RunningTheBenchmarks
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UserdataDirectory
+ [1]: Graphics.ManagerSetup
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.RunningTheBenchmarks
+ [4]: Graphics.UserdataDirectory

@@ -43,7 +43,7 @@ Additionally, an API is needed to extract the vertex patch of the true terrain v
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00639
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00641
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Tbrain
+ [1]: Issues.00639
+ [2]: Issues.Issues
+ [3]: Issues.00641
+ [4]: Profiles.Tbrain

@@ -64,10 +64,10 @@ Affected Files:
      plugin_Win32/dsp_speedtest3.dll    | Bin 307712 -> 307712 bytes
      4 files changed, 0 insertions(+), 0 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00266
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00268
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Meghan
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00266
+ [2]: Issues.Issues
+ [3]: Issues.00268
+ [4]: Profiles.Meghan
+ [5]: Profiles.Frankie "Contact Info"
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/night_pad4.jpg ""
  [7]: /gitweb/?p=edge;a=commit;h=2c70314d6c0124f3f7a0b6add65f58805c2b4365

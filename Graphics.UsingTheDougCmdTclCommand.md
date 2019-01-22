@@ -246,7 +246,7 @@ If the above examples are not enough info, or you need more information about a 
 
 « [Using the doug dynamic plugin loading commands][1] | [EDGE User’s Guide][2] | [Limit Parameters Of A Node][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingTheDougDynamicPluginLoadingCommands
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.LimitParametersOfANode
+ [1]: Graphics.UsingTheDougDynamicPluginLoadingCommands
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.LimitParametersOfANode
  [4]: javascript:toggleObj('togglecode_id0','hide','Show DOUG_CMD_cmd source code','Show DOUG_CMD_cmd source code','')

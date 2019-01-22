@@ -41,9 +41,9 @@ Converting xyz information to lat long alt (and vice versa) using the [tcl inter
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00078
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00080
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.Planet2ElevationThroughTCL
- [6]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00078
+ [2]: Issues.Issues
+ [3]: Issues.00080
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Graphics.Planet2ElevationThroughTCL
+ [6]: Profiles.Brad

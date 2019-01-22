@@ -142,9 +142,9 @@ NOTE: If you want to change the "near" value to something other that what was me
 
 « [Writing a Custom Pick Functionality][1] | [EDGE User’s Guide][2] | [Using Frame Locking across multiple displays][3] »
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.WritingACustomPickFunctionality
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.CEVUserGuide10
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Graphics.UsingFrameLockingAcrossMultipleDisplays
+ [1]: Graphics.WritingACustomPickFunctionality
+ [2]: Graphics.CEVUserGuide10
+ [3]: Graphics.UsingFrameLockingAcrossMultipleDisplays
  [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/multidisp1.png ""
  [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/multidisp2.png ""
  [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/multidisp3.png ""

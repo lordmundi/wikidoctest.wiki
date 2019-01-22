@@ -95,11 +95,11 @@ Affected Files:
      src/plugins/planet_shaders/planet2_funcs2.fs | 5 +++&plusmn;
      6 files changed, 24 insertions(+), 6 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00473
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00475
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00473
+ [2]: Issues.Issues
+ [3]: Issues.00475
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=296252f00256de7972f23b1684a10a4ad6815c01
  [7]: /gitweb/?p=edge;a=commit;h=adfa2f1be170b65e25c56b48f9bdbe721c5b975b
  [8]: /gitweb/?p=edge;a=commit;h=854f9f57fa013408b83fbd1df0c71c16c9268793

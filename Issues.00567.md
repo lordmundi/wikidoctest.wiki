@@ -41,7 +41,7 @@ It would be cool if there was an option to poster2 to have it drop images with a
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00566
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00568
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00566
+ [2]: Issues.Issues
+ [3]: Issues.00568
+ [4]: Profiles.Frankie "Contact Info"

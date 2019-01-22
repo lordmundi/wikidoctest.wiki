@@ -41,7 +41,7 @@ currently, the web commanding server will not serve a default document (such as 
 
 ### Associated Commits
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00360
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00362
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00360
+ [2]: Issues.Issues
+ [3]: Issues.00362
+ [4]: Profiles.Frankie "Contact Info"

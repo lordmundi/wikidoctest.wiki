@@ -233,11 +233,11 @@ Affected Files:
      src/plugins/dsp_ghost.c |   7 &plusmn;
      4 files changed, 542 insertions(+), 370 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00316
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00318
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Brad
+ [1]: Issues.00316
+ [2]: Issues.Issues
+ [3]: Issues.00318
+ [4]: Profiles.Frankie "Contact Info"
+ [5]: Profiles.Brad
  [6]: /gitweb/?p=edge;a=commit;h=4023aa3aa4108d11fb9cd6a87f9664f6ed29b6f6
  [7]: /gitweb/?p=edge;a=commit;h=53d0a54609e26349ba5a294ec972ab4cfd1677f0
  [8]: /gitweb/?p=edge;a=commit;h=d3f9cdcd278871568701aa40ebe08426c4fdab79

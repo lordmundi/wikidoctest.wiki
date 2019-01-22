@@ -69,9 +69,9 @@ Affected Files:
     src/plugins/dsp_flycam.c | 16 +++++++++++&plusmn;---
      1 file changed, 12 insertions(+), 4 deletions(-)
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00467
- [2]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.Issues
- [3]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Issues.00469
- [4]: https://graphics.jsc.nasa.gov/pmwiki/index.php?n=Profiles.Frankie "Contact Info"
+ [1]: Issues.00467
+ [2]: Issues.Issues
+ [3]: Issues.00469
+ [4]: Profiles.Frankie "Contact Info"
  [5]: /gitweb/?p=edge;a=commit;h=74a895767e0544cf9e13bfbfd6bb8bf9a4cf45f6
  [6]: /gitweb/?p=edge;a=commit;h=59eb184da3862dd8454b3cf321e7d8c29a0cc52e
