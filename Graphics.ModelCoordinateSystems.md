@@ -36,5 +36,5 @@ For the ARES V vehicle, all models are built to the "ARES V Structural Coordinat
  [3]: Graphics.UserdataDirectory
  [4]: Constellation-Level2_Coordinate_System.doc
  [5]: ARES_I_Struct_coord_sys.jpg ""
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/CEV_Struct_coord_sys.jpg ""
+ [6]: CEV_Struct_coord_sys.jpg ""
  [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/ARES_V_Struct_coord_sys.jpg ""
