@@ -244,10 +244,10 @@ For ANTARES sims, this integration has likely already been done for you ad deliv
  [11]: #toc10
  [12]: Graphics.CEVUserGuide10
  [13]: Graphics.ReleaseNotes
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/earth6_1.1_vs_2.0.jpg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/earth5_1.1_vs_2.0.jpg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/earth4_1.1_vs_2.0.jpg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/moon_shading_comparison.jpg
+ []: earth6_1.1_vs_2.0.jpg
+ []: earth5_1.1_vs_2.0.jpg
+ []: earth4_1.1_vs_2.0.jpg
+ []: moon_shading_comparison.jpg
  [18]: Issues.00066
  [19]: Graphics.OrbitalSimIntegration
  [20]: Issues.00074

@@ -88,4 +88,4 @@ Well now that you've configured everything, and saved old states because you car
  [1]: Graphics.NewbieCubeSpin
  [2]: Graphics.NewbieIndex
  [3]: Graphics.NewbieCubeTrickSim
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/spincube.tcl
+ [4]: spincube.tcl

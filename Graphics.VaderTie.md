@@ -14,5 +14,5 @@ A model of Vader's Tie fighter. I got the original from here, then changed some 
 
 *   [Attach:vadertie_fg.ac][2]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tievader.jpg ""
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/vadertie_fg.ac
+ [1]: tievader.jpg ""
+ [2]: vadertie_fg.ac

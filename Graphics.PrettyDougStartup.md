@@ -92,4 +92,4 @@ This script wraps the run_graphics script and formats the output. Anything (like
     ExitPlugin=dsp_drawcanvas
     ExitPlugin=dsp_planet2
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/rg.tcl
+ [1]: rg.tcl

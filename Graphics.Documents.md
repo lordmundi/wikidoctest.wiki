@@ -27,6 +27,6 @@
  [6]: Graphics.DougPluginFunctionReference
  [7]: Graphics.DOUGPluginAPIReference
  [8]: Graphics.EDGEPerformanceCaseStudyOnNVIDIA8600MGT
- [9]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/DOUG_Plugin_Guide.doc
- [10]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/DOUG_Comm_Guide_Rev1.doc
- [11]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/Constellation-Level2_Coordinate_System.doc
+ [9]: DOUG_Plugin_Guide.doc
+ [10]: DOUG_Comm_Guide_Rev1.doc
+ [11]: Constellation-Level2_Coordinate_System.doc

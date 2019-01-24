@@ -29,4 +29,4 @@ We really want to get more users developing their own plugins. Some source code 
  [3]: Graphics.EDGECanvasPluginReference
  [4]: Graphics.UserPlugins
  [5]: Graphics.NewbieIndex
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/DOUG_Plugin_Guide.doc
+ [6]: DOUG_Plugin_Guide.doc

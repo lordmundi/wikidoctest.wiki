@@ -4,4 +4,4 @@ This is simply the chutemainfull model, with the canopy scaled to be 6% of the v
 
 [Attach:chutemainreef1.ac][1]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/chutemainreef1.ac
+ [1]: chutemainreef1.ac

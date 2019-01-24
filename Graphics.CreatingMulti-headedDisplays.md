@@ -145,7 +145,7 @@ NOTE: If you want to change the "near" value to something other that what was me
  [1]: Graphics.WritingACustomPickFunctionality
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.UsingFrameLockingAcrossMultipleDisplays
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/multidisp1.png ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/multidisp2.png ""
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/multidisp3.png ""
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/multidisp4.png ""
+ [4]: multidisp1.png ""
+ [5]: multidisp2.png ""
+ [6]: multidisp3.png ""
+ [7]: multidisp4.png ""

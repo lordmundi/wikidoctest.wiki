@@ -5,4 +5,4 @@ I made some modifications to the behavior of the [mousefly script][1] and rename
 Attachment: [Attach:pointfly.tcl][2]
 
  [1]: Graphics.Mousefly "Description"
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/pointfly.tcl
+ [2]: pointfly.tcl

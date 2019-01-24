@@ -98,5 +98,5 @@ Affected Files:
  [3]: Issues.00117
  [4]: Profiles.Jbullock
  [5]: Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/0001-Issue-00116-Fixed-typo-in-MxMt.patch
+ [6]: 0001-Issue-00116-Fixed-typo-in-MxMt.patch
  [7]: /gitweb/?p=edge;a=commit;h=78f9edf239b384dedd03d5ee23fa3b888c9089f8

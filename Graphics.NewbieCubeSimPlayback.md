@@ -150,7 +150,7 @@ Is that a record button you see? Why yes it is. You can actually record the data
  [1]: Graphics.NewbieCubeTrickSim
  [2]: Graphics.NewbieIndex
  [3]: Graphics.NewbieCubeDriveWithLiveSimData
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube.api
+ [4]: cube.api
  [5]: Graphics.ApiFileReference
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdatadlg.jpg ""
+ [6]: simdatadlg.jpg ""
  [7]: Graphics.DspSimdataNew

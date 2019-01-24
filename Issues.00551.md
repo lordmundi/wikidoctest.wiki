@@ -102,6 +102,6 @@ Affected Files:
  [3]: Issues.00552
  [4]: Profiles.Rjohanni
  [5]: Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/node_order_in_dialog.png "Node Order Field"
+ [6]: node_order_in_dialog.png "Node Order Field"
  [7]: /gitweb/?p=edge;a=commit;h=493a660d13bea5b91b825c8e1a22bebddc90f333
  [8]: /gitweb/?p=edge;a=commit;h=6cefb5208eae40cca3d34feaf517f3e48bb3e490

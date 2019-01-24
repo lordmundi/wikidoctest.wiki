@@ -112,10 +112,10 @@ Short Cut: Save GUI config with Ctrl-U | [![Click For Larger Image][3]][3] |
 << [NewbieCubeDecoration][8]
 
  [1]: http://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Blender_Windowing_System
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender-triplaned.jpg
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender-cube-green-step1.jpg ""
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender-cube-green-new-material.png ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender-cube-green-choose-color.png ""
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender-cube-green-change-material-name.png ""
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender-cube-green-export-to-ac3d.png
+ []: blender-triplaned.jpg
+ [3]: blender-cube-green-step1.jpg ""
+ [4]: blender-cube-green-new-material.png ""
+ [5]: blender-cube-green-choose-color.png ""
+ [6]: blender-cube-green-change-material-name.png ""
+ []: blender-cube-green-export-to-ac3d.png
  [8]: Graphics.NewbieCubeDecoration

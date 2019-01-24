@@ -160,4 +160,4 @@ DSP_CONFIG {
  [5]: Graphics.FullscreenHelper
  [6]: Profiles.Frankie "Contact Info"
  [7]: Profiles.Myount
- [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/display_context_chooser.jpg ""
+ [8]: display_context_chooser.jpg ""

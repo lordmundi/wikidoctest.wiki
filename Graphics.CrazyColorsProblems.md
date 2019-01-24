@@ -28,5 +28,5 @@ The Timothy Leary Visuals
 
 The solution here is to update your nvidia driver. Go to the [NVIDIA website][2] and download the latest driver for your platform, and install it.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/timothy_leary_colors.jpg ""
+ [1]: timothy_leary_colors.jpg ""
  [2]: http://www.nvidia.com

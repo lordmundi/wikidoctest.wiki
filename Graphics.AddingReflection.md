@@ -127,6 +127,6 @@ The model itself must be capable of reflection. ac3d does not support reflection
  [1]: Graphics.CameraWithFixedFieldOfView
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.ConfigureStars
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/mars-mirror.png ""
+ [4]: mars-mirror.png ""
  [5]: Graphics.MakingAModelReflectTheEnvironment
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/datareflection.tgz
+ [6]: datareflection.tgz

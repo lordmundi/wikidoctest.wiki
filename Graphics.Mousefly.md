@@ -78,4 +78,4 @@ To install:
 *   [mousefly.tcl v1.0][2] (09/07/2007)
 
  [1]: Profiles.Frankie "Contact Info"
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/mousefly.tcl
+ [2]: mousefly.tcl

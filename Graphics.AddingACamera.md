@@ -31,4 +31,4 @@ The userdata/configs/user_models.cfg file should be getting included in the post
  [1]: Graphics.AddingAModel
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.AddingAVehicleCamera
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/camera_assign_menu.jpg ""
+ [4]: camera_assign_menu.jpg ""

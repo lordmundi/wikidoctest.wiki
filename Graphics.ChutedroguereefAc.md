@@ -6,4 +6,4 @@ I built this one by taking a full chute, and scaling the dimensions of the canop
 
 [Attach:chutedroguereef.ac][1]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/chutedroguereef.ac
+ [1]: chutedroguereef.ac

@@ -58,4 +58,4 @@ The IDF camera plugin comes with an axis lockout menu under the blipper Options 
 ![][1]  
 IDFCam Lockout screen
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/IDFCam_Lockouts.png ""
+ [1]: IDFCam_Lockouts.png ""

@@ -63,5 +63,5 @@ Two choices:
  [2]: Graphics.NewbieIndex
  [3]: Graphics.NewbieCubeHelloPlugin
  [4]: Graphics.NewbieBlenderGreenCube "Goal"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-vangogh.ac
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-doug-vangogh.png ""
+ [5]: cube-vangogh.ac
+ [6]: cube-doug-vangogh.png ""

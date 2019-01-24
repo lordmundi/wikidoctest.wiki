@@ -58,5 +58,5 @@
 
 *   Run DOUG and verify that your new models are still there.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/libXm.so.3_from_FC3.tgz
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/libXp.so.6_from_FC3.tgz
+ [1]: libXm.so.3_from_FC3.tgz
+ [2]: libXp.so.6_from_FC3.tgz

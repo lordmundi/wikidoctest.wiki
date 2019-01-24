@@ -228,12 +228,12 @@ In a terminal, navigate to src.dist and type *make*. If you have any errors, ref
  [16]: #toc14
  [17]: #toc15
  [18]: #toc16
- [19]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_drawstar.c
- [20]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/allstars.txt
- [21]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/stellar_aberration_stars.txt
- [22]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/StellarAberration.tcl
- [23]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/default_stars_vs.c
- [24]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/default_stars_fs.c
+ [19]: dsp_drawstar.c
+ [20]: allstars.txt
+ [21]: stellar_aberration_stars.txt
+ [22]: StellarAberration.tcl
+ [23]: default_stars_vs.c
+ [24]: default_stars_fs.c
  [25]: Graphics.ApiFileReferenceNew
  [26]: Graphics.Release23
  [27]: Graphics.Release241

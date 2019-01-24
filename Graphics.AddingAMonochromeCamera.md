@@ -16,4 +16,4 @@ Monochrome camera view in DOUG
 
  [1]: Graphics.AddingACamera
  [2]: Graphics.UserdataDirectory
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_monochrome.jpg ""
+ [3]: doug_monochrome.jpg ""

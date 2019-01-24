@@ -274,4 +274,4 @@ The cube should spin.
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.NewbieCubeSimPlayback
  [6]: Profiles.Djordan
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/spincube_varserver.tcl
+ [7]: spincube_varserver.tcl

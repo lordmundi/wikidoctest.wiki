@@ -37,5 +37,5 @@ This is a working document. Feel free to add your suggestions (add comments as n
  [1]: Graphics.RemovingViewportBorders
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.ImportBlender
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender_cube.jpg "Blender Cube"
+ [4]: blender_cube.jpg "Blender Cube"
  [5]: Graphics.Documents "Wiki articles:"

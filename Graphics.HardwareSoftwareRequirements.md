@@ -153,7 +153,7 @@ If we were about to build a new hot-shot graphics machine, here is what we would
  [1]: Graphics.Release241
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.Features
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/GTX680_card.jpg "GTX 680 card"
+ [4]: GTX680_card.jpg "GTX 680 card"
  [5]: Profiles.Frankie "Contact Info"
  [6]: Graphics.GraphicsCardGTX1080Ti "GTX 1080 Ti"
  [7]: Graphics.GraphicsCardGTXTitanX "GTX Titan X"
@@ -174,6 +174,6 @@ If we were about to build a new hot-shot graphics machine, here is what we would
  [22]: Graphics.GraphicsCard8800GT "8800 GT"
  [23]: Graphics.GraphicsCard8800GTS "8800 GTS"
  [24]: Graphics.EDGEPerformanceCaseStudyOnNVIDIA8600MGT
- [25]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tux.jpg "tux"
+ [25]: tux.jpg "tux"
  [26]: Graphics.DCOMMPatch071120ReleaseNotes
  [27]: http://www.nvidia.com/object/unix.html

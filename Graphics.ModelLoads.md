@@ -26,5 +26,5 @@ If one takes the parent→child relationship of the node() statements and builds
 
 ![][2]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/model_loads.png ""
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_nodes.png ""
+ [1]: model_loads.png ""
+ [2]: doug_nodes.png ""

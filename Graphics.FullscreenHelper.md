@@ -22,4 +22,4 @@ Feel free to make customizations and additions and then share it here.
  [1]: Profiles.Frankie "Contact Info"
  [2]: Issues.00502
  [3]: Graphics.FullscreenHelper2
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/fullscreen_helper.tcl
+ [4]: fullscreen_helper.tcl

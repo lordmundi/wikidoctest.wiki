@@ -45,5 +45,5 @@ At this point… I only use Blender for import/export!
 
  [1]: http://www.blender.org
  [2]: Graphics.BlenderFC6 "Intro"
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender_prefs_filepaths1.png
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/blender_import_select_wavefront.png
+ [3]: blender_prefs_filepaths1.png
+ [4]: blender_import_select_wavefront.png

@@ -171,10 +171,10 @@ Add the following files to the DSP_CONFIG/POSTLOAD block of your user.cfg file:
 
 1.  **Save the configuration to a .cfg file (optional).** Do this if you want to save the current rock configuration for use at a later time. Click the Save button, and you will be prompted to Commit the current state if you have not done so already. Then, choose a new file to save to. You can also optionally change the cutoff sizes for the LOD (level of detail) parameters. When you are done with all this, click Create and a .cfg file will be generated that can be placed in your user.cfg file. Doing this will load the exact same rock configuration in another instance of EDGE. Note that the positions of other non-rock nodes (like the one you placed) will not be saved, so if you want to save those you will have to do that separately.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/rockscatter_beforeafter.jpg ""
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/rocktool_1.0.zip
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/rocktool_1.01.zip
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/rocktool_1.02.zip
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/rockscatter_movenode.jpg ""
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/rockscatter_gui.jpg ""
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/rockscatter_example.jpg ""
+ [1]: rockscatter_beforeafter.jpg ""
+ [2]: rocktool_1.0.zip
+ [3]: rocktool_1.01.zip
+ [4]: rocktool_1.02.zip
+ [5]: rockscatter_movenode.jpg ""
+ [6]: rockscatter_gui.jpg ""
+ [7]: rockscatter_example.jpg ""

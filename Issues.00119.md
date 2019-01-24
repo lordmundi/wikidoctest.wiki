@@ -48,4 +48,4 @@ When working with simulations on the moon, the Earth is a small blue ball. The l
  [3]: Issues.00120
  [4]: Profiles.Rhirsh
  [5]: Profiles.Frankie "Contact Info"
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/EDGE_v2.0_earth_low_res_map.tgz
+ [6]: EDGE_v2.0_earth_low_res_map.tgz

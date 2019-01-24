@@ -435,4 +435,4 @@ Here's the deal. We're about to introduce something we haven't talked about in t
  [4]: Profiles.Djordan
  [5]: Graphics.NewbieCubeSpinWithTcl
  [6]: Graphics.ManagerSetup
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube_drive_with_sim1.jpg ""
+ [7]: cube_drive_with_sim1.jpg ""

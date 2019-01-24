@@ -47,4 +47,4 @@ The menu accelerator underlines appear as big solid blocks on Ubuntu 16.04.
  [2]: Issues.Issues
  [3]: Issues.00604
  [4]: Profiles.Tfleming
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/ugly_menu_accelerators.png ""
+ [5]: ugly_menu_accelerators.png ""

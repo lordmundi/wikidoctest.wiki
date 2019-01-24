@@ -85,6 +85,6 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00433
  [4]: Profiles.Frankie "Contact Info"
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/new_blank_graphics.jpg
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/new_blank_graphics.jpg
+ []: new_blank_graphics.jpg
+ [6]: new_blank_graphics.jpg
  [7]: /gitweb/?p=edge;a=commit;h=e28192cb092dd80858cb3bbabcff000962febf19

@@ -72,5 +72,5 @@ The following tcl code will add some entries into the right click menu of EDGE:
  [1]: Graphics.TimeoutsOnDCOMMInitializationOfConnection
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.ShowActualFOV
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/options_menu_addition.jpg "Menu addition"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/right_click_menu_addition.jpg "Menu addition"
+ [4]: options_menu_addition.jpg "Menu addition"
+ [5]: right_click_menu_addition.jpg "Menu addition"

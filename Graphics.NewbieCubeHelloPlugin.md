@@ -261,7 +261,7 @@ You should now have hellocube.so in ${DOUG\_HOME}/plugin\_..yourOShere…/ If yo
  [1]: Graphics.NewbieCubeDecoration
  [2]: Graphics.NewbieIndex
  [3]: Graphics.NewbieCubeSpin
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/DOUG_Plugin_Guide.doc
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/hellocube.c
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-hello-plugin.png ""
+ [4]: DOUG_Plugin_Guide.doc
+ [5]: hellocube.c
+ [6]: cube-hello-plugin.png ""
  [7]: Graphics.Troubleshooting "Generic"

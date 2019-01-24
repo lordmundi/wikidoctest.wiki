@@ -36,4 +36,4 @@ In addition to the keys defined here, the speedfly script can also add some help
  [1]: Graphics.EngineeringGraphicsForDummies
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.Speedfly
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/key_cue_card.jpg ""
+ [4]: key_cue_card.jpg ""

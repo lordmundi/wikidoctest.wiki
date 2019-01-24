@@ -127,9 +127,9 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00394
  [4]: Profiles.Frankie "Contact Info"
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/mobile_wcs1.jpg
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/mobile_wcs1.jpg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/mobile_wcs2.jpg
- [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/mobile_wcs2.jpg
+ []: mobile_wcs1.jpg
+ [6]: mobile_wcs1.jpg
+ []: mobile_wcs2.jpg
+ [8]: mobile_wcs2.jpg
  [9]: /gitweb/?p=edge;a=commit;h=9cf6e5011d0e3180cfb10a7003eeab4d511db488
  [10]: /gitweb/?p=edge;a=commit;h=319c9dc45bc373225c8b0dad676bfb8ccff7718e

@@ -93,4 +93,4 @@ The commands for the reconfig files are:
  [1]: Graphics.AddingATclScript
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.AdvancedLightingEffects
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/reconfig_menu.jpg ""
+ [4]: reconfig_menu.jpg ""

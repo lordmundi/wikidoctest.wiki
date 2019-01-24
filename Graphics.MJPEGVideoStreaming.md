@@ -39,8 +39,8 @@ Also, if you want to see how these are implemented, look in "gui/web\_commanding
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.PixelstreamPlugin
  [4]: Issues.00423
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/wcs_image.jpg
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/wcs_image.jpg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/wcs_display.jpg
- [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/wcs_display.jpg
+ []: wcs_image.jpg
+ [6]: wcs_image.jpg
+ []: wcs_display.jpg
+ [8]: wcs_display.jpg
  [9]: Graphics.WebCommandingCapability

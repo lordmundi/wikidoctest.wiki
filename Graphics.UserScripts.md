@@ -67,7 +67,7 @@
  [16]: Graphics.VimXMLHowto "Intro"
  [17]: Graphics.VideoConversion "Intro"
  [18]: Profiles.Smermel
- [19]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/killgraphics
+ [19]: killgraphics
  [20]: Profiles.Areeves
  [21]: Graphics.RemoteCommandingCapability
  [22]: Profiles.Jstermer

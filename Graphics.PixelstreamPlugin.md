@@ -80,6 +80,6 @@ For more details about the example client, you can inspect the source code at "s
  [1]: Graphics.MJPEGVideoStreaming
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.WritingACustomPickFunctionality
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/pixelstream.jpg
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/pixelstream.jpg
+ []: pixelstream.jpg
+ [5]: pixelstream.jpg
  [6]: Profiles.Frankie "Contact Info"

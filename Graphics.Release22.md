@@ -491,25 +491,25 @@ Eventually we want to have a nice installer to get rid of some of these manual s
  [29]: #toc27
  [30]: #toc28
  [31]: Graphics.ReleaseNotes
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env_bloom_auto_amb.jpeg
- [33]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env_bloom_auto_amb.jpeg
+ []: lighting_shadows_env_bloom_auto_amb.jpeg
+ [33]: lighting_shadows_env_bloom_auto_amb.jpeg
  [34]: Graphics.AdvancedLightingEffects
  [35]: Graphics.DspSimdataRecord
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_wcs1.jpg
- [37]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_wcs1.jpg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/trails1.jpg
- [39]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/trails1.jpg
+ []: edge_wcs1.jpg
+ [37]: edge_wcs1.jpg
+ []: trails1.jpg
+ [39]: trails1.jpg
  [40]: Graphics.UsingTrails
  [41]: Graphics.UsingDNSServiceDiscovery
  [42]: Issues.00286
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/night_pad5.jpg
- [44]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/night_pad5.jpg
+ []: night_pad5.jpg
+ [44]: night_pad5.jpg
  [45]: Issues.00322
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tcl_command_console.jpg
- [47]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tcl_command_console.jpg
+ []: tcl_command_console.jpg
+ [47]: tcl_command_console.jpg
  [48]: Graphics.VideoCards "Vendor Specs"
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_splash.jpg
- [50]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_splash.jpg
+ []: edge_splash.jpg
+ [50]: edge_splash.jpg
  [51]: Profiles.Frankie "Contact Info"
  [52]: Graphics.DspSimdataNew
  [53]: Graphics.OrbitalSimIntegration

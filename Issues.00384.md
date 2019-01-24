@@ -55,5 +55,5 @@ when using edge with the NVIDIA 27x drivers, you see some odd behavior including
  [2]: Issues.Issues
  [3]: Issues.00385
  [4]: Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/weird_275_series.jpg ""
+ [5]: weird_275_series.jpg ""
  [6]: Profiles.Brad

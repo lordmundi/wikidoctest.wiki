@@ -412,26 +412,26 @@ Eventually we want to have a nice installer for Windows. For now, do the followi
  [24]: #toc22
  [25]: #toc23
  [26]: Graphics.ReleaseNotes
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lunar_soil.jpg
- [28]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lunar_soil.jpg
+ []: lunar_soil.jpg
+ [28]: lunar_soil.jpg
  [29]: Issues.00507
  [30]: Issues.00204
  [31]: Issues.00486
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/toggle_fullscreen.jpg
- [33]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/toggle_fullscreen.jpg
+ []: toggle_fullscreen.jpg
+ [33]: toggle_fullscreen.jpg
  [34]: Issues.00502
  [35]: Issues.00504
  [36]: Issues.00541
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_coneatron.png
- [38]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_coneatron.png
+ []: dsp_coneatron.png
+ [38]: dsp_coneatron.png
  [39]: Graphics.EDGEConeatronPluginReference
  [40]: Graphics.EDGEInfoPluginReference
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/node_order_in_dialog_crop.png
- [42]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/node_order_in_dialog_crop.png
+ []: node_order_in_dialog_crop.png
+ [42]: node_order_in_dialog_crop.png
  [43]: Issues.00544
  [44]: Graphics.PixelstreamPlugin
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/image_distort_example.jpg
- [46]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/image_distort_example.jpg
+ []: image_distort_example.jpg
+ [46]: image_distort_example.jpg
  [47]: Graphics.PerformImageDistortion
  [48]: Graphics.DspSimdataNew
  [49]: Graphics.ASimpleDCOMMLightClient

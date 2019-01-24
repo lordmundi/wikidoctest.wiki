@@ -103,11 +103,11 @@ There are other plugin calls (dsp\_poi.set, dsp\_poi.add, dsp\_poi.remove, dsp\_
 *   [poi_structs.c][9] - code for creating/manipulating the POI structs and linked list
 
  [1]: https://graphics.jsc.nasa.gov/public_files/poi_demo.mp4
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/poi_example.png ""
+ [2]: poi_example.png ""
  [3]: #Download
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/poi_tool_1.0.tgz
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/poi_tool_1.1.tgz
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/poi_tool_1.2.tgz
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/poi_tool_1.3.tgz
- [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_poi.c
- [9]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/poi_structs.c
+ [4]: poi_tool_1.0.tgz
+ [5]: poi_tool_1.1.tgz
+ [6]: poi_tool_1.2.tgz
+ [7]: poi_tool_1.3.tgz
+ [8]: dsp_poi.c
+ [9]: poi_structs.c

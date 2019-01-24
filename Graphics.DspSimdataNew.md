@@ -112,7 +112,7 @@ The simdata controls largely function as normal, but note that you are controlli
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.ApiFileReferenceNew
  [4]: Graphics.DspSimdata
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_sim_data.jpg ""
+ [5]: doug_sim_data.jpg ""
  [6]: Issues.00028
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata_live.png ""
- [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata_live_running.png ""
+ [7]: simdata_live.png ""
+ [8]: simdata_live_running.png ""

@@ -82,6 +82,6 @@ Affected Files:
  [4]: Profiles.Frankie "Contact Info"
  [5]: Profiles.Brad
  [6]: Graphics.EDGEV21DspCctvLensHotfix
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/EDGE_v2.1_dsp_cctv_lens_hotfix.tgz
+ [7]: EDGE_v2.1_dsp_cctv_lens_hotfix.tgz
  [8]: /gitweb/?p=edge;a=commit;h=da2f24ac4cc86fa176595586c0e161a8b4f5ae87
  [9]: /gitweb/?p=edge;a=commit;h=5c3c9792e13bb6ac3e8097ff3dd3198bd0f3d472

@@ -6,4 +6,4 @@ As far as I know, AC3d doesn't directly support units of measurement. But I desi
 
 [Attach:chutemainfull.ac][1]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/chutemainfull.ac
+ [1]: chutemainfull.ac

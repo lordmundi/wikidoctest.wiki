@@ -51,4 +51,4 @@ We thought we had this fixed in 00608, but apparently not. When trying to view t
  [2]: Issues.Issues
  [3]: Issues.00634
  [4]: Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/doug_exe_mjpeg_patch_170718.tgz
+ [5]: doug_exe_mjpeg_patch_170718.tgz

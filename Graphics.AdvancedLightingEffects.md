@@ -44,16 +44,16 @@ Shadows, environment reflections, blooming, auto-iris, and ambient occlusion ena
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.DisplayContext
  [4]: Graphics.DefiningLenses
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_effects_menu.jpg ""
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_none.jpeg
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_none.jpeg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows.jpeg
- [9]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows.jpeg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env.jpeg
- [11]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env.jpeg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env_bloom.jpeg
- [13]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env_bloom.jpeg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env_bloom_auto.jpeg
- [15]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env_bloom_auto.jpeg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env_bloom_auto_amb.jpeg
- [17]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lighting_shadows_env_bloom_auto_amb.jpeg
+ [5]: lighting_effects_menu.jpg ""
+ []: lighting_none.jpeg
+ [7]: lighting_none.jpeg
+ []: lighting_shadows.jpeg
+ [9]: lighting_shadows.jpeg
+ []: lighting_shadows_env.jpeg
+ [11]: lighting_shadows_env.jpeg
+ []: lighting_shadows_env_bloom.jpeg
+ [13]: lighting_shadows_env_bloom.jpeg
+ []: lighting_shadows_env_bloom_auto.jpeg
+ [15]: lighting_shadows_env_bloom_auto.jpeg
+ []: lighting_shadows_env_bloom_auto_amb.jpeg
+ [17]: lighting_shadows_env_bloom_auto_amb.jpeg

@@ -59,4 +59,4 @@ The syntax for a node:
  [1]: Graphics.TreeEditor
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.AddingAModel
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/node_selection_menu.jpg ""
+ [4]: node_selection_menu.jpg ""

@@ -84,6 +84,6 @@ Examples:
  [1]: Graphics.EDGEConeatronPluginReference
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.DougGuiOverlays
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/trailatron.jpg ""
+ [4]: trailatron.jpg ""
  [5]: Profiles.Frankie "Contact Info"
  [6]: Issues.00441

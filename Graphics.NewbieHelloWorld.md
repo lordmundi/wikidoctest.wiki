@@ -18,4 +18,4 @@
  [1]: Graphics.NewbieInstall
  [2]: Graphics.NewbieIndex
  [3]: Graphics.NewbieLaunchingDoug
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/atmos2a.jpg ""
+ [4]: atmos2a.jpg ""

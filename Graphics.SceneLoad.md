@@ -6,4 +6,4 @@ The following image is a graphic of a Doug Config File. Under the DSP\_CONFIG→
 
 ![][1]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/scene_load.png ""
+ [1]: scene_load.png ""

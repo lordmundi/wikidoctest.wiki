@@ -22,9 +22,9 @@ No validation of any sort. Use at your own risk.
 *   [Attach:ar\_drone\_6_body.ac][5] 
 *   [Attach:ar\_drone\_6_hull.ac][6]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/ar_drone_edge1.jpg ""
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/ar_drone_edge2.jpg ""
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/ar_drone_edge3.jpg ""
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/ar_drone_6.ac
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/ar_drone_6_body.ac
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/ar_drone_6_hull.ac
+ [1]: ar_drone_edge1.jpg ""
+ [2]: ar_drone_edge2.jpg ""
+ [3]: ar_drone_edge3.jpg ""
+ [4]: ar_drone_6.ac
+ [5]: ar_drone_6_body.ac
+ [6]: ar_drone_6_hull.ac

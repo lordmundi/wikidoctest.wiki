@@ -30,4 +30,4 @@ To make it completely black, you would use "000000".
  [1]: Graphics.ConfigureStars
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.MirrorNodePositionAndAttitudeIntoAnother
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/change_bg_color.jpg "EDGE Background Color GUI"
+ [4]: change_bg_color.jpg "EDGE Background Color GUI"

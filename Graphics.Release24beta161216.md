@@ -294,26 +294,26 @@ Will add this in when we make a full release
  [25]: #toc23
  [26]: #toc24
  [27]: Graphics.ReleaseNotes
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lunar_soil.jpg
- [29]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/lunar_soil.jpg
+ []: lunar_soil.jpg
+ [29]: lunar_soil.jpg
  [30]: Issues.00507
  [31]: Issues.00204
  [32]: Issues.00486
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/toggle_fullscreen.jpg
- [34]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/toggle_fullscreen.jpg
+ []: toggle_fullscreen.jpg
+ [34]: toggle_fullscreen.jpg
  [35]: Issues.00502
  [36]: Issues.00504
  [37]: Issues.00541
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_coneatron.png
- [39]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_coneatron.png
+ []: dsp_coneatron.png
+ [39]: dsp_coneatron.png
  [40]: Graphics.EDGEConeatronPluginReference
  [41]: Graphics.EDGEInfoPluginReference
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/node_order_in_dialog_crop.png
- [43]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/node_order_in_dialog_crop.png
+ []: node_order_in_dialog_crop.png
+ [43]: node_order_in_dialog_crop.png
  [44]: Issues.00544
  [45]: Graphics.PixelstreamPlugin
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/image_distort_example.jpg
- [47]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/image_distort_example.jpg
+ []: image_distort_example.jpg
+ [47]: image_distort_example.jpg
  [48]: Graphics.PerformImageDistortion
  [49]: Profiles.Frankie "Contact Info"
  [50]: Profiles.Zuqunli

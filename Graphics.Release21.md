@@ -440,26 +440,26 @@ That's it. To run, cd into the EDGE directory and type "./run\_graphics". As men
  [31]: Issues.00183
  [32]: Issues.00175
  [33]: Issues.00172
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/hadley_and_mars_imagery.jpg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/stars_edge21.jpg
+ []: hadley_and_mars_imagery.jpg
+ []: stars_edge21.jpg
  [36]: Graphics.ConfigureStars
  [37]: Issues.00196
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/shadow_edge21.jpg
+ []: shadow_edge21.jpg
  [39]: Issues.00214
  [40]: Issues.00132
  [41]: Graphics.DspSimdataNew
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/platform_plugin_edge21.jpg
+ []: platform_plugin_edge21.jpg
  [43]: Issues.00218
  [44]: Issues.00170
  [45]: Issues.00166
  [46]: Issues.00155
- [47]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/autocomplete_edge21.jpg ""
+ [47]: autocomplete_edge21.jpg ""
  [48]: Issues.00150
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/city_lights_edge21.jpg
+ []: city_lights_edge21.jpg
  [50]: Issues.00228
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_lightning_strike.jpg
+ []: edge_lightning_strike.jpg
  [52]: Issues.00106
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/alhat_slope_highlight.jpg
+ []: alhat_slope_highlight.jpg
  [54]: Graphics.OrbitalSimIntegration
  [55]: Issues.00078
  [56]: Issues.00101

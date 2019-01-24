@@ -61,5 +61,5 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00428
  [4]: Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/ac3d_texture_issue.jpg ""
+ [5]: ac3d_texture_issue.jpg ""
  [6]: /gitweb/?p=edge;a=commit;h=2d50546cf9fd0509c687c701a7df590eefe6716d

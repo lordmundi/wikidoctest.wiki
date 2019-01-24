@@ -135,5 +135,5 @@ And now we have a golden asteroid! Also, if you look close you can see the bumpm
  [1]: Graphics.DefiningLenses
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.MakingAModelReflectTheEnvironment
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/golden_asteroid.jpg ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/golden_asteroid2.jpg ""
+ [4]: golden_asteroid.jpg ""
+ [5]: golden_asteroid2.jpg ""

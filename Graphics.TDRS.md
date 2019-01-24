@@ -17,6 +17,6 @@ No validation of any sort. Use at your own risk.
 *   [Attach:tdrs\_combined\_reduced.ac][2] 
 *   [Attach:tdrs_map.jpg][3]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tdrs1.jpg ""
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tdrs_combined_reduced.ac
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tdrs_map.jpg
+ [1]: tdrs1.jpg ""
+ [2]: tdrs_combined_reduced.ac
+ [3]: tdrs_map.jpg

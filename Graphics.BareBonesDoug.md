@@ -47,7 +47,7 @@ The newbie cube (derived from the above config file) has the following nodes:
 
 << [NewbieCube][4]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube.cfg
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-pruned-tree.png ""
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube.str
+ [1]: cube.cfg
+ [2]: cube-pruned-tree.png ""
+ [3]: cube.str
  [4]: Graphics.NewbieCube

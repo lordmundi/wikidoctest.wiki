@@ -56,4 +56,4 @@ Here is a screenshot of two clients hooked up to the same manager, with one runn
  [1]: Graphics.MakingAModelReflectTheEnvironment
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.ExcludeAModelFromCastingShadows
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/model_exclusion_example.jpg ""
+ [4]: model_exclusion_example.jpg ""

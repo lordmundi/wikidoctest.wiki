@@ -126,4 +126,4 @@ Hope that helps.
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.EDGESimple3dOverlay
  [4]: Graphics.AddingATclScript
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simple_overlay.jpg ""
+ [5]: simple_overlay.jpg ""

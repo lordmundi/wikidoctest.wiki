@@ -10,4 +10,4 @@ For reference, the pandas page is: <http://pandas.pydata.org>
 
 *   [importdov.py][1] (06/16/2016) - original version
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/importdov.py
+ [1]: importdov.py

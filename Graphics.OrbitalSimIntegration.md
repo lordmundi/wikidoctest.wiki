@@ -217,8 +217,8 @@ If you want to run with comm to EDGE so that graphics run realtime with the sim,
  [10]: #toc6
  [11]: #toc7
  [12]: #toc8
- [13]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/trick_cannonball_plot.jpg "TRICK plot"
+ [13]: trick_cannonball_plot.jpg "TRICK plot"
  [14]: Graphics.AresIntegration
  [15]: Profiles.Frankie "Contact Info"
- [16]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_sim_data.jpg ""
+ [16]: doug_sim_data.jpg ""
  [17]: Graphics.DspSimdata

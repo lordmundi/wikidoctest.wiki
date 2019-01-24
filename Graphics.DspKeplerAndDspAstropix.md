@@ -73,8 +73,8 @@ Earth atmospheric effect in DOUG  |
  [5]: #toc3
  [6]: #toc4
  [7]: Profiles.Tesmith
- [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/kepler_astropix_v2.0.tgz
+ [8]: kepler_astropix_v2.0.tgz
  [9]: Graphics.DspKepler
- [10]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_orbits.jpg ""
+ [10]: doug_orbits.jpg ""
  [11]: Graphics.DspAstropix
- [12]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_atmosphere.jpg ""
+ [12]: doug_atmosphere.jpg ""

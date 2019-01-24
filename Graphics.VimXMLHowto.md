@@ -61,7 +61,7 @@ Make vim XML-smart.
      \f dd # Deletes a block
      \I    # Indent html/xml on tags, if it hangs control-c
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/xml.vim
+ [1]: xml.vim
  [2]: http://www.vim.org/scripts/download_script.php?src_id=6887
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/matchit.zip
+ [3]: matchit.zip
  [4]: http://www.vim.org/scripts/script.php?script_id=39

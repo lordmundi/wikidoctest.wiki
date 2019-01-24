@@ -139,8 +139,8 @@ This example is visualizing data after a simulation has finished executing and h
  [6]: Graphics.ApiFileReferenceNew
  [7]: Graphics.DspSimdataCSV
  [8]: Graphics.UserdataDirectory
- [9]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/planet_position_example.csv
- [10]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/planet_positions.api
+ [9]: planet_position_example.csv
+ [10]: planet_positions.api
  [11]: Graphics.UsingTheDougNodeTclCommand
- [12]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/planet_driving_example_diagram.jpg "Diagram showing the nodes used in this example"
+ [12]: planet_driving_example_diagram.jpg "Diagram showing the nodes used in this example"
  [13]: Graphics.Speedfly

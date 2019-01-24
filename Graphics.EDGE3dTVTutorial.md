@@ -188,5 +188,5 @@ Similarly to others, add it to the GUI block in the user.cfg.
  [1]: Graphics.RenderAPosterFromEDGE
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.ExampleDrivingOfPlanetsWithRecordedData
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_splitscreen.jpg "EDGE Splitscreen"
+ [4]: edge_splitscreen.jpg "EDGE Splitscreen"
  [5]: Graphics.RunningFullscreen

@@ -14,5 +14,5 @@ A Tie Bomber model. I got the original from here, then changed some colors and s
 
 *   [Attach:tiebomber_fg4.ac][2]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tiebomber.jpg ""
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tiebomber_fg4.ac
+ [1]: tiebomber.jpg ""
+ [2]: tiebomber_fg4.ac

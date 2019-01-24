@@ -6,4 +6,4 @@ The dimensions are in inches, the origin is at the apex of the lines attached to
 
 [Attach:chutemainpilot.iv][1]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/chutemainpilot.iv
+ [1]: chutemainpilot.iv

@@ -54,7 +54,7 @@ You should see the following:
  [1]: Graphics.NewbieCube
  [2]: Graphics.NewbieIndex
  [3]: Graphics.NewbieCubeSaveState
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug-cube-black-screen.png ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug-cube-black-screen-tree-select.png ""
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-pruned-tree.jpg ""
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-newbie-show-cube.jpg ""
+ [4]: doug-cube-black-screen.png ""
+ [5]: doug-cube-black-screen-tree-select.png ""
+ [6]: cube-pruned-tree.jpg ""
+ [7]: cube-newbie-show-cube.jpg ""

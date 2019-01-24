@@ -19,9 +19,9 @@ You can view the models above by using ivview, part of the OpenInventor toolkit.
 
 **NOTE to author (02/21/2007):** I used this plugin and it works great… however, it is trying to load every model that is passed to it, instead of checking to see if the model is in fact an inventor model. If it isn't, the plugin should "pass-the-buck" on it so that DOUG knows to pass it to the next loader. —FG
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_ivloader.so
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/libInventor.so
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/libInventorXt.so
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/chutemainfull.iv
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/chuteroguefull.iv
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/RcsPlume.iv
+ [1]: dsp_ivloader.so
+ [2]: libInventor.so
+ [3]: libInventorXt.so
+ [4]: chutemainfull.iv
+ [5]: chuteroguefull.iv
+ [6]: RcsPlume.iv

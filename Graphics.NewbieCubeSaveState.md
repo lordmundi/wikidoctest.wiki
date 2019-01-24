@@ -93,5 +93,5 @@ Save the state of the cube while it is visible, then return to it.
  [1]: Graphics.NewbieCubeBeyondBlack
  [2]: Graphics.NewbieIndex
  [3]: Graphics.NewbieCubeDecoration
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-newbie-state-save.png ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/cube-state-load.png ""
+ [4]: cube-newbie-state-save.png ""
+ [5]: cube-state-load.png ""

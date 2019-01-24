@@ -334,9 +334,9 @@ For example, here is a more complete set of code including the call to a functio
  [1]: Graphics.NewbieCubeTexturing
  [2]: Graphics.NewbieIndex
  [3]: Graphics.NewbieCubeOverlays
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_open_gl_cube.c
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/open_gl_cube_pic.jpg ""
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/open_gl_and_green_cube_pic.jpg ""
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/open_gl_cube_trans_pic.jpg ""
+ [4]: dsp_open_gl_cube.c
+ [5]: open_gl_cube_pic.jpg ""
+ [6]: open_gl_and_green_cube_pic.jpg ""
+ [7]: open_gl_cube_trans_pic.jpg ""
  [8]: Graphics.DougPluginFunctionReference
  [9]: Graphics.DOUGPluginAPIReference

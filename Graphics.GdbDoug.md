@@ -24,6 +24,6 @@ Here are a couple convenience scripts for gdb-ing doug plugins.
     % cd $DOUG_HOME
      % gdb_doug
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/gdb_doug
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/gdb_doug_run
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/gdb_env
+ [1]: gdb_doug
+ [2]: gdb_doug_run
+ [3]: gdb_env

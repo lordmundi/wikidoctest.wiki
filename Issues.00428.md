@@ -72,5 +72,5 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00429
  [4]: Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/edge_symbol_font.jpg ""
+ [5]: edge_symbol_font.jpg ""
  [6]: /gitweb/?p=edge;a=commit;h=e1aa7aa1df99ecb04090417d452d4a02c98b6b98

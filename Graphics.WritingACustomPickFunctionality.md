@@ -63,4 +63,4 @@ This command is only meant to be used inside the pick callback, but it will retu
  [1]: Graphics.PixelstreamPlugin
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.CreatingMulti-headedDisplays
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_pick_model_to_edit.jpg "Pick Model to Edit"
+ [4]: edge_pick_model_to_edit.jpg "Pick Model to Edit"

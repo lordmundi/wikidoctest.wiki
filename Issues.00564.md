@@ -70,5 +70,5 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00565
  [4]: Profiles.Frankie "Contact Info"
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/editmodels_EDGE_160113.png "Flag Undo Buttons"
+ [5]: editmodels_EDGE_160113.png "Flag Undo Buttons"
  [6]: /gitweb/?p=edge;a=commit;h=493a660d13bea5b91b825c8e1a22bebddc90f333

@@ -62,6 +62,6 @@ people occasionally ask for fun things to insert into their scene. Star Trek and
  [3]: Issues.00443
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.UserModels
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/tievader.jpg ""
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/tiebomber.jpg ""
- [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/enterprise.jpg ""
+ [6]: tievader.jpg ""
+ [7]: tiebomber.jpg ""
+ [8]: enterprise.jpg ""

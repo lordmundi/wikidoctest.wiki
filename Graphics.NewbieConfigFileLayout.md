@@ -47,4 +47,4 @@ The above file as viewed in a non-disclosed non-working GUI.
 
 ![][1]
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_cfg_file_tree.jpg ""
+ [1]: doug_cfg_file_tree.jpg ""

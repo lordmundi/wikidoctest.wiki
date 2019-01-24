@@ -113,14 +113,14 @@ I had a number of issues getting this to work. Here are some issues:
  [3]: Graphics.NewbieCubeDrawingWithOpenGL
  [4]: http://www.gimp.org
  [5]: javascript:toggleObj('gimp_new','hide','Create New Image','Hide','')
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dice-image-gimp-new.png ""
+ [6]: dice-image-gimp-new.png ""
  [7]: javascript:toggleObj('gimp_one_divut','hide','Create Brush','Hide','')
- [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dice-image-gimp-create-brush.png ""
+ [8]: dice-image-gimp-create-brush.png ""
  [9]: javascript:toggleObj('gimp_dice','hide','Dice Texture','Hide','')
- [10]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dice-texture-reduced.png ""
- [11]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dice-texture.rgb
+ [10]: dice-texture-reduced.png ""
+ [11]: dice-texture.rgb
  [12]: javascript:toggleObj('gimp_texture_coords','hide','Duece Texture Coords','Hide','')
- [13]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dice-texture-coords.png ""
- [14]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dice.ac
+ [13]: dice-texture-coords.png ""
+ [14]: dice.ac
  [15]: javascript:toggleObj('die_doug','hide','Doug Dice','Hide','')
- [16]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug-dice.png ""
+ [16]: doug-dice.png ""

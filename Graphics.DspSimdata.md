@@ -48,7 +48,7 @@ There is an environment variable called "SIM\_DATA\_DIR" that is used to provide
 
  [1]: Graphics.CEVUserGuide10
  [2]: Graphics.DspSimdataNew
- [3]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_sim_data.jpg ""
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata_fileselectbutton.png ""
+ [3]: doug_sim_data.jpg ""
+ [4]: simdata_fileselectbutton.png ""
  [5]: Graphics.ApiFileReference
  [6]: Issues.00028

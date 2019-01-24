@@ -36,6 +36,6 @@ This is an open source library for parsing colada files. Feeling Software puts i
       % scons target=1 debug=1
 
  [1]: http://www.feelingsoftware.com/component/option,com_docman/Itemid,80/lang,en/
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/FCollada_FREE_3.05B.zip
+ [2]: FCollada_FREE_3.05B.zip
  [3]: http://developer.nvidia.com/object/cg-toolkit-15.html
  [4]: http://www.scons.org/

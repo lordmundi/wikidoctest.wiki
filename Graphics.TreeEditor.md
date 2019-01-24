@@ -79,7 +79,7 @@ Functionality (detailed below)
  [1]: Graphics.Speedfly
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.AddingANode
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_tree_editor.jpg ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_tree_node_edit.png ""
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_tree_node_highlight.png ""
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_tree_node_reparenting.png ""
+ [4]: doug_tree_editor.jpg ""
+ [5]: doug_tree_node_edit.png ""
+ [6]: doug_tree_node_highlight.png ""
+ [7]: doug_tree_node_reparenting.png ""

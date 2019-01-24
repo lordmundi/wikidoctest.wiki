@@ -118,8 +118,8 @@ Depending on the hardware configuration and the options chosen, producing the mo
  [1]: Graphics.DspSimdataCustomData
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.IgnoringNodesOnDOVMoviePlayback
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata-initial.png ""
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata-onetouch.png ""
- [6]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata-expanded.png ""
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata-segrec.png ""
- [8]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simdata-jpg.png ""
+ [4]: simdata-initial.png ""
+ [5]: simdata-onetouch.png ""
+ [6]: simdata-expanded.png ""
+ [7]: simdata-segrec.png ""
+ [8]: simdata-jpg.png ""

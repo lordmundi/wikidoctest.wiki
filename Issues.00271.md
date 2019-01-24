@@ -67,5 +67,5 @@ Affected Files:
  [4]: Profiles.Clholtz
  [5]: Profiles.Brad
  [6]: Profiles.Frankie "Contact Info"
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/EDGE_v2.1_dsp_manager_notcltk_hotfix.tgz
+ [7]: EDGE_v2.1_dsp_manager_notcltk_hotfix.tgz
  [8]: /gitweb/?p=edge;a=commit;h=81088f2a75a540f9375d26a41e32bfdc16084de6

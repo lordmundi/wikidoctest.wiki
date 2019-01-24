@@ -94,4 +94,4 @@ Retrieves cone parameters. The color will be returned in a the form of a hex tri
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.UsingTrails
  [4]: https://graphics.jsc.nasa.gov/public_files/coneatron_rev3.avi
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/coneatron_170614.png "Coneatron Plugin"
+ [5]: coneatron_170614.png "Coneatron Plugin"

@@ -36,5 +36,5 @@ One useful feature is the ability to attach to other interpreters, including ove
  [1]: Graphics.Trackcam
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.EDGESimpleOverlay
- [4]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/tcl_command_console.jpg ""
+ [4]: tcl_command_console.jpg ""
  [5]: Graphics.RemoteCommandingCapability

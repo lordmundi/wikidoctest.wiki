@@ -54,4 +54,4 @@ This code is virtually identical to the code in the [EDGESimpleOverlay][1] artic
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.EDGECanvasPluginReference
  [4]: Graphics.AddingATclScript
- [5]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/simple_3d_overlay.jpg ""
+ [5]: simple_3d_overlay.jpg ""

@@ -315,8 +315,8 @@ Eventually we want to have a nice installer for Windows. For now, do the followi
  [21]: Graphics.ReleaseNotes
  [22]: Issues.00633
  [23]: Graphics.Release24
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_coneatron.png
- [25]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/dsp_coneatron.png
+ []: dsp_coneatron.png
+ [25]: dsp_coneatron.png
  [26]: Graphics.DspSimdataNew
  [27]: Graphics.ASimpleDCOMMLightClient
  [28]: Issues.00606

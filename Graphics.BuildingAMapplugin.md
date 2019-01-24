@@ -442,8 +442,8 @@ Feel free to ask for help if you are building mapplugins! We'd be glad to help i
  [18]: #toc14
  [19]: #toc15
  [20]: #toc16
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/moon_shading_comparison.jpg
- []: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_lunar_global_comparison_large.jpg
+ []: moon_shading_comparison.jpg
+ []: edge_lunar_global_comparison_large.jpg
  [23]: Issues.00101
  [24]: Profiles.Zuqunli
  [25]: Graphics.Support

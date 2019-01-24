@@ -48,6 +48,6 @@ This tool allows you to export information about selected rocks in the scene, po
 
 Contact [Frank Graffagnino][3] if any updates are made or if you have requested changes.
 
- [1]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/pong_rock_export_GUI.jpg ""
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/pong_rock_export_140701.tgz
+ [1]: pong_rock_export_GUI.jpg ""
+ [2]: pong_rock_export_140701.tgz
  [3]: Profiles.Frankie "Contact Info"

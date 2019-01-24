@@ -24,6 +24,6 @@ Feel free to make customizations and additions and then share it here.
 **[frankie][3] March 20, 2014, at 03:40 PM:** This will now be added into EDGE via [Issue 00502][4]
 
  [1]: Graphics.FullscreenHelper
- [2]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/fullscreen_helper2.tcl
+ [2]: fullscreen_helper2.tcl
  [3]: Profiles.Frankie "Contact Info"
  [4]: Issues.00502

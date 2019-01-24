@@ -85,6 +85,6 @@ Affected Files:
  [4]: Profiles.Frankie "Contact Info"
  [5]: https://graphics.jsc.nasa.gov/public_files/coneatron_rev3.avi
  [6]: Graphics.EDGEConeatronPluginReference
- [7]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Issues/coneatron_151005.png "Coneatron Plugin"
+ [7]: coneatron_151005.png "Coneatron Plugin"
  [8]: /gitweb/?p=edge;a=commit;h=fa2ed48d29cb64fac12adcbeb64d2f6def947856
  [9]: /gitweb/?p=edge;a=commit;h=115bb6e5b134895de87c1ef2dae26aff1d94cfa2

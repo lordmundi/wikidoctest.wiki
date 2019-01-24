@@ -174,8 +174,8 @@ EDGE (v2.2 and above) runs under Microsoft Windows (XP, 7), Darwin OS X 10.6, an
  [16]: #toc12
  [17]: #toc13
  [18]: #toc14
- [19]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_splash.jpg ""
+ [19]: edge_splash.jpg ""
  [20]: #toc
- [21]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/edge_menu.jpg ""
- [22]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_node_edit.jpg ""
- [23]: https://graphics.jsc.nasa.gov/pmwiki/uploads/Graphics/doug_popup_menu.jpg ""
+ [21]: edge_menu.jpg ""
+ [22]: doug_node_edit.jpg ""
+ [23]: doug_popup_menu.jpg ""
