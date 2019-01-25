@@ -24,10 +24,10 @@ The following images show the effects of the different settings. Each picture in
 
 
 
-| [![][7]][7]  
-Default settings and no lighting effects                            | [![][9]][9]  
-Shadows enabled                                                                        |
-||
+| [![][7]][7] Default settings and no lighting effects  | [![][9]][9]  Shadows enabled |
+
+
+
 | [![][11]][11]  
 Shadows and environment reflections enabled                       | [![][13]][13]  
 Shadows, environment reflections, and blooming enabled                               |
