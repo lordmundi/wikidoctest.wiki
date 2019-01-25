@@ -5,8 +5,8 @@
 
 
 | **Launching**                              |
-||
-| Select "Main Menu"→Edit→"Tree View Editor" |
+| ------------------------------------------ |
+| Select "Main Menu"â†’Editâ†’"Tree View Editor" |
 
   
   
@@ -16,8 +16,8 @@
 
 
 
-| **Tree View**                                                                                                                                                                                                                                                                                                       |
-||
+| **Tree View**                                                                                                                                                                                                                                                                                                       |        |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
 | After launching, this dialogue will appear. 
 
 *   System nodes are purple 
@@ -33,9 +33,6 @@ Functionality (detailed below)
 *   Node search 
 *   Collapse/Expand node tree 
 *   Refresh view | ![][4] |
-
-  
-  
 
 
 
