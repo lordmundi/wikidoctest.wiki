@@ -82,5 +82,5 @@ Affected Files:
  [3]: Issues.00305
  [4]: Profiles.Frankie "Contact Info"
  [5]: Profiles.Brad
- [6]: /gitweb/?p=edge;a=commit;h=ef131215eefc54f68a28ab1ce7835b1d0091be4a
- [7]: /gitweb/?p=edge;a=commit;h=0eaf134708f1c76c6bb5d9045d6fe84a4ec864d3
+ [6]: #
+ [7]: #

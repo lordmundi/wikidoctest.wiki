@@ -75,5 +75,5 @@ Affected Files:
  [3]: Issues.00057
  [4]: Profiles.Vetter
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=bbf4a6294d57fe3ac3ca878420232ad721ca3f72
- [7]: /gitweb/?p=edge;a=commit;h=9cd69a7eebdda6bacfe4897e5470deecd12a5f6a
+ [6]: #
+ [7]: #

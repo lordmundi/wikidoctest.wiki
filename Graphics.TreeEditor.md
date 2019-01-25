@@ -5,8 +5,8 @@
 
 
 | **Launching**                              |
-| ------------------------------------------ |
-| Select "Main Menu"â†’Editâ†’"Tree View Editor" |
+||
+| Select "Main Menu"→Edit→"Tree View Editor" |
 
   
   
@@ -16,20 +16,26 @@
 
 
 
-| **Tree View**                                                                                                                                                                                                                                                                                                       |        |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| **Tree View**                                                                                                                                                                                                                                                                                                       |
+||
 | After launching, this dialogue will appear. 
+
 *   System nodes are purple 
 *   Light nodes are yellow 
 *   Camera nodes are red 
 *   Model nodes are blue 
+
 Functionality (detailed below) 
+
 *   Edit node 
 *   Highlight node 
 *   Reparent node 
 *   Node search 
 *   Collapse/Expand node tree 
 *   Refresh view | ![][4] |
+
+  
+  
 
 
 

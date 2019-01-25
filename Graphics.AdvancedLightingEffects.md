@@ -23,15 +23,18 @@ The following images show the effects of the different settings. Each picture in
 
 
 
-| TestCol  |  TestCol2 |
-| --- | --- |
-| [![][7]][7] Default settings and no lighting effects  | [![][9]][9]  Shadows enabled |
+
+| [![][7]][7]  
+Default settings and no lighting effects                            | [![][9]][9]  
+Shadows enabled                                                                        |
+||
 | [![][11]][11]  
 Shadows and environment reflections enabled                       | [![][13]][13]  
 Shadows, environment reflections, and blooming enabled                               |
 | [![][15]][15]  
 Shadows, environment reflections, blooming, and auto-iris enabled | [![][17]][17]  
 Shadows, environment reflections, blooming, auto-iris, and ambient occlusion enabled |
+
   
 
 

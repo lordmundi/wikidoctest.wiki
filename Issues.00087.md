@@ -62,4 +62,4 @@ Affected Files:
  [4]: Profiles.Frankie "Contact Info"
  [5]: Profiles.Brad
  [6]: Graphics.ReconfigHotfixForAC3DPatch
- [7]: /gitweb/?p=edge;a=commit;h=a6094e8d3ffe006a46214d4dc80318a9aeef77a3
+ [7]: #

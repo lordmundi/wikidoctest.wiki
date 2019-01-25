@@ -105,6 +105,6 @@ Affected Files:
  [3]: Issues.00577
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.PerformImageDistortion
- [6]: /gitweb/?p=edge;a=commit;h=db07703baadfabe1881faebb23b217a9ec783659
- [7]: /gitweb/?p=edge;a=commit;h=373db4bfe3219beeb57ec3c0c80c250b45a443a8
- [8]: /gitweb/?p=edge;a=commit;h=0bc83121c6c431621cea840ed4cfead28eb1b92d
+ [6]: #
+ [7]: #
+ [8]: #

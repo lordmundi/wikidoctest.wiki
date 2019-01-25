@@ -63,4 +63,4 @@ Affected Files:
  [4]: Profiles.Dshores
  [5]: Profiles.Frankie "Contact Info"
  [6]: Graphics.DefiningMaterialsInEDGE
- [7]: /gitweb/?p=edge;a=commit;h=065fcd4b4d3f5e94fe85174f5791c8c1411a9206
+ [7]: #

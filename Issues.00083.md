@@ -62,4 +62,4 @@ Affected Files:
  [3]: Issues.00084
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.EarthImageryLooksCrawly
- [6]: /gitweb/?p=edge;a=commit;h=29f039157ec52f288ec2d62f5bdf4a0d2a496aba
+ [6]: #

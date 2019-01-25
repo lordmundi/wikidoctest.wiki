@@ -69,5 +69,5 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00051
  [4]: Profiles.Vetter
- [5]: /gitweb/?p=edge;a=commit;h=4ad7bc37f5fee4235690a0577da7561a1e2b51bb
- [6]: /gitweb/?p=edge;a=commit;h=dc37b90b32bd95b62812a36908777c17c970c7e7
+ [5]: #
+ [6]: #

@@ -197,9 +197,9 @@ Affected Files:
  [3]: Issues.00275
  [4]: Profiles.Frankie "Contact Info"
  [5]: http://files.dns-sd.org/draft-cheshire-dnsext-dns-sd.txt
- [6]: /gitweb/?p=edge;a=commit;h=3eaf963ad96ed7d4afb44d6fe3b425855c3edb60
- [7]: /gitweb/?p=edge;a=commit;h=708693ab524343ec08175c496df26ffa192df0ff
- [8]: /gitweb/?p=edge;a=commit;h=16e9a082470e3c90a39a3373ae0ecad65a00f5e9
- [9]: /gitweb/?p=edge;a=commit;h=b8f454704382baa50a80022e48be492c336090e9
- [10]: /gitweb/?p=edge;a=commit;h=bf5ecc31274109ca9d1933bb44fc7375311249e3
- [11]: /gitweb/?p=edge;a=commit;h=0c0d11a36887686d60b58457a1760f4b1b6bcb1a
+ [6]: #
+ [7]: #
+ [8]: #
+ [9]: #
+ [10]: #
+ [11]: #

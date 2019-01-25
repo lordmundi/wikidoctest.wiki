@@ -60,4 +60,4 @@ Affected Files:
  [3]: Issues.00018
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.DisplayContext
- [6]: /gitweb/?p=edge;a=commit;h=9641fc21cdc43f14c9f93bb4ee785f0cf03deb6e
+ [6]: #

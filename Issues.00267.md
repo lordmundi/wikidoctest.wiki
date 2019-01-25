@@ -70,4 +70,4 @@ Affected Files:
  [4]: Profiles.Meghan
  [5]: Profiles.Frankie "Contact Info"
  [6]: night_pad4.jpg ""
- [7]: /gitweb/?p=edge;a=commit;h=2c70314d6c0124f3f7a0b6add65f58805c2b4365
+ [7]: #

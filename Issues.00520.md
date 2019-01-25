@@ -85,4 +85,4 @@ Affected Files:
  [3]: Issues.00521
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.NVIDIADriverHotfix150223ReleaseNotes
- [6]: /gitweb/?p=edge;a=commit;h=1eb7f95eecd838992a75eb3f62e687534ae58b2c
+ [6]: #

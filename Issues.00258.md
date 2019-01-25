@@ -121,5 +121,5 @@ Affected Files:
  [3]: Issues.00259
  [4]: Profiles.Jekstrand
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=2e6a10fd634684f8d732c0d13b0f01222d77b434
- [7]: /gitweb/?p=edge;a=commit;h=72a812bef0d3b44db7c845b9615cd644db2c6b23
+ [6]: #
+ [7]: #

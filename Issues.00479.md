@@ -66,4 +66,4 @@ Affected Files:
  [3]: Issues.00480
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.PlanetWCSPatch130228ReleaseNotes
- [6]: /gitweb/?p=edge;a=commit;h=7fb4bece212cfdbcc6cedce54559730d08e2f0a9
+ [6]: #

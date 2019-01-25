@@ -87,4 +87,4 @@ Affected Files:
  [3]: Issues.00632
  [4]: Profiles.Alin
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=c6596f87c0a6f763df7246a41dfa574ded95c32f
+ [6]: #

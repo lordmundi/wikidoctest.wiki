@@ -73,4 +73,4 @@ Affected Files:
  [3]: Issues.00429
  [4]: Profiles.Frankie "Contact Info"
  [5]: edge_symbol_font.jpg ""
- [6]: /gitweb/?p=edge;a=commit;h=e1aa7aa1df99ecb04090417d452d4a02c98b6b98
+ [6]: #

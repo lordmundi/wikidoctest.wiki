@@ -75,5 +75,5 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00572
  [4]: Profiles.Ezcrues
- [5]: /gitweb/?p=edge;a=commit;h=ad45a09886de62ada9a35e73bc860007a6fd6935
- [6]: /gitweb/?p=edge;a=commit;h=89570234d003416a66caa94b5f33c4e113d833a2
+ [5]: #
+ [6]: #

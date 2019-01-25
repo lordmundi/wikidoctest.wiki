@@ -99,6 +99,6 @@ Affected Files:
  [4]: Profiles.Tbrain
  []: result.jpg
  [6]: result.jpg
- [7]: /gitweb/?p=edge;a=commit;h=f0841ead667e7c02f30b2147306a77bb387a7b29
- [8]: /gitweb/?p=edge;a=commit;h=6b98e45a6a103f17430b36d5a2d0e5f13c791095
- [9]: /gitweb/?p=edge;a=commit;h=c191a6a2cb898e32dff52b7f66d25cab5d797ac7
+ [7]: #
+ [8]: #
+ [9]: #

@@ -119,6 +119,6 @@ Affected Files:
  [3]: Issues.00542
  [4]: Profiles.Frankie "Contact Info"
  [5]: Profiles.Krink
- [6]: /gitweb/?p=edge;a=commit;h=7e928eb65071f7c277b4f01542b203b82ef14cce
- [7]: /gitweb/?p=edge;a=commit;h=7b147e534222561cf7abc74a499d81fde8238998
- [8]: /gitweb/?p=edge;a=commit;h=a06c066a6b7daa17d7232d880560d429725ec3f0
+ [6]: #
+ [7]: #
+ [8]: #

@@ -104,7 +104,7 @@ Affected Files:
  [3]: Issues.00067
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.Release20
- [6]: /gitweb/?p=edge;a=commit;h=2b94bd89faa9f1aa634a244fa1b40fb7e6bc563c
- [7]: /gitweb/?p=edge;a=commit;h=7f637a6e6de3387352d3ea0d855dc40a2a118341
- [8]: /gitweb/?p=edge;a=commit;h=f85986ddccbea1d26b420444a378746495f7a06b
- [9]: /gitweb/?p=edge;a=commit;h=76e41ae2cfd1bf2392c6a6061e19f3c4b56482d7
+ [6]: #
+ [7]: #
+ [8]: #
+ [9]: #

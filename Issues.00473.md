@@ -94,4 +94,4 @@ Affected Files:
  [3]: Issues.00474
  [4]: Profiles.Vetter
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=d4ee1ba7114163fe8806d2bc29f6a50575afc482
+ [6]: #

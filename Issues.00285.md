@@ -113,5 +113,5 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00286
  [4]: Profiles.Frankie "Contact Info"
- [5]: /gitweb/?p=edge;a=commit;h=8775ca3380b0719e8196190eb0e01887c923e4e4
- [6]: /gitweb/?p=edge;a=commit;h=4c56457a3c02266b96553bab6c9d8355fe68f6f5
+ [5]: #
+ [6]: #

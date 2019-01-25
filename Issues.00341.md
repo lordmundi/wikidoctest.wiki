@@ -80,5 +80,5 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00342
  [4]: Profiles.Brad
- [5]: /gitweb/?p=edge;a=commit;h=2d7cdc417ee2c81bc436c42cb22e73889a3f8fa7
- [6]: /gitweb/?p=edge;a=commit;h=21a89fd5359557e19cc344ee9eaa86224d3ef03d
+ [5]: #
+ [6]: #

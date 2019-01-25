@@ -59,4 +59,4 @@ Affected Files:
  [3]: Issues.00086
  [4]: Profiles.Cgreve
  [5]: Profiles.Brad
- [6]: /gitweb/?p=edge;a=commit;h=1e0b7d0b2f35d27a8d3308ad13ac9d791a802d31
+ [6]: #

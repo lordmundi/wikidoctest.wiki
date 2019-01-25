@@ -65,4 +65,4 @@ Affected Files:
  [3]: Issues.00165
  [4]: Profiles.Aefting
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=2f07781be50efbdc90d5f69e5ebb5f6b532a191c
+ [6]: #

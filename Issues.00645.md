@@ -59,4 +59,4 @@ Affected Files:
  [4]: Profiles.Dbankie
  [5]: https://esgl-gitlab.jsc.nasa.gov/VSM/vsm/wikis/home
  [6]: https://esgl-gitlab.jsc.nasa.gov/VSM/vsm/uploads/8914f8b2ce8b4c5c341bfbd0cb6a5392/web_commanding_server.tcl
- [7]: /gitweb/?p=edge;a=commit;h=6781f60b87d8329bced7b291f5b980c4b6305e21
+ [7]: #

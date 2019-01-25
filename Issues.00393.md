@@ -131,5 +131,5 @@ Affected Files:
  [6]: mobile_wcs1.jpg
  []: mobile_wcs2.jpg
  [8]: mobile_wcs2.jpg
- [9]: /gitweb/?p=edge;a=commit;h=9cf6e5011d0e3180cfb10a7003eeab4d511db488
- [10]: /gitweb/?p=edge;a=commit;h=319c9dc45bc373225c8b0dad676bfb8ccff7718e
+ [9]: #
+ [10]: #

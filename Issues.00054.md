@@ -86,4 +86,4 @@ Affected Files:
  [3]: Issues.00055
  [4]: Profiles.Smermel
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=55cdf0c6f1012deb9789d1de8dba839c948d7b2f
+ [6]: #

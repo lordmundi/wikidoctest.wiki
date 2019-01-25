@@ -83,5 +83,5 @@ Affected Files:
  [4]: Profiles.Brad
  [5]: Profiles.Frankie "Contact Info"
  [6]: Graphics.PlanetWCSPatch130228ReleaseNotes
- [7]: /gitweb/?p=edge;a=commit;h=8d11dfdc4d4792fc734ab45dce50fa818270d504
- [8]: /gitweb/?p=edge;a=commit;h=cabb93555f4db32a264a2ba29f36d4b55df19e62
+ [7]: #
+ [8]: #

@@ -137,5 +137,5 @@ Affected Files:
  [3]: Issues.00205
  [4]: Profiles.Frankie "Contact Info"
  [5]: https://graphics.jsc.nasa.gov/public_files/doug_timing_profiler.avi
- [6]: /gitweb/?p=edge;a=commit;h=e5ae6b793ad191223a7c9cdc6a57aa22f027beff
- [7]: /gitweb/?p=edge;a=commit;h=f6aef9f8231560efc631bff576b48c8284cc5873
+ [6]: #
+ [7]: #

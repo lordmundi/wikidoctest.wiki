@@ -113,5 +113,5 @@ Affected Files:
  [5]: javascript:toggleObj('dougcshrc','hide','.doug_cshrc','.doug_cshrc','')
  [6]: Profiles.Vetter
  [7]: Profiles.Frankie "Contact Info"
- [8]: /gitweb/?p=edge;a=commit;h=022aa64570d5d4674cd4d206f8837d84e54da8a7
- [9]: /gitweb/?p=edge;a=commit;h=f88e487190f85cce218d9ae149600a5b8803e1dc
+ [8]: #
+ [9]: #

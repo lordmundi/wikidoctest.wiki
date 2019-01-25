@@ -296,7 +296,7 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00633
  [4]: Profiles.Alin
- [5]: /gitweb/?p=edge;a=commit;h=d34adcc4aa42d00457666c2ea7a2f0fdfe1902ae
- [6]: /gitweb/?p=edge;a=commit;h=75cbf8ab3b7245797b9b978d8015367ca8c7250f
- [7]: /gitweb/?p=edge;a=commit;h=a5e244fe5cadc908c6284c7ae75db4f090ec76fb
- [8]: /gitweb/?p=edge;a=commit;h=c363fcd9bdefc80b24324cac7bfea03c078f3b2f
+ [5]: #
+ [6]: #
+ [7]: #
+ [8]: #

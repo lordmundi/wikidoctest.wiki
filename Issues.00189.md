@@ -104,5 +104,5 @@ Affected Files:
  [5]: Profiles.Brad
  [6]: Graphics.ConfigureStars
  [7]: http://tdc-www.harvard.edu/catalogs/bsc5.html
- [8]: /gitweb/?p=edge;a=commit;h=b6304bd94cf0e29b84f8145f96fec1dc475ed77a
- [9]: /gitweb/?p=edge;a=commit;h=7420d53efed8e683c8507dd721c4a62cd6582853
+ [8]: #
+ [9]: #

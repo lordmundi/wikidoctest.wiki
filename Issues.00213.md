@@ -63,4 +63,4 @@ Affected Files:
  [3]: Issues.00214
  [4]: Profiles.Frankie "Contact Info"
  [5]: Profiles.Brad
- [6]: /gitweb/?p=edge;a=commit;h=28c2f8d76d33a7172a44d89c5682ff48c0418d94
+ [6]: #

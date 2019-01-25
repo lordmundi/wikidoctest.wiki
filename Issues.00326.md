@@ -90,6 +90,6 @@ Affected Files:
  [3]: Issues.00327
  [4]: Profiles.Frankie "Contact Info"
  [5]: Profiles.Brad
- [6]: /gitweb/?p=edge;a=commit;h=518ca9a491a192e18d9d9fd0acde6c95cf74643f
- [7]: /gitweb/?p=edge;a=commit;h=84094a41a680043adeb5e3cd3e1d27a87b033c3d
- [8]: /gitweb/?p=edge;a=commit;h=050e72665ec9e85f4645295a3b3d8225fb8d1256
+ [6]: #
+ [7]: #
+ [8]: #

@@ -60,4 +60,4 @@ Affected Files:
  [3]: Issues.00030
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.DOUGStateFileBatchEditor
- [6]: /gitweb/?p=edge;a=commit;h=1da531902eb24657f85c2bc6e54a84c71c2504b1
+ [6]: #

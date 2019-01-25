@@ -78,5 +78,5 @@ Affected Files:
  [3]: Issues.00503
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.FullscreenHelper2
- [6]: /gitweb/?p=edge;a=commit;h=0be9d80c1b4d19d49a8e524eab3a72314503723a
- [7]: /gitweb/?p=edge;a=commit;h=99d7d1f179b23c342f26a24ac4d8311c1ba33b1a
+ [6]: #
+ [7]: #

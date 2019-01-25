@@ -122,5 +122,5 @@ Affected Files:
  [3]: Issues.00293
  [4]: Profiles.Brad
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=c60a8be101e098381eec30e12588ea4636e9a9da
- [7]: /gitweb/?p=edge;a=commit;h=544ad187e3af80fde5e29776221d0ee792f873e8
+ [6]: #
+ [7]: #

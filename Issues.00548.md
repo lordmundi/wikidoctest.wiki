@@ -76,4 +76,4 @@ Affected Files:
  [5]: Issues.00518
  [6]: Issues.00548
  [7]: Graphics.EDGEInfoPluginReference
- [8]: /gitweb/?p=edge;a=commit;h=dc92c5db53adb2cb6f386d0ccca1747913fcf878
+ [8]: #

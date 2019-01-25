@@ -62,4 +62,4 @@ Affected Files:
  [3]: Issues.00244
  [4]: Profiles.Jbullock
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=f80f88106ec40b738568fe0c12fc23e8de68e5e7
+ [6]: #

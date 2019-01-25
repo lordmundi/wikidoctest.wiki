@@ -69,4 +69,4 @@ Affected Files:
  [3]: Issues.00576
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.PrintOutAnyNodeChangesInTheScene
- [6]: /gitweb/?p=edge;a=commit;h=9cb4f86e21723100a9897d3525e5d906ec9e034d
+ [6]: #

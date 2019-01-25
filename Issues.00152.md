@@ -79,5 +79,5 @@ Affected Files:
  [4]: Profiles.Frankie "Contact Info"
  [5]: Issues.00189
  [6]: Graphics.ConfigureStars
- [7]: /gitweb/?p=edge;a=commit;h=466ca24f5d8137c00d738c4e723608e759d646b2
- [8]: /gitweb/?p=edge;a=commit;h=b442e690211e74d885c28ed018bc95e139b6354e
+ [7]: #
+ [8]: #

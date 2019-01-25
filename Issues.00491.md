@@ -104,6 +104,6 @@ Affected Files:
  [4]: Profiles.Pspehar
  [5]: Profiles.Frankie "Contact Info"
  [6]: Graphics.LightingPatch130708ReleaseNotes
- [7]: /gitweb/?p=edge;a=commit;h=1eb7f95eecd838992a75eb3f62e687534ae58b2c
- [8]: /gitweb/?p=edge;a=commit;h=b41732399ee75e50fd2d8efd946b04fc2a26a84f
- [9]: /gitweb/?p=edge;a=commit;h=faf534739613082ead22eab1f7fe48ffa0070b65
+ [7]: #
+ [8]: #
+ [9]: #

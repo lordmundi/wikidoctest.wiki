@@ -99,5 +99,5 @@ Affected Files:
  [4]: Profiles.Frankie "Contact Info"
  []: camera_data_overlay.jpg
  [6]: camera_data_overlay.jpg
- [7]: /gitweb/?p=edge;a=commit;h=d2ccc645aacedd21988779795fc7d63317f0a949
- [8]: /gitweb/?p=edge;a=commit;h=714bb39618e89dc0476cf8c97a52ea3c92c0b777
+ [7]: #
+ [8]: #

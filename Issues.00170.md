@@ -90,5 +90,5 @@ Affected Files:
  [3]: Issues.00171
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.Trackcam
- [6]: /gitweb/?p=edge;a=commit;h=6979cea2f53544bbe13ec5af06c6e3f276eb5a26
- [7]: /gitweb/?p=edge;a=commit;h=1f0355068639c7fbd2ee80ce8d00ec483e9a4089
+ [6]: #
+ [7]: #

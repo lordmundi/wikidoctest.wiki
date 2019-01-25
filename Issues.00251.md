@@ -60,4 +60,4 @@ Affected Files:
  [3]: Issues.00252
  [4]: Profiles.Tesmith
  [5]: Profiles.Mark
- [6]: /gitweb/?p=edge;a=commit;h=94e43fbc9805c60ff5d72d0a3d87a9b83ed0fb0b
+ [6]: #

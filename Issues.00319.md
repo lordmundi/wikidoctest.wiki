@@ -184,5 +184,5 @@ Affected Files:
  [3]: Issues.00320
  [4]: Profiles.Frankie "Contact Info"
  [5]: Profiles.Brad
- [6]: /gitweb/?p=edge;a=commit;h=ee8a8e10c519b3e84a56b3d5a0b2dc78590685b7
- [7]: /gitweb/?p=edge;a=commit;h=b050dba2eaf67e75bcd7211c2e8f2afe33a4aa27
+ [6]: #
+ [7]: #

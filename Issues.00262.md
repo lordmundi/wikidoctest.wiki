@@ -113,5 +113,5 @@ Affected Files:
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.UsingDNSServiceDiscovery
  [6]: Issues.00274
- [7]: /gitweb/?p=edge;a=commit;h=ea342baab1c37c7e69cedcdb25d37dd36cad734e
- [8]: /gitweb/?p=edge;a=commit;h=ab601034483c0c2af477c6803ce22d117af95e02
+ [7]: #
+ [8]: #

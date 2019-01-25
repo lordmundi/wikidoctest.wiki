@@ -70,5 +70,5 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00618
  [4]: Profiles.Alin
- [5]: /gitweb/?p=edge;a=commit;h=5f57b99f3e54a95bf841f0a5f55856eaaf983e12
- [6]: /gitweb/?p=edge;a=commit;h=bffea69a4a218a762690458f54f521485f4fb460
+ [5]: #
+ [6]: #

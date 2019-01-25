@@ -74,4 +74,4 @@ Affected Files:
  [3]: Issues.00159
  [4]: Profiles.Frankie "Contact Info"
  [5]: 0001-Issue-00158-Added-__LINUX__-define-to-common.mk.patch
- [6]: /gitweb/?p=edge;a=commit;h=6c1a136e4669f329de51ec0f20939289d39d386a
+ [6]: #

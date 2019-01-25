@@ -92,6 +92,6 @@ Affected Files:
  [3]: Issues.00140
  [4]: Profiles.Cgreve
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=376c13e312024743651744bd7ddd654a4ea155fd
- [7]: /gitweb/?p=edge;a=commit;h=0d93a7bda82eb97ebcc7aac18de640e6bf49cba0
- [8]: /gitweb/?p=edge;a=commit;h=207a9b1bdd5c006b04b5edd4243817fe5a077cf5
+ [6]: #
+ [7]: #
+ [8]: #

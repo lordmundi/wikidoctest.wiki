@@ -64,4 +64,4 @@ Affected Files:
  [3]: Issues.00512
  [4]: Profiles.Stoy
  [5]: Profiles.Frankie "Contact Info"
- [6]: /gitweb/?p=edge;a=commit;h=e0e8ca227fe855edf18307b99d1d972688a22e7c
+ [6]: #
