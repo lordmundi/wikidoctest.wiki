@@ -18,7 +18,7 @@ test 5:
 
 | Test | Test |
 | --- | --- |
-| [![][7]][7] | Cell2 |
+| [![][7]][7] Default settings and no lighting effects  | [![][9]][9]  Shadows enabled |
 
 
 [7]: lighting_none.jpeg
