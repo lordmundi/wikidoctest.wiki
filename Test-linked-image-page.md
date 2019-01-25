@@ -1,14 +1,3 @@
-test 1:
-
-[![Test image][Foo]](http://somelink.com)
-
-test 2:
-
-[![Test image][7]](http://somelink.com)
-
-test 3:
-
-[![][7]](http://somelink.com)
 
 test 4:
 
@@ -22,4 +11,5 @@ test 5:
 
 
 [7]: lighting_none.jpeg
+[9]: lighting_shadows.jpeg
 [Foo]: lighting_none.jpeg
