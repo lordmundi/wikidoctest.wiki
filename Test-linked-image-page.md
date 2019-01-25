@@ -15,4 +15,5 @@ test 6:
 [7]: lighting_none.jpeg
 [9]: lighting_shadows.jpeg
 [Foo]: lighting_none.jpeg
+[]: rgb_channel_scaling.jpg
 [8]: rgb_channel_scaling.jpg
