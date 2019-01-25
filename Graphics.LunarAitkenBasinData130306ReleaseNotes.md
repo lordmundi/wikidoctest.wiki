@@ -80,6 +80,5 @@ This is not all of the Aitken Basin region but rather just one small part. The l
  [5]: #toc4
  [6]: #toc5
  [7]: #toc6
- []: edge_aitken_comparison_large.jpg
  [9]: Graphics.LunarGlobalData130306ReleaseNotes
  [10]: Download.Download

@@ -97,7 +97,6 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00432
  [4]: Profiles.Frankie "Contact Info"
- []: camera_data_overlay.jpg
  [6]: camera_data_overlay.jpg
  [7]: #
  [8]: #

@@ -618,7 +618,6 @@ The "programs" developed to run on the GPU and referenced above as <prog\_name> 
  [1]: Graphics.AllowingForOffscreenLightFlaresAndBlooms
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.PrintOutAnyNodeChangesInTheScene
- []: image_distort_example.jpg
  [5]: image_distort_example.jpg
  [6]: javascript:toggle('tocid');
  [7]: #toc1

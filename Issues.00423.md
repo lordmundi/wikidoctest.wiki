@@ -57,4 +57,3 @@ MJPEG video streaming to a web browser at the "/video" URL of the WCS
  [3]: Issues.00424
  [4]: Profiles.Frankie "Contact Info"
  [5]: Graphics.MJPEGVideoStreaming
- []: mjpeg_streaming_video.jpg

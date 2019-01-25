@@ -93,5 +93,4 @@ Run EDGE normally. This patch should not change any existing behavior other than
  [4]: #toc3
  [5]: #toc4
  [6]: #toc5
- []: edge_lunar_global_comparison_large.jpg
  [8]: Download.Download

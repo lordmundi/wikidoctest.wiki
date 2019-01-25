@@ -85,6 +85,5 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00433
  [4]: Profiles.Frankie "Contact Info"
- []: new_blank_graphics.jpg
  [6]: new_blank_graphics.jpg
  [7]: #

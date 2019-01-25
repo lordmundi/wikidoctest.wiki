@@ -440,26 +440,19 @@ That's it. To run, cd into the EDGE directory and type "./run\_graphics". As men
  [31]: Issues.00183
  [32]: Issues.00175
  [33]: Issues.00172
- []: hadley_and_mars_imagery.jpg
- []: stars_edge21.jpg
  [36]: Graphics.ConfigureStars
  [37]: Issues.00196
- []: shadow_edge21.jpg
  [39]: Issues.00214
  [40]: Issues.00132
  [41]: Graphics.DspSimdataNew
- []: platform_plugin_edge21.jpg
  [43]: Issues.00218
  [44]: Issues.00170
  [45]: Issues.00166
  [46]: Issues.00155
  [47]: autocomplete_edge21.jpg ""
  [48]: Issues.00150
- []: city_lights_edge21.jpg
  [50]: Issues.00228
- []: edge_lightning_strike.jpg
  [52]: Issues.00106
- []: alhat_slope_highlight.jpg
  [54]: Graphics.OrbitalSimIntegration
  [55]: Issues.00078
  [56]: Issues.00101

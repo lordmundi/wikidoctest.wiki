@@ -443,17 +443,14 @@ Eventually we want to have a nice installer for Windows. For now, do the followi
  [26]: Issues.00458
  [27]: Issues.00182
  [28]: Issues.00450
- []: mobile_wcs2.jpg
  [30]: mobile_wcs2.jpg
  [31]: Issues.00393
  [32]: Issues.00357
  [33]: Issues.00413
  [34]: Issues.00440
- []: mjpeg_streaming_video.jpg
  [36]: Issues.00423
  [37]: Issues.00428
  [38]: Issues.00431
- []: new_blank_graphics.jpg
  [40]: new_blank_graphics.jpg
  [41]: Issues.00432
  [42]: Issues.00457

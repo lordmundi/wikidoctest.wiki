@@ -165,13 +165,8 @@ Example 3 is the same as Example 0, but under a different URI.
  [1]: Graphics.RemoteCommandingCapability
  [2]: Graphics.CEVUserGuide10
  [3]: Graphics.DetectingWhenAnEDGEInstanceIsFinishedLoading
- []: edge_wcs1.jpg
  [5]: edge_wcs1.jpg
- []: edge_wcs_example_0.jpg
  [7]: edge_wcs_example_0.jpg
- []: edge_wcs_example_1.jpg
  [9]: edge_wcs_example_1.jpg
- []: edge_wcs_example_2.jpg
  [11]: edge_wcs_example_2.jpg
- []: edge_wcs_example_3.jpg
  [13]: edge_wcs_example_3.jpg

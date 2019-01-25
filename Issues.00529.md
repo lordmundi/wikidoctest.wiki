@@ -97,7 +97,6 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00530
  [4]: Profiles.Tbrain
- []: result.jpg
  [6]: result.jpg
  [7]: #
  [8]: #

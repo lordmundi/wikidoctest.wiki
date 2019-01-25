@@ -491,24 +491,18 @@ Eventually we want to have a nice installer to get rid of some of these manual s
  [29]: #toc27
  [30]: #toc28
  [31]: Graphics.ReleaseNotes
- []: lighting_shadows_env_bloom_auto_amb.jpeg
  [33]: lighting_shadows_env_bloom_auto_amb.jpeg
  [34]: Graphics.AdvancedLightingEffects
  [35]: Graphics.DspSimdataRecord
- []: edge_wcs1.jpg
  [37]: edge_wcs1.jpg
- []: trails1.jpg
  [39]: trails1.jpg
  [40]: Graphics.UsingTrails
  [41]: Graphics.UsingDNSServiceDiscovery
  [42]: Issues.00286
- []: night_pad5.jpg
  [44]: night_pad5.jpg
  [45]: Issues.00322
- []: tcl_command_console.jpg
  [47]: tcl_command_console.jpg
  [48]: Graphics.VideoCards "Vendor Specs"
- []: edge_splash.jpg
  [50]: edge_splash.jpg
  [51]: Profiles.Frankie "Contact Info"
  [52]: Graphics.DspSimdataNew

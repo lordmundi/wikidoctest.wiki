@@ -315,7 +315,6 @@ Eventually we want to have a nice installer for Windows. For now, do the followi
  [21]: Graphics.ReleaseNotes
  [22]: Issues.00633
  [23]: Graphics.Release24
- []: dsp_coneatron.png
  [25]: dsp_coneatron.png
  [26]: Graphics.DspSimdataNew
  [27]: Graphics.ASimpleDCOMMLightClient

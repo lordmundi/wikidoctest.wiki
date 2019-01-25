@@ -61,5 +61,4 @@ The red and blue channels disabled
  [4]: Profiles.Frankie "Contact Info"
  [5]: Profiles.Brad
  [6]: Issues.00353
- []: rgb_channel_scaling.jpg
  [8]: rgb_channel_scaling.jpg

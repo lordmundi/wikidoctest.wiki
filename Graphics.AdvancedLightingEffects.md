@@ -45,15 +45,9 @@ Shadows, environment reflections, blooming, auto-iris, and ambient occlusion ena
  [3]: Graphics.DisplayContext
  [4]: Graphics.DefiningLenses
  [5]: lighting_effects_menu.jpg ""
- []: lighting_none.jpeg
  [7]: lighting_none.jpeg
- []: lighting_shadows.jpeg
  [9]: lighting_shadows.jpeg
- []: lighting_shadows_env.jpeg
  [11]: lighting_shadows_env.jpeg
- []: lighting_shadows_env_bloom.jpeg
  [13]: lighting_shadows_env_bloom.jpeg
- []: lighting_shadows_env_bloom_auto.jpeg
  [15]: lighting_shadows_env_bloom_auto.jpeg
- []: lighting_shadows_env_bloom_auto_amb.jpeg
  [17]: lighting_shadows_env_bloom_auto_amb.jpeg
