@@ -19,14 +19,11 @@
 | **Tree View**                                                                                                                                                                                                                                                                                                       |        |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
 | After launching, this dialogue will appear. 
-
 *   System nodes are purple 
 *   Light nodes are yellow 
 *   Camera nodes are red 
 *   Model nodes are blue 
-
 Functionality (detailed below) 
-
 *   Edit node 
 *   Highlight node 
 *   Reparent node 
