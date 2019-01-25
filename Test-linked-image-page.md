@@ -1,0 +1,20 @@
+test 1:
+
+[![Test image][Foo]](http://somelink.com)
+
+test 2:
+
+[![Test image][7]](http://somelink.com)
+
+test 3:
+
+[![][7]](http://somelink.com)
+
+test 4:
+
+[![][7]][7]
+
+
+
+[7]: lighting_none.jpeg
+[Foo]: lighting_none.jpeg
