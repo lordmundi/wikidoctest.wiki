@@ -127,9 +127,7 @@ Affected Files:
  [2]: Issues.Issues
  [3]: Issues.00394
  [4]: Profiles.Frankie "Contact Info"
- []: mobile_wcs1.jpg
  [6]: mobile_wcs1.jpg
- []: mobile_wcs2.jpg
  [8]: mobile_wcs2.jpg
  [9]: #
  [10]: #
